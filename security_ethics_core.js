@@ -651,11 +651,12 @@
       stats.cloudPapersCount = verifiedList.length;
       stats.cloudCyclesCount = Number(pulse.total_cloud_cycles || 1);
 
-      // Doğrulanmış bulut öğrenimlerini kullanıcının uçtan uca şifreli kasasına mühürle
+      // Doğrulanmış bulut öğrenimlerini ve merak ağını uçtan uca şifreli kasaya mühürle
       if (window.localStorage) {
         window.localStorage.setItem('__yaren_autonomous_kb_v1', JSON.stringify({
           syncedCycle: stats.cloudCyclesCount,
-          insights: verifiedList.slice(0, 30)
+          mind_graph: pulse.mind_graph || null,
+          insights: verifiedList.slice(0, 50)
         }));
       }
 
@@ -773,76 +774,58 @@
 
     const host = document.createElement('div');
     host.id = '__yaren_e2ee_host__';
-    host.style.cssText = 'position:fixed;bottom:14px;left:14px;z-index:2147483646;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;';
+    host.style.cssText = 'position:fixed;z-index:2147483646;pointer-events:none;inset:0;';
     const shadow = host.attachShadow({ mode: 'closed' });
 
     const style = document.createElement('style');
     style.textContent = [
       ':host { all: initial; }',
       '* { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }',
-      '.pill {',
-      '  display: inline-flex; align-items: center; gap: 8px; padding: 8px 13px;',
-      '  background: rgba(18, 24, 22, 0.94); color: #ecfdf5;',
-      '  border: 1px solid rgba(16, 185, 129, 0.45); border-radius: 999px;',
-      '  font-size: 12px; font-weight: 600; cursor: pointer;',
-      '  box-shadow: 0 8px 24px rgba(0,0,0,0.45); backdrop-filter: blur(10px);',
-      '  transition: transform 0.15s ease, border-color 0.15s ease;',
+      '.backdrop {',
+      '  display: none; position: fixed; inset: 0; background: rgba(10, 12, 14, 0.55);',
+      '  backdrop-filter: blur(5px); align-items: center; justify-content: center; padding: 16px; pointer-events: auto;',
       '}',
-      '.pill:hover { transform: translateY(-1px); border-color: #10b981; }',
-      '.pulse-dot {',
-      '  width: 8px; height: 8px; border-radius: 50%; background: #10b981;',
-      '  box-shadow: 0 0 0 0 rgba(16,185,129,0.7); animation: pulse 2s infinite;',
-      '}',
-      '@keyframes pulse {',
-      '  0% { box-shadow: 0 0 0 0 rgba(16,185,129,0.7); }',
-      '  70% { box-shadow: 0 0 0 7px rgba(16,185,129,0); }',
-      '  100% { box-shadow: 0 0 0 0 rgba(16,185,129,0); }',
-      '}',
+      '.backdrop.open { display: flex; }',
       '.drawer {',
-      '  display: none; width: min(410px, calc(100vw - 28px)); max-height: min(560px, calc(100dvh - 80px));',
-      '  background: #141817; color: #f3f4f6; border: 1px solid rgba(16,185,129,0.35);',
-      '  border-radius: 16px; margin-bottom: 10px; overflow: hidden;',
-      '  box-shadow: 0 24px 60px rgba(0,0,0,0.65); flex-direction: column;',
+      '  display: flex; width: min(440px, 100%); max-height: min(600px, calc(100dvh - 40px));',
+      '  background: #1a1d20; color: #f3f4f6; border: 1px solid rgba(255,255,255,0.12);',
+      '  border-radius: 18px; overflow: hidden;',
+      '  box-shadow: 0 24px 60px rgba(0,0,0,0.5); flex-direction: column;',
       '}',
-      '.drawer.open { display: flex; }',
       '.hdr {',
-      '  padding: 13px 15px; background: #1a211f; border-bottom: 1px solid rgba(255,255,255,0.08);',
+      '  padding: 14px 16px; background: #212529; border-bottom: 1px solid rgba(255,255,255,0.08);',
       '  display: flex; align-items: center; justify-content: space-between; gap: 8px;',
       '}',
-      '.hdr-title { font-size: 13px; font-weight: 700; color: #ecfdf5; }',
-      '.close-btn { background: transparent; border: none; color: #9ca3af; font-size: 16px; cursor: pointer; padding: 2px 6px; }',
-      '.tabs { display: grid; grid-template-columns: repeat(3, 1fr); background: #111514; border-bottom: 1px solid rgba(255,255,255,0.08); }',
+      '.hdr-title { font-size: 13.5px; font-weight: 600; color: #f8fafc; }',
+      '.close-btn { background: transparent; border: none; color: #9ca3af; font-size: 17px; cursor: pointer; padding: 2px 6px; }',
+      '.tabs { display: grid; grid-template-columns: repeat(2, 1fr); background: #16191c; border-bottom: 1px solid rgba(255,255,255,0.08); }',
       '.tab {',
-      '  padding: 9px 6px; font-size: 11.5px; font-weight: 600; color: #9ca3af;',
+      '  padding: 10px 8px; font-size: 12px; font-weight: 600; color: #9ca3af;',
       '  background: transparent; border: none; border-bottom: 2px solid transparent; cursor: pointer; text-align: center;',
       '}',
-      '.tab.active { color: #34d399; border-bottom-color: #10b981; background: rgba(16,185,129,0.06); }',
-      '.body { padding: 14px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; font-size: 12px; line-height: 1.5; }',
-      '.card { background: #1c2220; border: 1px solid rgba(255,255,255,0.08); border-radius: 11px; padding: 11px 12px; }',
-      '.card-title { font-size: 12px; font-weight: 700; color: #a7f3d0; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: center; }',
+      '.tab.active { color: #5eead4; border-bottom-color: #2dd4bf; background: rgba(45,212,191,0.06); }',
+      '.body { padding: 16px; overflow-y: auto; display: flex; flex-direction: column; gap: 11px; font-size: 12.5px; line-height: 1.5; }',
+      '.card { background: #22262a; border: 1px solid rgba(255,255,255,0.07); border-radius: 12px; padding: 12px 13px; }',
+      '.card-title { font-size: 12px; font-weight: 600; color: #99f6e4; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; }',
       '.safety-grid {',
       '  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px;',
-      '  letter-spacing: 1px; color: #fde68a; background: #101413; padding: 10px;',
-      '  border-radius: 8px; text-align: center; line-height: 1.7; border: 1px solid rgba(253,230,138,0.2);',
+      '  letter-spacing: 1px; color: #fde68a; background: #14171a; padding: 10px;',
+      '  border-radius: 9px; text-align: center; line-height: 1.7; border: 1px solid rgba(253,230,138,0.18);',
       '}',
-      '.stat-row { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px dashed rgba(255,255,255,0.06); font-size: 11.5px; }',
+      '.stat-row { display: flex; justify-content: space-between; padding: 4.5px 0; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 12px; }',
       '.stat-row:last-child { border-bottom: none; }',
-      '.ok { color: #34d399; font-weight: 600; }',
+      '.ok { color: #5eead4; font-weight: 600; }',
       '.btn {',
-      '  width: 100%; padding: 9px 12px; border-radius: 9px; border: none; font-size: 12px; font-weight: 600; cursor: pointer;',
+      '  width: 100%; padding: 9.5px 12px; border-radius: 10px; border: none; font-size: 12.5px; font-weight: 600; cursor: pointer;',
       '}',
-      '.btn-danger { background: rgba(239,68,68,0.16); color: #fca5a5; border: 1px solid rgba(239,68,68,0.35); }',
-      '.btn-primary { background: #10b981; color: #052e16; }',
+      '.btn-danger { background: rgba(239,68,68,0.14); color: #fca5a5; border: 1px solid rgba(239,68,68,0.3); }',
+      '.btn-primary { background: #247f69; color: #ffffff; }',
       '.test-row { display: flex; gap: 6px; margin-top: 6px; }',
-      '.test-inp { flex: 1; background: #101413; border: 1px solid rgba(255,255,255,0.16); color: #fff; border-radius: 8px; padding: 7px 9px; font-size: 11.5px; }',
-      '.thought-item { background: #161b1a; border-left: 3px solid #10b981; padding: 8px 10px; border-radius: 6px; margin-top: 6px; }',
-      '.thought-tag { font-size: 10px; font-weight: 700; color: #34d399; text-transform: uppercase; }',
-      '.doi-link { color: #6ee7b7; text-decoration: none; font-size: 11px; word-break: break-all; }',
-      '.doi-link:hover { text-decoration: underline; }',
+      '.test-inp { flex: 1; background: #14171a; border: 1px solid rgba(255,255,255,0.15); color: #fff; border-radius: 9px; padding: 8px 10px; font-size: 12px; }',
       '.toast {',
-      '  display: none; margin-bottom: 8px; width: min(380px, calc(100vw - 28px));',
-      '  background: #2b1215; color: #fecaca; border: 1px solid #ef4444;',
-      '  border-radius: 12px; padding: 10px 12px; font-size: 12px; box-shadow: 0 12px 30px rgba(0,0,0,0.5);',
+      '  display: none; position: fixed; top: 18px; right: 18px; width: min(360px, calc(100vw - 36px));',
+      '  background: #2b1215; color: #fecaca; border: 1px solid #ef4444; pointer-events: auto;',
+      '  border-radius: 12px; padding: 11px 14px; font-size: 12px; box-shadow: 0 12px 30px rgba(0,0,0,0.45);',
       '}',
       '.toast.show { display: block; }'
     ].join('\n');
@@ -850,22 +833,19 @@
     const wrapper = document.createElement('div');
     wrapper.innerHTML = [
       '<div class="toast" id="ethToast"></div>',
-      '<div class="drawer" id="secDrawer">',
-      '  <div class="hdr">',
-      '    <span class="hdr-title">🛡️ E2EE Gizlilik · Etik Sınır · 7/24 Otonom Zihin</span>',
-      '    <button class="close-btn" id="closeBtn" title="Kapat">✕</button>',
+      '<div class="backdrop" id="secBackdrop">',
+      '  <div class="drawer" id="secDrawer">',
+      '    <div class="hdr">',
+      '      <span class="hdr-title">🛡️ Güvenlik, Şifre ve Etik Anayasa</span>',
+      '      <button class="close-btn" id="closeBtn" title="Kapat">✕</button>',
+      '    </div>',
+      '    <div class="tabs">',
+      '      <button class="tab active" data-tab="e2ee">🔐 Şifre & E2EE Gizlilik</button>',
+      '      <button class="tab" data-tab="ethics">⚖️ Etik Sınır Motoru</button>',
+      '    </div>',
+      '    <div class="body" id="tabBody"></div>',
       '  </div>',
-      '  <div class="tabs">',
-      '    <button class="tab active" data-tab="e2ee">🔐 E2EE Gizlilik</button>',
-      '    <button class="tab" data-tab="ethics">⚖️ Etik Kalkan</button>',
-      '    <button class="tab" data-tab="mind">🧠 7/24 Otonom</button>',
-      '  </div>',
-      '  <div class="body" id="tabBody"></div>',
-      '</div>',
-      '<button class="pill" id="togglePill">',
-      '  <span class="pulse-dot"></span>',
-      '  <span id="pillLabel">E2EE Korumalı · Otonom Zihin Aktif</span>',
-      '</button>'
+      '</div>'
     ].join('');
 
     shadow.appendChild(style);
@@ -873,9 +853,8 @@
     document.body.appendChild(host);
 
     let activeTab = 'e2ee';
-    const drawer = shadow.getElementById('secDrawer');
+    const backdrop = shadow.getElementById('secBackdrop');
     const tabBody = shadow.getElementById('tabBody');
-    const pillLabel = shadow.getElementById('pillLabel');
     const ethToast = shadow.getElementById('ethToast');
 
     toastCallback = function (cat, msg) {
@@ -893,8 +872,7 @@
     }
 
     function renderActiveTab() {
-      pillLabel.textContent = 'E2EE · Etik %100 · Bulut ' + stats.cloudPapersCount + ' Kaynak';
-      if (!drawer.classList.contains('open')) return;
+      if (!backdrop.classList.contains('open')) return;
 
       if (activeTab === 'e2ee') {
         tabBody.innerHTML = [
@@ -1041,12 +1019,11 @@
 
     uiUpdateCallback = renderActiveTab;
 
-    shadow.getElementById('togglePill').onclick = function () {
-      drawer.classList.toggle('open');
-      renderActiveTab();
-    };
     shadow.getElementById('closeBtn').onclick = function () {
-      drawer.classList.remove('open');
+      backdrop.classList.remove('open');
+    };
+    backdrop.onclick = function (ev) {
+      if (ev.target === backdrop) backdrop.classList.remove('open');
     };
     shadow.querySelectorAll('.tab').forEach(function (btn) {
       btn.onclick = function () {
@@ -1058,13 +1035,13 @@
     });
 
     window.openYarenSecurityDrawer = function (tabName, focusPass) {
-      if (tabName === 'e2ee' || tabName === 'ethics' || tabName === 'mind') {
+      if (tabName === 'e2ee' || tabName === 'ethics') {
         activeTab = tabName;
         shadow.querySelectorAll('.tab').forEach(function (b) {
           b.classList.toggle('active', b.getAttribute('data-tab') === activeTab);
         });
       }
-      drawer.classList.add('open');
+      backdrop.classList.add('open');
       renderActiveTab();
       if (focusPass) {
         const inp = shadow.getElementById('newPass1');

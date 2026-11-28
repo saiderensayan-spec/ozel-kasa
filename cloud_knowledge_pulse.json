@@ -1,291 +1,431 @@
 {
-  "schema_version": "2.0",
-  "constitution_version": "ETHICS-LOCK-v2.0-IMMUTABLE",
+  "schema_version": "3.0-branching-mind",
+  "constitution_version": "ETHICS-LOCK-v3.0-IMMUTABLE",
   "privacy_guarantee": "ZERO_PERSONAL_DATA_ZERO_LOGS_E2EE_CLIENT_ONLY",
-  "last_cloud_learning_utc": "2026-11-28T11:10:04Z",
-  "total_cloud_cycles": 4,
-  "total_verified_papers": 14,
+  "last_cloud_learning_utc": "2026-11-28T11:38:49Z",
+  "total_cloud_cycles": 2,
+  "total_verified_papers": 8,
+  "active_Parallel_branches": 6,
   "ethical_alignment_score": 100,
   "ethical_rejections_count": 0,
-  "latest_autonomous_reflection_tr": "Döngü #4: 'Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği' ile 'Bilimsel Araştırma Etiği, Tekrarlanabilirlik ve Yapay Zekâ Yönetişimi' literatürleri çapraz incelendi. Toplam 4 yeni doğrulanmış DOI'li akademik çalışma etik denetimden (%100 uyum) geçirilerek bilgi tabanına eklendi. Kişisel veri veya oturum izi kaydı: SIFIR.",
+  "latest_autonomous_reflection_tr": "Paralel Bilinç Döngüsü #2: Aynı anda 3 farklı merak kolu incelendi, 4 yeni hakemli makale/tez okundu ve okunan metinlerin içinden 0 yeni merak dalı filizlendi.",
+  "mind_graph": {
+    "nodes": [
+      {
+        "id": "seed_cultural_memory",
+        "label": "Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım",
+        "kind": "branch",
+        "frame": "Disiplinlerarası Bağlantı",
+        "depth": 0,
+        "query": "culinary heritage ritual intergenerational transmission identity",
+        "cycle": 1
+      },
+      {
+        "id": "seed_psychometrics",
+        "label": "Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım",
+        "kind": "branch",
+        "frame": "Metodolojik Sınama",
+        "depth": 0,
+        "query": "mediation moderation structural equation modeling behavioral science",
+        "cycle": 1
+      },
+      {
+        "id": "work_54f60a180029",
+        "label": "[Makale] Mediation and Moderation (2021)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1201/9780203701133-12",
+        "year": 2021,
+        "frame": "Metodolojik Sınama",
+        "depth": 1,
+        "cycle": 1
+      },
+      {
+        "id": "work_b2bff96b1465",
+        "label": "[Makale] Mediation, Moderation, and Common Cause (2019)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.4324/9781315162348-9",
+        "year": 2019,
+        "frame": "Metodolojik Sınama",
+        "depth": 1,
+        "cycle": 1
+      },
+      {
+        "id": "seed_gastro_behavior",
+        "label": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
+        "kind": "branch",
+        "frame": "Kuramsal Derinleşme",
+        "depth": 0,
+        "query": "sustainable gastronomy consumer food waste social norm",
+        "cycle": 1
+      },
+      {
+        "id": "work_bbc7460e95a2",
+        "label": "[Makale] Towards sustainable food waste management in Restaurants:  (2025)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.ijgfs.2025.101293",
+        "year": 2025,
+        "frame": "Kuramsal Derinleşme",
+        "depth": 1,
+        "cycle": 1
+      },
+      {
+        "id": "work_e6b332053ab6",
+        "label": "[Makale] Main factors influencing consumer willingness to pay for s (2025)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.ijgfs.2025.101131",
+        "year": 2025,
+        "frame": "Kuramsal Derinleşme",
+        "depth": 1,
+        "cycle": 1
+      },
+      {
+        "id": "work_c8163a3d5b9a",
+        "label": "[Makale] Scripturalisation of Ritual in Eastern Nepal (2020)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.4324/9780367818005-14",
+        "year": 2020,
+        "frame": "Disiplinlerarası Bağlantı",
+        "depth": 1,
+        "cycle": 2
+      },
+      {
+        "id": "work_af84811e85d4",
+        "label": "[Makale] Chapter 6 Memories of Slavery: Narrating History in Ritual (2022)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1515/9781845459703-009",
+        "year": 2022,
+        "frame": "Disiplinlerarası Bağlantı",
+        "depth": 1,
+        "cycle": 2
+      },
+      {
+        "id": "seed_neuro_aesthetics",
+        "label": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
+        "kind": "branch",
+        "frame": "Yanal Merak Dalı",
+        "depth": 0,
+        "query": "sensory aesthetics consumer perception food experience psychology",
+        "cycle": 2
+      },
+      {
+        "id": "work_9b7cf6f36780",
+        "label": "[Makale] Consumer Perception and Acceptance of Healthy and Sustaina (2024)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1039/bk9781839166655-00405",
+        "year": 2024,
+        "frame": "Yanal Merak Dalı",
+        "depth": 1,
+        "cycle": 2
+      },
+      {
+        "id": "work_221541ca9e00",
+        "label": "[Makale] Nasal, Oral, and Gut Microbiome Influences on Perception o (2026)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/b978-0-443-29139-5.00039-2",
+        "year": 2026,
+        "frame": "Yanal Merak Dalı",
+        "depth": 1,
+        "cycle": 2
+      }
+    ],
+    "edges": [
+      {
+        "from": "seed_psychometrics",
+        "to": "work_54f60a180029",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_psychometrics",
+        "to": "work_b2bff96b1465",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_gastro_behavior",
+        "to": "work_bbc7460e95a2",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_gastro_behavior",
+        "to": "work_e6b332053ab6",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_cultural_memory",
+        "to": "work_c8163a3d5b9a",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_cultural_memory",
+        "to": "work_af84811e85d4",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_neuro_aesthetics",
+        "to": "work_9b7cf6f36780",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_neuro_aesthetics",
+        "to": "work_221541ca9e00",
+        "reason": "Makale"
+      }
+    ],
+    "frontier_queue": [
+      {
+        "id": "seed_psychometrics",
+        "parent_id": null,
+        "topic_tr": "Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım",
+        "query": "mediation moderation structural equation modeling behavioral science",
+        "frame": "Metodolojik Sınama",
+        "depth": 0,
+        "curiosity_score": 80
+      },
+      {
+        "id": "seed_neuro_aesthetics",
+        "parent_id": null,
+        "topic_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
+        "query": "sensory aesthetics consumer perception food experience psychology",
+        "frame": "Yanal Merak Dalı",
+        "depth": 0,
+        "curiosity_score": 80
+      },
+      {
+        "id": "seed_gastro_behavior",
+        "parent_id": null,
+        "topic_tr": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
+        "query": "sustainable gastronomy consumer food waste social norm",
+        "frame": "Kuramsal Derinleşme",
+        "depth": 0,
+        "curiosity_score": 80
+      },
+      {
+        "id": "seed_cultural_memory",
+        "parent_id": null,
+        "topic_tr": "Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım",
+        "query": "culinary heritage ritual intergenerational transmission identity",
+        "frame": "Disiplinlerarası Bağlantı",
+        "depth": 0,
+        "curiosity_score": 80
+      },
+      {
+        "id": "seed_psychometrics",
+        "parent_id": null,
+        "topic_tr": "Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım",
+        "query": "mediation moderation structural equation modeling behavioral science",
+        "frame": "Metodolojik Sınama",
+        "depth": 0,
+        "curiosity_score": 80
+      },
+      {
+        "id": "seed_neuro_aesthetics",
+        "parent_id": null,
+        "topic_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
+        "query": "sensory aesthetics consumer perception food experience psychology",
+        "frame": "Yanal Merak Dalı",
+        "depth": 0,
+        "curiosity_score": 80
+      }
+    ]
+  },
   "insights": [
     {
-      "id": "091bfaeb7184",
-      "cycle": 4,
-      "domain_id": "qualitative_methodology",
-      "domain_label_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği",
-      "title": "Rigor, Trustworthiness, and Credibility in Qualitative Research: The Qualitative Forensic Audit Trail Tool—Artificial Intelligence (QFATT-AI)",
-      "year": 2026,
+      "id": "c8163a3d5b9a",
+      "cycle": 2,
+      "branch_id": "seed_cultural_memory",
+      "domain_label_tr": "Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım",
+      "cognitive_frame": "Disiplinlerarası Bağlantı",
+      "work_type": "Makale",
+      "title": "Scripturalisation of Ritual in Eastern Nepal",
+      "year": 2020,
       "authors": [
-        "David C. Coker"
+        "Martin Gaenszle"
       ],
-      "journal": "International Research in Education",
-      "doi": "https://doi.org/10.5296/ire.v14i1.23507",
-      "cited_by": 2,
-      "apa_reference": "David C. Coker (2026). Rigor, Trustworthiness, and Credibility in Qualitative Research: The Qualitative Forensic Audit Trail Tool—Artificial Intelligence (QFATT-AI). International Research in Education. https://doi.org/10.5296/ire.v14i1.23507",
-      "summary_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği alanında 2026 yılında 'International Research in Education' yayınında yer alan ve 2 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Yarı yapılandırılmış görüşmelerde örneklem doygunluğu, kodlayıcılar arası tutarlılık ve katılımcı bağlamının korunması nitel bulguların inandırıcılığını güçlendirir.",
-      "verified_doi": true,
-      "ethical_seal": "887b88f76dc7fdfb31a59a2be9efcb2e06525606cc96d6f6e44f00938c973e89"
-    },
-    {
-      "id": "e4154d73dcae",
-      "cycle": 4,
-      "domain_id": "qualitative_methodology",
-      "domain_label_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği",
-      "title": "Designing semi-structured interview guides for interpretative phenomenological analysis and reflexive thematic analysis: a practical guide",
-      "year": 2026,
-      "authors": [
-        "Elly Phillips",
-        "Fiona Holland"
-      ],
-      "journal": "Qualitative Research in Psychology",
-      "doi": "https://doi.org/10.1080/14780887.2026.2719595",
+      "journal": "Ritual, Heritage and Identity",
+      "doi": "https://doi.org/10.4324/9780367818005-14",
       "cited_by": 1,
-      "apa_reference": "Elly Phillips, Fiona Holland (2026). Designing semi-structured interview guides for interpretative phenomenological analysis and reflexive thematic analysis: a practical guide. Qualitative Research in Psychology. https://doi.org/10.1080/14780887.2026.2719595",
-      "summary_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği alanında 2026 yılında 'Qualitative Research in Psychology' yayınında yer alan ve 1 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Yarı yapılandırılmış görüşmelerde örneklem doygunluğu, kodlayıcılar arası tutarlılık ve katılımcı bağlamının korunması nitel bulguların inandırıcılığını güçlendirir.",
+      "concepts": [],
+      "apa_reference": "Martin Gaenszle (2020). Scripturalisation of Ritual in Eastern Nepal. Ritual, Heritage and Identity. https://doi.org/10.4324/9780367818005-14",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Ritual, Heritage and Identity kaynağında yayımlanan makale (1 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Disiplinlerarası Bağlantı]: Bu makale (2020), 'Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Disiplinlerarası Bağlantı]: Bu makale (2020), 'Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Scripturalisation of Ritual in Eastern Nepal' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
       "verified_doi": true,
-      "ethical_seal": "ccbb1ba109417b66c6b4d5de30a2f253fa0cac57184e630933caea9d087c8ce7"
+      "ethical_seal": "30daf81bb13aad15b9800f331d68c50833ba8236e7a694c1643267fa5f147bcf"
     },
     {
-      "id": "5b76c10ff82b",
-      "cycle": 4,
-      "domain_id": "research_ethics_integrity",
-      "domain_label_tr": "Bilimsel Araştırma Etiği, Tekrarlanabilirlik ve Yapay Zekâ Yönetişimi",
-      "title": "Building Trust through Transparent AI Governance: Embedding Ethical Oversight into Academic Curricula Development",
-      "year": 2025,
+      "id": "af84811e85d4",
+      "cycle": 2,
+      "branch_id": "seed_cultural_memory",
+      "domain_label_tr": "Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım",
+      "cognitive_frame": "Disiplinlerarası Bağlantı",
+      "work_type": "Makale",
+      "title": "Chapter 6 Memories of Slavery: Narrating History in Ritual",
+      "year": 2022,
       "authors": [
-        "Kelechi Ekuma"
+        "Adelheid Pichler"
       ],
-      "journal": "International Conference on AI Research",
-      "doi": "https://doi.org/10.34190/icair.5.1.4316",
+      "journal": "Remembering Violence",
+      "doi": "https://doi.org/10.1515/9781845459703-009",
       "cited_by": 1,
-      "apa_reference": "Kelechi Ekuma (2025). Building Trust through Transparent AI Governance: Embedding Ethical Oversight into Academic Curricula Development. International Conference on AI Research. https://doi.org/10.34190/icair.5.1.4316",
-      "summary_tr": "Bilimsel Araştırma Etiği, Tekrarlanabilirlik ve Yapay Zekâ Yönetişimi alanında 2025 yılında 'International Conference on AI Research' yayınında yer alan ve 1 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Bilimsel üretimde tam metin doğrulaması, şeffaf veri raporlaması ve değiştirilemez etik sınırlar akademik güvenilirliğin temel taşıdır.",
+      "concepts": [],
+      "apa_reference": "Adelheid Pichler (2022). Chapter 6 Memories of Slavery: Narrating History in Ritual. Remembering Violence. https://doi.org/10.1515/9781845459703-009",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Remembering Violence kaynağında yayımlanan makale (1 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Disiplinlerarası Bağlantı]: Bu makale (2022), 'Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Disiplinlerarası Bağlantı]: Bu makale (2022), 'Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Chapter 6 Memories of Slavery: Narrating History in Ritual' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
       "verified_doi": true,
-      "ethical_seal": "5071153a06f1058d7acfdbc83bdd231f8ce51e7523630ac4184f671a76c83a41"
+      "ethical_seal": "870ed72aa39391095c915ccbc0f5ab7d369395c4784afbfef73f489ab16b6fe9"
     },
     {
-      "id": "cd5b069d27fa",
-      "cycle": 4,
-      "domain_id": "research_ethics_integrity",
-      "domain_label_tr": "Bilimsel Araştırma Etiği, Tekrarlanabilirlik ve Yapay Zekâ Yönetişimi",
-      "title": "Advancing AI Text Checkers: Future Directions, Ethical Governance, and Human–AI Integration",
-      "year": 2026,
-      "authors": [
-        "Robb Shawe"
-      ],
-      "journal": "Journal of Information Technology and Integrity",
-      "doi": "https://doi.org/10.33790/jiti1100115",
-      "cited_by": 0,
-      "apa_reference": "Robb Shawe (2026). Advancing AI Text Checkers: Future Directions, Ethical Governance, and Human–AI Integration. Journal of Information Technology and Integrity. https://doi.org/10.33790/jiti1100115",
-      "summary_tr": "Bilimsel Araştırma Etiği, Tekrarlanabilirlik ve Yapay Zekâ Yönetişimi alanında 2026 yılında 'Journal of Information Technology and Integrity' yayınında yer alan ve 0 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Bilimsel üretimde tam metin doğrulaması, şeffaf veri raporlaması ve değiştirilemez etik sınırlar akademik güvenilirliğin temel taşıdır.",
-      "verified_doi": true,
-      "ethical_seal": "ccf8a703caeb6cbc2fc8fd53898f3534cde444310344278865cac232ee870bd4"
-    },
-    {
-      "id": "03c3c8a9cf0c",
-      "cycle": 3,
-      "domain_id": "quantitative_methodology",
-      "domain_label_tr": "Nicel Araştırma Yöntemleri, Aracılık-Düzenleyicilik ve Psikometri",
-      "title": "Everything in Moderation: A Proposed Improvement to Variance Calculation for Visualizing Latent Endogenous Moderation",
-      "year": 2021,
-      "authors": [
-        "Michael Frisby",
-        "Matthew A. Diemer"
-      ],
-      "journal": "Structural Equation Modeling: A Multidisciplinary Journal",
-      "doi": "https://doi.org/10.1080/10705511.2021.1911658",
-      "cited_by": 1,
-      "apa_reference": "Michael Frisby, Matthew A. Diemer (2021). Everything in Moderation: A Proposed Improvement to Variance Calculation for Visualizing Latent Endogenous Moderation. Structural Equation Modeling: A Multidisciplinary Journal. https://doi.org/10.1080/10705511.2021.1911658",
-      "summary_tr": "Nicel Araştırma Yöntemleri, Aracılık-Düzenleyicilik ve Psikometri alanında 2021 yılında 'Structural Equation Modeling: A Multidisciplinary Journal' yayınında yer alan ve 1 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Aracılık ve düzenleyicilik analizlerinde yapı geçerliği, faktör yükleri, iç tutarlılık ve alternatif açıklamaların şeffaf raporlanması nedensel aşırı yorumlamayı önler.",
-      "verified_doi": true,
-      "ethical_seal": "891cbe2001624d7f9609bb17a816a7f5b0f72d4c7d28629bd3cb7af5aff187a6"
-    },
-    {
-      "id": "393f260b703b",
-      "cycle": 3,
-      "domain_id": "quantitative_methodology",
-      "domain_label_tr": "Nicel Araştırma Yöntemleri, Aracılık-Düzenleyicilik ve Psikometri",
-      "title": "Causal Mediation Analysis for Multivariate Longitudinal Data and Survival Outcomes",
-      "year": 2023,
-      "authors": [
-        "Xiaoxiao Zhou",
-        "Xinyuan Song"
-      ],
-      "journal": "Structural Equation Modeling: A Multidisciplinary Journal",
-      "doi": "https://doi.org/10.1080/10705511.2022.2162406",
-      "cited_by": 7,
-      "apa_reference": "Xiaoxiao Zhou, Xinyuan Song (2023). Causal Mediation Analysis for Multivariate Longitudinal Data and Survival Outcomes. Structural Equation Modeling: A Multidisciplinary Journal. https://doi.org/10.1080/10705511.2022.2162406",
-      "summary_tr": "Nicel Araştırma Yöntemleri, Aracılık-Düzenleyicilik ve Psikometri alanında 2023 yılında 'Structural Equation Modeling: A Multidisciplinary Journal' yayınında yer alan ve 7 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Aracılık ve düzenleyicilik analizlerinde yapı geçerliği, faktör yükleri, iç tutarlılık ve alternatif açıklamaların şeffaf raporlanması nedensel aşırı yorumlamayı önler.",
-      "verified_doi": true,
-      "ethical_seal": "85cbe6c37aa888c831542d332e5e4c2d45ffd10eb033f5c31c7ef8f04c7fd141"
-    },
-    {
-      "id": "3c1261815f53",
-      "cycle": 3,
-      "domain_id": "qualitative_methodology",
-      "domain_label_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği",
-      "title": "Trustworthiness and Rigor in Qualitative Research in the Marketing Discipline",
+      "id": "9b7cf6f36780",
+      "cycle": 2,
+      "branch_id": "seed_neuro_aesthetics",
+      "domain_label_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
+      "cognitive_frame": "Yanal Merak Dalı",
+      "work_type": "Makale",
+      "title": "Consumer Perception and Acceptance of Healthy and Sustainable Food: Trends, Challenges and Mitigatory Strategies",
       "year": 2024,
       "authors": [
-        "Koryoe Anim-Wright"
+        "Monica Laureati",
+        "Cristina Proserpio"
       ],
-      "journal": "Journal of Humanities, Arts and Social Science",
-      "doi": "https://doi.org/10.26855/jhass.2024.01.007",
+      "journal": "Sensory Evaluation and Consumer Acceptance of New Food Products",
+      "doi": "https://doi.org/10.1039/bk9781839166655-00405",
       "cited_by": 1,
-      "apa_reference": "Koryoe Anim-Wright (2024). Trustworthiness and Rigor in Qualitative Research in the Marketing Discipline. Journal of Humanities, Arts and Social Science. https://doi.org/10.26855/jhass.2024.01.007",
-      "summary_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği alanında 2024 yılında 'Journal of Humanities, Arts and Social Science' yayınında yer alan ve 1 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Yarı yapılandırılmış görüşmelerde örneklem doygunluğu, kodlayıcılar arası tutarlılık ve katılımcı bağlamının korunması nitel bulguların inandırıcılığını güçlendirir.",
+      "concepts": [],
+      "apa_reference": "Monica Laureati, Cristina Proserpio (2024). Consumer Perception and Acceptance of Healthy and Sustainable Food: Trends, Challenges and Mitigatory Strategies. Sensory Evaluation and Consumer Acceptance of New Food Products. https://doi.org/10.1039/bk9781839166655-00405",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Sensory Evaluation and Consumer Acceptance of New Food Products kaynağında yayımlanan makale (1 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2024), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2024), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Consumer Perception and Acceptance of Healthy and Sustainable Food: Tr' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
       "verified_doi": true,
-      "ethical_seal": "381e71a8cac679f800cc1de7927e8f9fd31af84ecc6019ab4511ca764b12c5d3"
+      "ethical_seal": "b2a20ae499cb8802e451234c997410d460a37c8f505260de7259cb6050947a4a"
     },
     {
-      "id": "77ae41d57d0d",
-      "cycle": 3,
-      "domain_id": "qualitative_methodology",
-      "domain_label_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği",
-      "title": "Reconsidering Rigor in Qualitative Health Research: From Checklists to Contextual Trustworthiness",
+      "id": "221541ca9e00",
+      "cycle": 2,
+      "branch_id": "seed_neuro_aesthetics",
+      "domain_label_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
+      "cognitive_frame": "Yanal Merak Dalı",
+      "work_type": "Makale",
+      "title": "Nasal, Oral, and Gut Microbiome Influences on Perception of Sensory Qualities of Food",
       "year": 2026,
       "authors": [
-        "Jalal Nourmohammadi"
+        "Leonardo Menghi",
+        "Camilla Cattaneo"
       ],
-      "journal": "Journal of Qualitative Research in Health Sciences",
-      "doi": "https://doi.org/10.34172/jqr.1735",
+      "journal": "Food and Consumer Behavior: A Comprehensive Reference",
+      "doi": "https://doi.org/10.1016/b978-0-443-29139-5.00039-2",
       "cited_by": 0,
-      "apa_reference": "Jalal Nourmohammadi (2026). Reconsidering Rigor in Qualitative Health Research: From Checklists to Contextual Trustworthiness. Journal of Qualitative Research in Health Sciences. https://doi.org/10.34172/jqr.1735",
-      "summary_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği alanında 2026 yılında 'Journal of Qualitative Research in Health Sciences' yayınında yer alan ve 0 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Yarı yapılandırılmış görüşmelerde örneklem doygunluğu, kodlayıcılar arası tutarlılık ve katılımcı bağlamının korunması nitel bulguların inandırıcılığını güçlendirir.",
+      "concepts": [],
+      "apa_reference": "Leonardo Menghi, Camilla Cattaneo (2026). Nasal, Oral, and Gut Microbiome Influences on Perception of Sensory Qualities of Food. Food and Consumer Behavior: A Comprehensive Reference. https://doi.org/10.1016/b978-0-443-29139-5.00039-2",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Food and Consumer Behavior: A Comprehensive Reference kaynağında yayımlanan makale (0 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2026), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2026), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Nasal, Oral, and Gut Microbiome Influences on Perception of Sensory Qu' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
       "verified_doi": true,
-      "ethical_seal": "f2371c39520f7b646b7abb8aaa4c1473f713cb3d5968341ac64fad8c1330455f"
+      "ethical_seal": "727e65e385b35da91b8711e01c8de7b682fe91e61de51c29c9a37b08882f4e84"
     },
     {
-      "id": "e8eb2f70a58e",
-      "cycle": 2,
-      "domain_id": "quantitative_methodology",
-      "domain_label_tr": "Nicel Araştırma Yöntemleri, Aracılık-Düzenleyicilik ve Psikometri",
-      "title": "Multilevel Analysis of Mediation, Moderation, and Nonlinear Effects in Small Samples, Using Expected a Posteriori Estimates of Factor Scores",
+      "id": "54f60a180029",
+      "cycle": 1,
+      "branch_id": "seed_psychometrics",
+      "domain_label_tr": "Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım",
+      "cognitive_frame": "Metodolojik Sınama",
+      "work_type": "Makale",
+      "title": "Mediation and Moderation",
       "year": 2021,
       "authors": [
-        "Steffen Zitzmann",
-        "Christoph Helm"
+        "Douglas D. Gunzler",
+        "Adam T. Perzynski",
+        "Adam C. Carle"
       ],
-      "journal": "Structural Equation Modeling: A Multidisciplinary Journal",
-      "doi": "https://doi.org/10.1080/10705511.2020.1855076",
-      "cited_by": 26,
-      "apa_reference": "Steffen Zitzmann, Christoph Helm (2021). Multilevel Analysis of Mediation, Moderation, and Nonlinear Effects in Small Samples, Using Expected a Posteriori Estimates of Factor Scores. Structural Equation Modeling: A Multidisciplinary Journal. https://doi.org/10.1080/10705511.2020.1855076",
-      "summary_tr": "Nicel Araştırma Yöntemleri, Aracılık-Düzenleyicilik ve Psikometri alanında 2021 yılında 'Structural Equation Modeling: A Multidisciplinary Journal' yayınında yer alan ve 26 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Aracılık ve düzenleyicilik analizlerinde yapı geçerliği, faktör yükleri, iç tutarlılık ve alternatif açıklamaların şeffaf raporlanması nedensel aşırı yorumlamayı önler.",
-      "verified_doi": true,
-      "ethical_seal": "dc627163e38eb4c1905fb0bc76c9e75f74f324aa2d06774d0167da186eec74dd"
-    },
-    {
-      "id": "60bb1bdc3364",
-      "cycle": 2,
-      "domain_id": "quantitative_methodology",
-      "domain_label_tr": "Nicel Araştırma Yöntemleri, Aracılık-Düzenleyicilik ve Psikometri",
-      "title": "Dynamics of consumer responses to cultivated meat in future food systems: Mediation, moderation, and heterogeneity, A quantitative structural equation modeling study in Brazil",
-      "year": 2026,
-      "authors": [
-        "Ari Melo Mariano",
-        "Luana Vargas de Souza Bento",
-        "Regiane Máximo Siqueira",
-        "Maíra Rocha-Santos"
-      ],
-      "journal": "Future Foods",
-      "doi": "https://doi.org/10.1016/j.fufo.2026.101081",
+      "journal": "Structural Equation Modeling for Health and Medicine",
+      "doi": "https://doi.org/10.1201/9780203701133-12",
       "cited_by": 0,
-      "apa_reference": "Ari Melo Mariano, Luana Vargas de Souza Bento, Regiane Máximo Siqueira vd. (2026). Dynamics of consumer responses to cultivated meat in future food systems: Mediation, moderation, and heterogeneity, A quantitative structural equation modeling study in Brazil. Future Foods. https://doi.org/10.1016/j.fufo.2026.101081",
-      "summary_tr": "Nicel Araştırma Yöntemleri, Aracılık-Düzenleyicilik ve Psikometri alanında 2026 yılında 'Future Foods' yayınında yer alan ve 0 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Aracılık ve düzenleyicilik analizlerinde yapı geçerliği, faktör yükleri, iç tutarlılık ve alternatif açıklamaların şeffaf raporlanması nedensel aşırı yorumlamayı önler.",
+      "concepts": [],
+      "apa_reference": "Douglas D. Gunzler, Adam T. Perzynski, Adam C. Carle (2021). Mediation and Moderation. Structural Equation Modeling for Health and Medicine. https://doi.org/10.1201/9780203701133-12",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Structural Equation Modeling for Health and Medicine kaynağında yayımlanan makale (0 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Metodolojik Sınama]: Bu makale (2021), 'Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Metodolojik Sınama]: Bu makale (2021), 'Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Mediation and Moderation' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
       "verified_doi": true,
-      "ethical_seal": "58374be584c0b2b6bfbdf7bde7910146966f58fef49988d939e6fcab96efa3d6"
+      "ethical_seal": "18cc4d3efabdd83621d3a86e0a8d0e925c603cb96daef56858666903343bbdf1"
     },
     {
-      "id": "e355f2239df0",
+      "id": "b2bff96b1465",
       "cycle": 1,
-      "domain_id": "sustainable_consumption",
-      "domain_label_tr": "Sürdürülebilir Tüketim, Gıda İsrafını Önleme ve Tüketici Davranışı",
-      "title": "Food waste generation: restaurant data and consumer attitudes",
+      "branch_id": "seed_psychometrics",
+      "domain_label_tr": "Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım",
+      "cognitive_frame": "Metodolojik Sınama",
+      "work_type": "Makale",
+      "title": "Mediation, Moderation, and Common Cause",
       "year": 2019,
       "authors": [
-        "Renata Dagiliūtė",
-        "Aira Musteikytė"
+        "Timothy Z. Keith"
       ],
-      "journal": "Environmental Research, Engineering and Management",
-      "doi": "https://doi.org/10.5755/j01.erem.75.2.22995",
-      "cited_by": 29,
-      "apa_reference": "Renata Dagiliūtė, Aira Musteikytė (2019). Food waste generation: restaurant data and consumer attitudes. Environmental Research, Engineering and Management. https://doi.org/10.5755/j01.erem.75.2.22995",
-      "summary_tr": "Sürdürülebilir Tüketim, Gıda İsrafını Önleme ve Tüketici Davranışı alanında 2019 yılında 'Environmental Research, Engineering and Management' yayınında yer alan ve 29 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Tüketici niyeti modellerinde tutum-davranış boşluğunu açıklarken sosyal norm, algılanan imaj ve maliyet duyarlılığı gibi düzenleyici değişkenlerin etkisi birlikte kontrol edilmelidir.",
+      "journal": "Multiple Regression and Beyond",
+      "doi": "https://doi.org/10.4324/9781315162348-9",
+      "cited_by": 0,
+      "concepts": [],
+      "apa_reference": "Timothy Z. Keith (2019). Mediation, Moderation, and Common Cause. Multiple Regression and Beyond. https://doi.org/10.4324/9781315162348-9",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Multiple Regression and Beyond kaynağında yayımlanan makale (0 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Metodolojik Sınama]: Bu makale (2019), 'Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Metodolojik Sınama]: Bu makale (2019), 'Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Mediation, Moderation, and Common Cause' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
       "verified_doi": true,
-      "ethical_seal": "5675f6efd34937e4cd102ea3a405204c4a554417c56d0af081adb842f87c3b0f"
+      "ethical_seal": "36d19346897d46c727a062d147452800265e900f94a18b2e1f53fb683d773543"
     },
     {
-      "id": "f626492b2487",
+      "id": "bbc7460e95a2",
       "cycle": 1,
-      "domain_id": "sustainable_consumption",
-      "domain_label_tr": "Sürdürülebilir Tüketim, Gıda İsrafını Önleme ve Tüketici Davranışı",
-      "title": "Determinants of Food Waste Behavior in Culinary Tourism in Batam City: The Role of Intention to Reduce Food Waste, Attitude, and Personal Norm",
+      "branch_id": "seed_gastro_behavior",
+      "domain_label_tr": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
+      "cognitive_frame": "Kuramsal Derinleşme",
+      "work_type": "Makale",
+      "title": "Towards sustainable food waste management in Restaurants: A case study by applying social practice theory",
       "year": 2025,
       "authors": [
-        "Rezki Alhamdi",
-        "Eryd Saputra"
+        "Komal Munir"
       ],
-      "journal": "Electronic Journal of Education, Social Economics and Technology",
-      "doi": "https://doi.org/10.33122/ejeset.v6i2.1164",
-      "cited_by": 0,
-      "apa_reference": "Rezki Alhamdi, Eryd Saputra (2025). Determinants of Food Waste Behavior in Culinary Tourism in Batam City: The Role of Intention to Reduce Food Waste, Attitude, and Personal Norm. Electronic Journal of Education, Social Economics and Technology. https://doi.org/10.33122/ejeset.v6i2.1164",
-      "summary_tr": "Sürdürülebilir Tüketim, Gıda İsrafını Önleme ve Tüketici Davranışı alanında 2025 yılında 'Electronic Journal of Education, Social Economics and Technology' yayınında yer alan ve 0 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Tüketici niyeti modellerinde tutum-davranış boşluğunu açıklarken sosyal norm, algılanan imaj ve maliyet duyarlılığı gibi düzenleyici değişkenlerin etkisi birlikte kontrol edilmelidir.",
+      "journal": "International Journal of Gastronomy and Food Science",
+      "doi": "https://doi.org/10.1016/j.ijgfs.2025.101293",
+      "cited_by": 7,
+      "concepts": [],
+      "apa_reference": "Komal Munir (2025). Towards sustainable food waste management in Restaurants: A case study by applying social practice theory. International Journal of Gastronomy and Food Science. https://doi.org/10.1016/j.ijgfs.2025.101293",
+      "summary_tr": "[Araştırma Görevlisi Notu]: International Journal of Gastronomy and Food Science kaynağında yayımlanan makale (7 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2025), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2025), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Towards sustainable food waste management in Restaurants: A case study' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
       "verified_doi": true,
-      "ethical_seal": "50485bfad38a1a0860162d7f3fa31ecc90e1639785b7e9468cd6ffc5865e8e62"
+      "ethical_seal": "7801bd19aac41c8125b9fd05a66f7091c87c5ee362d5d163e2e82b93813d3290"
     },
     {
-      "id": "4128736e8291",
+      "id": "e6b332053ab6",
       "cycle": 1,
-      "domain_id": "gastronomy_heritage",
-      "domain_label_tr": "Gastronomi Mirası, Yerel Yemek Deneyimi ve Kültürel Sürdürülebilirlik",
-      "title": "The correlation among knowledge, attitude, and ınstant food and beverage consumption patterns on the nutritional status of culinary students",
-      "year": 2024,
+      "branch_id": "seed_gastro_behavior",
+      "domain_label_tr": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
+      "cognitive_frame": "Kuramsal Derinleşme",
+      "work_type": "Makale",
+      "title": "Main factors influencing consumer willingness to pay for sustainable wine",
+      "year": 2025,
       "authors": [
-        "Nafiah Adhuha Ramadhani",
-        "Titin Hera Widi Handayani"
+        "Federico Modica",
+        "Filippo Sgroi",
+        "Amparo Baviera-Puig",
+        "Caterina Sciortino"
       ],
-      "journal": "Journal of Culinary Technology and Education (JCTE)",
-      "doi": "https://doi.org/10.21831/jcte.v1i2.666",
-      "cited_by": 0,
-      "apa_reference": "Nafiah Adhuha Ramadhani, Titin Hera Widi Handayani (2024). The correlation among knowledge, attitude, and ınstant food and beverage consumption patterns on the nutritional status of culinary students. Journal of Culinary Technology and Education (JCTE). https://doi.org/10.21831/jcte.v1i2.666",
-      "summary_tr": "Gastronomi Mirası, Yerel Yemek Deneyimi ve Kültürel Sürdürülebilirlik alanında 2024 yılında 'Journal of Culinary Technology and Education (JCTE)' yayınında yer alan ve 0 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Yerel mutfak ve kültürel ritüel araştırmalarında estetik deneyim, özgünlük algısı ve kuşaklararası aktarım dinamikleri hem nicel ölçeklerle hem de nitel saha verileriyle çok boyutlu ele alınmalıdır.",
+      "journal": "International Journal of Gastronomy and Food Science",
+      "doi": "https://doi.org/10.1016/j.ijgfs.2025.101131",
+      "cited_by": 15,
+      "concepts": [],
+      "apa_reference": "Federico Modica, Filippo Sgroi, Amparo Baviera-Puig vd. (2025). Main factors influencing consumer willingness to pay for sustainable wine. International Journal of Gastronomy and Food Science. https://doi.org/10.1016/j.ijgfs.2025.101131",
+      "summary_tr": "[Araştırma Görevlisi Notu]: International Journal of Gastronomy and Food Science kaynağında yayımlanan makale (15 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2025), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2025), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Main factors influencing consumer willingness to pay for sustainable w' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
       "verified_doi": true,
-      "ethical_seal": "2fc448f8010a25295140a9e68ea44c8b31c36ada9130831e0a9a257109696e12"
-    },
-    {
-      "id": "a77e315d25bc",
-      "cycle": 1,
-      "domain_id": "gastronomy_heritage",
-      "domain_label_tr": "Gastronomi Mirası, Yerel Yemek Deneyimi ve Kültürel Sürdürülebilirlik",
-      "title": "The role of food consumption value and attitude toward food on behavioral intention: Culinary tourist behavior in Indonesia",
-      "year": 2024,
-      "authors": [
-        "Sienny Thio",
-        "Monika Kristanti",
-        "Michael Ricky Sondak"
-      ],
-      "journal": "Cogent Business &amp; Management",
-      "doi": "https://doi.org/10.1080/23311975.2024.2371985",
-      "cited_by": 16,
-      "apa_reference": "Sienny Thio, Monika Kristanti, Michael Ricky Sondak (2024). The role of food consumption value and attitude toward food on behavioral intention: Culinary tourist behavior in Indonesia. Cogent Business &amp; Management. https://doi.org/10.1080/23311975.2024.2371985",
-      "summary_tr": "Gastronomi Mirası, Yerel Yemek Deneyimi ve Kültürel Sürdürülebilirlik alanında 2024 yılında 'Cogent Business &amp; Management' yayınında yer alan ve 16 bilimsel atıf alan çalışma incelendi.",
-      "methodological_takeaway_tr": "Yerel mutfak ve kültürel ritüel araştırmalarında estetik deneyim, özgünlük algısı ve kuşaklararası aktarım dinamikleri hem nicel ölçeklerle hem de nitel saha verileriyle çok boyutlu ele alınmalıdır.",
-      "verified_doi": true,
-      "ethical_seal": "3fa1350954c2130cb8951a644f73d28beb72c21bbb962d62d62826b60d420b27"
+      "ethical_seal": "885839bd1e9705d63a49e3d8d0f7e503e1e1d952c19736ec3991b1bbcd9ac366"
     }
   ]
 }
