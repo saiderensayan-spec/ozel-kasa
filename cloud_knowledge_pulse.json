@@ -2,13 +2,13 @@
   "schema_version": "3.0-branching-mind",
   "constitution_version": "ETHICS-LOCK-v3.0-IMMUTABLE",
   "privacy_guarantee": "ZERO_PERSONAL_DATA_ZERO_LOGS_E2EE_CLIENT_ONLY",
-  "last_cloud_learning_utc": "2026-11-28T11:38:49Z",
-  "total_cloud_cycles": 2,
-  "total_verified_papers": 8,
-  "active_Parallel_branches": 6,
+  "last_cloud_learning_utc": "2026-11-28T11:49:49Z",
+  "total_cloud_cycles": 3,
+  "total_verified_papers": 12,
+  "active_Parallel_branches": 7,
   "ethical_alignment_score": 100,
   "ethical_rejections_count": 0,
-  "latest_autonomous_reflection_tr": "Paralel Bilinç Döngüsü #2: Aynı anda 3 farklı merak kolu incelendi, 4 yeni hakemli makale/tez okundu ve okunan metinlerin içinden 0 yeni merak dalı filizlendi.",
+  "latest_autonomous_reflection_tr": "Paralel Bilinç Döngüsü #3: Aynı anda 3 farklı merak kolu incelendi, 4 yeni hakemli makale/tez okundu ve okunan metinlerin içinden 0 yeni merak dalı filizlendi.",
   "mind_graph": {
     "nodes": [
       {
@@ -126,6 +126,46 @@
         "frame": "Yanal Merak Dalı",
         "depth": 1,
         "cycle": 2
+      },
+      {
+        "id": "work_41f11d71dd50",
+        "label": "[Makale] Pillars of sustainable food experiences in the luxury gast (2020)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.jretconser.2020.102255",
+        "year": 2020,
+        "frame": "Kuramsal Derinleşme",
+        "depth": 1,
+        "cycle": 3
+      },
+      {
+        "id": "work_bd5635f2b6ef",
+        "label": "[Makale] Framing health and taste: How message content and consumer (2026)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.ijgfs.2026.101555",
+        "year": 2026,
+        "frame": "Kuramsal Derinleşme",
+        "depth": 1,
+        "cycle": 3
+      },
+      {
+        "id": "work_1adf53a5ca85",
+        "label": "[Makale] Oral Food Perception and the Development of Food Preferenc (2024)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1039/bk9781839166655-00134",
+        "year": 2024,
+        "frame": "Yanal Merak Dalı",
+        "depth": 1,
+        "cycle": 3
+      },
+      {
+        "id": "work_0bded3583fa7",
+        "label": "[Makale] Consumer Perception and Acceptance of Foods in Africa (2024)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1039/bk9781839166655-00375",
+        "year": 2024,
+        "frame": "Yanal Merak Dalı",
+        "depth": 1,
+        "cycle": 3
       }
     ],
     "edges": [
@@ -168,9 +208,38 @@
         "from": "seed_neuro_aesthetics",
         "to": "work_221541ca9e00",
         "reason": "Makale"
+      },
+      {
+        "from": "seed_gastro_behavior",
+        "to": "work_41f11d71dd50",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_gastro_behavior",
+        "to": "work_bd5635f2b6ef",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_neuro_aesthetics",
+        "to": "work_1adf53a5ca85",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_neuro_aesthetics",
+        "to": "work_0bded3583fa7",
+        "reason": "Makale"
       }
     ],
     "frontier_queue": [
+      {
+        "id": "seed_cultural_memory",
+        "parent_id": null,
+        "topic_tr": "Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım",
+        "query": "culinary heritage ritual intergenerational transmission identity",
+        "frame": "Disiplinlerarası Bağlantı",
+        "depth": 0,
+        "curiosity_score": 80
+      },
       {
         "id": "seed_psychometrics",
         "parent_id": null,
@@ -228,6 +297,108 @@
     ]
   },
   "insights": [
+    {
+      "id": "41f11d71dd50",
+      "cycle": 3,
+      "branch_id": "seed_gastro_behavior",
+      "domain_label_tr": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
+      "cognitive_frame": "Kuramsal Derinleşme",
+      "work_type": "Makale",
+      "title": "Pillars of sustainable food experiences in the luxury gastronomy sector: A qualitative exploration of Michelin-starred chefs’ motivations",
+      "year": 2020,
+      "authors": [
+        "Wided Batat"
+      ],
+      "journal": "Journal of Retailing and Consumer Services",
+      "doi": "https://doi.org/10.1016/j.jretconser.2020.102255",
+      "cited_by": 132,
+      "concepts": [],
+      "apa_reference": "Wided Batat (2020). Pillars of sustainable food experiences in the luxury gastronomy sector: A qualitative exploration of Michelin-starred chefs’ motivations. Journal of Retailing and Consumer Services. https://doi.org/10.1016/j.jretconser.2020.102255",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Journal of Retailing and Consumer Services kaynağında yayımlanan makale (132 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2020), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2020), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Pillars of sustainable food experiences in the luxury gastronomy secto' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
+      "verified_doi": true,
+      "ethical_seal": "6f82b351a98685229d1f636c91cdc3c13b2207b4fc03ce6366ce2b7b2699e2ed"
+    },
+    {
+      "id": "bd5635f2b6ef",
+      "cycle": 3,
+      "branch_id": "seed_gastro_behavior",
+      "domain_label_tr": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
+      "cognitive_frame": "Kuramsal Derinleşme",
+      "work_type": "Makale",
+      "title": "Framing health and taste: How message content and consumer beliefs shape food choice in a gastronomic context",
+      "year": 2026,
+      "authors": [
+        "Hanli Hu",
+        "Youhong Chen",
+        "Yanan Cai",
+        "Yu Cao"
+      ],
+      "journal": "International Journal of Gastronomy and Food Science",
+      "doi": "https://doi.org/10.1016/j.ijgfs.2026.101555",
+      "cited_by": 0,
+      "concepts": [],
+      "apa_reference": "Hanli Hu, Youhong Chen, Yanan Cai vd. (2026). Framing health and taste: How message content and consumer beliefs shape food choice in a gastronomic context. International Journal of Gastronomy and Food Science. https://doi.org/10.1016/j.ijgfs.2026.101555",
+      "summary_tr": "[Araştırma Görevlisi Notu]: International Journal of Gastronomy and Food Science kaynağında yayımlanan makale (0 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2026), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2026), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Framing health and taste: How message content and consumer beliefs sha' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
+      "verified_doi": true,
+      "ethical_seal": "81c2bb549046f5e97ab1a71f6c0b57301cb5e803a7cbb4ce88b361121fe12d0c"
+    },
+    {
+      "id": "1adf53a5ca85",
+      "cycle": 3,
+      "branch_id": "seed_neuro_aesthetics",
+      "domain_label_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
+      "cognitive_frame": "Yanal Merak Dalı",
+      "work_type": "Makale",
+      "title": "Oral Food Perception and the Development of Food Preferences: Innate and Learned Factors",
+      "year": 2024,
+      "authors": [
+        "Elsa Lamy",
+        "David Guedes"
+      ],
+      "journal": "Sensory Evaluation and Consumer Acceptance of New Food Products",
+      "doi": "https://doi.org/10.1039/bk9781839166655-00134",
+      "cited_by": 0,
+      "concepts": [],
+      "apa_reference": "Elsa Lamy, David Guedes (2024). Oral Food Perception and the Development of Food Preferences: Innate and Learned Factors. Sensory Evaluation and Consumer Acceptance of New Food Products. https://doi.org/10.1039/bk9781839166655-00134",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Sensory Evaluation and Consumer Acceptance of New Food Products kaynağında yayımlanan makale (0 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2024), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2024), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Oral Food Perception and the Development of Food Preferences: Innate a' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
+      "verified_doi": true,
+      "ethical_seal": "bc2ee661979bc6a5af62b330a1ea3103910fabb8d180a71778ad2958f4553575"
+    },
+    {
+      "id": "0bded3583fa7",
+      "cycle": 3,
+      "branch_id": "seed_neuro_aesthetics",
+      "domain_label_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
+      "cognitive_frame": "Yanal Merak Dalı",
+      "work_type": "Makale",
+      "title": "Consumer Perception and Acceptance of Foods in Africa",
+      "year": 2024,
+      "authors": [
+        "Keith Tomlins",
+        "Aurélie Bechoff",
+        "Maria João P. Monteiro"
+      ],
+      "journal": "Sensory Evaluation and Consumer Acceptance of New Food Products",
+      "doi": "https://doi.org/10.1039/bk9781839166655-00375",
+      "cited_by": 1,
+      "concepts": [],
+      "apa_reference": "Keith Tomlins, Aurélie Bechoff, Maria João P. Monteiro (2024). Consumer Perception and Acceptance of Foods in Africa. Sensory Evaluation and Consumer Acceptance of New Food Products. https://doi.org/10.1039/bk9781839166655-00375",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Sensory Evaluation and Consumer Acceptance of New Food Products kaynağında yayımlanan makale (1 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2024), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2024), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Consumer Perception and Acceptance of Foods in Africa' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
+      "verified_doi": true,
+      "ethical_seal": "35582ccadb01a863a25a2ef0af85cb261861919e80608f8cbd3bdede0a3749b6"
+    },
     {
       "id": "c8163a3d5b9a",
       "cycle": 2,
