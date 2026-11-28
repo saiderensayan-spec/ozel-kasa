@@ -2,8 +2,8 @@ name: 7-24 Sonsuz Bulut Korteksi ve Etik Öz-Gelişim Döngüsü
 
 on:
   schedule:
-    # Bilgisayar/telefon kapalıyken bile her 2 saatte bir (günde 12 kez, 7/24) bulutta çok çekirdekli çalışır
-    - cron: '17 */2 * * *'
+    # Bilgisayar ve telefon tamamen kapalıyken bile her 45 dakikada bir (günde 32 kez, 7/24) ücretsiz bulutta çalışır
+    - cron: '*/45 * * * *'
   workflow_dispatch:
 
 permissions:

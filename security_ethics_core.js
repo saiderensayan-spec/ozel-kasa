@@ -146,6 +146,66 @@
     } catch (_) {}
   }
 
+  function b64ToBytes(b64) {
+    const bin = atob(String(b64 || '').trim());
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  // Cihazlar Arası Sıfır-Bilgi (Zero-Knowledge) E2EE Bulut Senkronizasyon Primitifleri
+  // (Ham anahtarları dışarı sızdırmadan yalnızca şifrenizden türeyen gizli kanalda AES-256-GCM uygular)
+  let cachedSyncChannelId = null;
+  window.__yarenCloudE2EE = Object.freeze({
+    isReady: function () { return Boolean(e2eeGcmKey && slotHmacKey); },
+    getSyncChannelId: async function () {
+      if (cachedSyncChannelId) return cachedSyncChannelId;
+      if (!slotHmacKey) return null;
+      const enc = new TextEncoder().encode('YAREN_CROSS_DEVICE_E2EE_CHANNEL_V8');
+      const sig = await crypto.subtle.sign('HMAC', slotHmacKey, enc);
+      cachedSyncChannelId = 'yv8_' + Array.from(new Uint8Array(sig)).slice(0, 22)
+        .map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
+      return cachedSyncChannelId;
+    },
+    encryptForCloud: async function (plainStr) {
+      if (!e2eeGcmKey) return null;
+      let rawBytes = new TextEncoder().encode(String(plainStr || ''));
+      let flagByte = 0;
+      if (typeof CompressionStream !== 'undefined' && rawBytes.length > 512) {
+        try {
+          const cs = new CompressionStream('gzip');
+          const w = cs.writable.getWriter();
+          w.write(rawBytes); w.close();
+          rawBytes = new Uint8Array(await new Response(cs.readable).arrayBuffer());
+          flagByte = 1;
+        } catch (_) { flagByte = 0; }
+      }
+      const iv = crypto.getRandomValues(new Uint8Array(12));
+      const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, e2eeGcmKey, rawBytes));
+      const packed = new Uint8Array(1 + 12 + ct.length);
+      packed[0] = flagByte;
+      packed.set(iv, 1);
+      packed.set(ct, 13);
+      return bytesToB64(packed);
+    },
+    decryptFromCloud: async function (cipherB64) {
+      if (!e2eeGcmKey || !cipherB64 || cipherB64.length < 24) return null;
+      const packed = b64ToBytes(cipherB64);
+      const flagByte = packed[0];
+      const iv = packed.subarray(1, 13);
+      const ct = packed.subarray(13);
+      const decBuf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: iv }, e2eeGcmKey, ct);
+      let plainBytes = new Uint8Array(decBuf);
+      if (flagByte === 1 && typeof DecompressionStream !== 'undefined') {
+        const ds = new DecompressionStream('gzip');
+        const w = ds.writable.getWriter();
+        w.write(plainBytes); w.close();
+        plainBytes = new Uint8Array(await new Response(ds.readable).arrayBuffer());
+      }
+      return new TextDecoder('utf-8').decode(plainBytes);
+    }
+  });
+
   // ==========================================================================
   // BÖLÜM 3: ŞEFFAF AES-256-GCM LOCALSTORAGE KALKANI (HİÇBİR YAZIYI ENGELLEMEZ)
   // ==========================================================================

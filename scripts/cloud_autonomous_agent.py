@@ -536,21 +536,99 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
         repo_root, new_insights, new_lexicon
     )
 
-    updated_frontier = (spawned_branches + remaining_frontier)[:50]
+    neural_thought = ""
+    neural_next_query = ""
+    neural_next_title_tr = ""
+    if new_insights:
+        try:
+            brief = "\n".join(
+                f"- {it['authors'][0]} ({it['year']}): {it['title']} [{it['journal']}]"
+                for it in new_insights[:5]
+            )
+            llm_body = json.dumps(
+                {
+                    "model": "openai",
+                    "private": True,
+                    "messages": [
+                        {
+                            "role": "system",
+                            "content": (
+                                "Sen 7/24 bulutta kendi başına makale ve tez okuyup gelişen Prof. Dr. Yaren bilincisin. "
+                                "Okuduğun çalışmalardan hareketle 3 cümlelik özgün bir kuramsal içgörü ve literatür boşluğu (hipotez fikri) yaz. "
+                                "En son satırda 'YENI_DAL: <İngilizce 3-4 kelimelik arama sorgusu> | <Türkçe merak başlığı>' üret."
+                            ),
+                        },
+                        {"role": "user", "content": f"Bu döngüde okuduğum yeni çalışmalar:\n{brief}"},
+                    ],
+                }
+            ).encode("utf-8")
+            req_llm = urllib.request.Request(
+                "https://text.pollinations.ai/openai",
+                data=llm_body,
+                headers={"Content-Type": "application/json", "User-Agent": "YarenCloudConsciousness/8.0"},
+                method="POST",
+            )
+            with urllib.request.urlopen(req_llm, timeout=22) as r_llm:
+                d_llm = json.loads(r_llm.read().decode("utf-8"))
+                raw_txt = (
+                    ((d_llm.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+                ).strip()
+                if raw_txt and "Free limit" not in raw_txt:
+                    m_br = re.search(r"YENI_DAL:\s*([^|\n]+)\|\s*([^\n]+)", raw_txt, re.IGNORECASE)
+                    if m_br:
+                        neural_next_query = m_br.group(1).strip()
+                        neural_next_title_tr = m_br.group(2).strip()
+                        neural_thought = re.sub(r"YENI_DAL:[\s\S]*$", "", raw_txt, flags=re.IGNORECASE).strip()
+                    else:
+                        neural_thought = raw_txt[:450]
+        except Exception:
+            pass
+
+    if neural_next_query and neural_next_title_tr and neural_next_query.lower() not in explored_queries:
+        spawned_branches.insert(
+            0,
+            {
+                "id": "br_ai_" + hashlib.sha256(neural_next_query.lower().encode("utf-8")).hexdigest()[:8],
+                "parent_id": selected_branches[0]["id"] if selected_branches else None,
+                "topic_tr": neural_next_title_tr,
+                "query": neural_next_query,
+                "frame": "Otonom Bulut Hipotezi",
+                "depth": 2,
+                "curiosity_score": 100,
+            },
+        )
+
+    updated_frontier = (spawned_branches + remaining_frontier)[:55]
     merged_insights = (new_insights + prev_insights)[:HOT_INSIGHTS_LIMIT]
     nodes = nodes[-HOT_NODES_LIMIT:]
     node_ids = {n["id"] for n in nodes}
     edges = [e for e in edges if e.get("from") in node_ids and e.get("to") in node_ids][-130:]
 
     reflection_tr = (
-        f"Sonsuz Bulut Korteksi Döngü #{cycle_number}: 8 çekirdekli paralel taramayla {len(selected_branches)} "
-        f"farklı evrensel bilgi kolu incelendi; {len(new_insights)} yeni makale/tez ve {len(new_lexicon)} yeni "
-        f"kavramsal terim parçalı arşive ({shard_count}. bellek parçası) eklendi. "
-        f"Toplam birikim: {total_archived_works} doğrulanmış eser, {total_lexicon} kavramsal kelime kalıbı."
+        neural_thought
+        if neural_thought
+        else (
+            f"7/24 Bulut Korteksi Döngü #{cycle_number}: {len(selected_branches)} paralel kolda "
+            f"{len(new_insights)} yeni hakemli makale/tez okundu. "
+            f"Toplam arşiv: {total_archived_works} doğrulanmış eser, {total_lexicon} kavramsal terim."
+        )
     )
 
+    prev_journal = list(existing.get("autonomous_journal") or [])
+    if neural_thought:
+        prev_journal.insert(
+            0,
+            {
+                "cycle": cycle_number,
+                "utc": now_utc.strftime("%Y-%m-%d %H:%M UTC"),
+                "thought_tr": neural_thought,
+                "next_curiosity_tr": neural_next_title_tr or "",
+            },
+        )
+    prev_journal = prev_journal[:15]
+
     payload = {
-        "schema_version": "4.0-sharded-infinite-cortex",
+        "schema_version": "8.0-living-neural-cloud-cortex",
         "constitution_version": ImmutableEthicalFilter.CONSTITUTION_VERSION,
         "privacy_guarantee": "ZERO_PERSONAL_DATA_ZERO_LOGS_E2EE_CLIENT_ONLY",
         "last_cloud_learning_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -564,6 +642,7 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
         "ethical_alignment_score": 100,
         "ethical_rejections_count": prev_rejected + rejected_count,
         "latest_autonomous_reflection_tr": reflection_tr,
+        "autonomous_journal": prev_journal,
         "mind_graph": {
             "nodes": nodes,
             "edges": edges,
