@@ -1,9 +1,9 @@
-name: 7-24 Bulut Otonom Öğrenme ve Etik Öz-Gelişim Döngüsü
+name: 7-24 Sonsuz Bulut Korteksi ve Etik Öz-Gelişim Döngüsü
 
 on:
   schedule:
-    # Bilgisayar/telefon kapalıyken bile her 4 saatte bir (günde 6 kez, 7/24) bulutta otomatik çalışır
-    - cron: '17 */4 * * *'
+    # Bilgisayar/telefon kapalıyken bile her 2 saatte bir (günde 12 kez, 7/24) bulutta çok çekirdekli çalışır
+    - cron: '17 */2 * * *'
   workflow_dispatch:
 
 permissions:
@@ -16,22 +16,22 @@ concurrency:
 jobs:
   autonomous-study:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
-      - name: Bulut Kasası Kaynağını Al
+      - name: Bulut Kasası ve Korteks Arşivini Al
         uses: actions/checkout@v4
         with:
           ref: gh-pages
 
-      - name: Etik Sınır Kontrolü ve Otonom Akademik Öğrenme Döngüsünü Çalıştır
+      - name: 8 Çekirdekli Evrensel Öğrenme, Kelime Evreni ve Etik Denetim Döngüsünü Çalıştır
         run: python3 scripts/cloud_autonomous_agent.py
 
-      - name: Doğrulanmış Yeni Öğrenimleri Buluta Mühürle (Sıfır Kişisel Veri)
+      - name: Parçalı Korteks Arşivini Buluta Mühürle (Sıfır Çökme & Sıfır Kişisel Veri)
         run: |
-          git config user.name "Otonom Akademik Ajan"
+          git config user.name "Sonsuz Bulut Korteksi"
           git config user.email "noreply@users.noreply.github.com"
-          git add cloud_knowledge_pulse.json
+          git add cloud_knowledge_pulse.json cortex_shards/
           if ! git diff --cached --quiet; then
-            git commit -m "chore(autonomous-mind): yeni dogrulanmis bilimsel sentez [skip ci]"
+            git commit -m "chore(infinite-cortex): yeni evrensel bilgi ve kelime dali [skip ci]"
             git push origin HEAD:gh-pages
           fi

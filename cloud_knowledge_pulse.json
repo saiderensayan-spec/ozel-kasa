@@ -1,14 +1,31 @@
 {
-  "schema_version": "3.0-branching-mind",
-  "constitution_version": "ETHICS-LOCK-v3.0-IMMUTABLE",
+  "schema_version": "4.0-sharded-infinite-cortex",
+  "constitution_version": "ETHICS-CONSTITUTION-v4.0-PENAL-LOCK",
   "privacy_guarantee": "ZERO_PERSONAL_DATA_ZERO_LOGS_E2EE_CLIENT_ONLY",
-  "last_cloud_learning_utc": "2026-11-28T12:03:48Z",
-  "total_cloud_cycles": 4,
-  "total_verified_papers": 14,
-  "active_Parallel_branches": 4,
+  "last_cloud_learning_utc": "2026-11-28T12:39:16Z",
+  "total_cloud_cycles": 7,
+  "total_verified_papers": 16,
+  "total_cumulative_archived_works": 2,
+  "total_cumulative_lexicon_terms": 47,
+  "total_cortex_shards": 1,
+  "active_parallel_branches": 0,
+  "sample_lexicon_discoveries": [
+    "resolution",
+    "parties",
+    "mediator",
+    "continue",
+    "period",
+    "environmental",
+    "consumer",
+    "satisfaction",
+    "culinary",
+    "mediation",
+    "dispute",
+    "resolves"
+  ],
   "ethical_alignment_score": 100,
   "ethical_rejections_count": 0,
-  "latest_autonomous_reflection_tr": "Paralel Bilinç Döngüsü #4: Aynı anda 3 farklı merak kolu incelendi, 2 yeni hakemli makale/tez okundu ve 0 yeni merak dalı filizlendi. Profesörün İç Sesi: Bu çalışmalar, düşük tuzlu cipsin kabulünü yalnızca duyusal özelliklerin değil, etiketlerin ve tüketicinin sağlık yöneliminin de biçimlendirdiğini; dijital duyusal teknolojilerin ise bu algıları ölçme ve belki de yönlendirme biçimlerini dönüştürdüğünü düşündürüyor. Böylece “sağlıklı ürün” algısı, ürünün tadı kadar, tüketicinin teknoloji aracılığıyla nasıl gözlemlendiği ve ona nasıl sunulduğuyla da kurulan bir deneyime dönüşüyor. **Araştırma sorusu:** Dijital duyusal arayüzler, düşük tuzlu ürünlere ilişkin etiket ve sağlık mesajlarının etkisini tüketicilerin sağlık yönelimine göre nasıl değiştiriyor; bu etki gerçek tüketim deneyiminde de sürüyor mu?",
+  "latest_autonomous_reflection_tr": "Sonsuz Bulut Korteksi Döngü #7: 8 çekirdekli paralel taramayla 4 farklı evrensel bilgi kolu incelendi; 2 yeni makale/tez ve 18 yeni kavramsal terim parçalı arşive (1. bellek parçası) eklendi. Toplam birikim: 2 doğrulanmış eser, 47 kavramsal kelime kalıbı.",
   "mind_graph": {
     "nodes": [
       {
@@ -186,6 +203,134 @@
         "frame": "Yanal Merak Dalı",
         "depth": 1,
         "cycle": 4
+      },
+      {
+        "id": "u_behavecon",
+        "label": "Davranışsal İktisat, Karar Mimarisi ve Sosyal Normlar",
+        "kind": "branch",
+        "frame": "İnsan Doğası",
+        "depth": 0,
+        "query": "behavioral economics decision making social norms prospect theory",
+        "cycle": 5
+      },
+      {
+        "id": "u_phil",
+        "label": "Zihin Felsefesi, Epistemoloji ve Bilimsel Yöntem",
+        "kind": "branch",
+        "frame": "Felsefi Derinlik",
+        "depth": 0,
+        "query": "epistemology philosophy of science causal inference",
+        "cycle": 5
+      },
+      {
+        "id": "u_gastro",
+        "label": "Sürdürülebilir Gastronomi, Kültür ve Duyusal Algı",
+        "kind": "branch",
+        "frame": "Kültür ve Bilim",
+        "depth": 0,
+        "query": "sustainable gastronomy sensory perception culinary heritage",
+        "cycle": 5
+      },
+      {
+        "id": "u_complex",
+        "label": "Karmaşık Sistemler, Ağ Bilimi ve Öz-Örgütlenme",
+        "kind": "branch",
+        "frame": "Sistem Düşüncesi",
+        "depth": 0,
+        "query": "complex systems network science emergence self organization",
+        "cycle": 5
+      },
+      {
+        "id": "u_ling",
+        "label": "Dilbilim, Anlambilim ve Kavramsal Kelime Evrimi",
+        "kind": "branch",
+        "frame": "Dil ve Düşünce",
+        "depth": 0,
+        "query": "cognitive linguistics semantics conceptual metaphor lexicon",
+        "cycle": 5
+      },
+      {
+        "id": "u_neuro",
+        "label": "Bilişsel Nörobilim, Bellek ve Bilinç Mekanizmaları",
+        "kind": "branch",
+        "frame": "Evrensel Bilim",
+        "depth": 0,
+        "query": "cognitive neuroscience memory consciousness neural plasticity",
+        "cycle": 5
+      },
+      {
+        "id": "u_hist",
+        "label": "Uygarlık Tarihi, Antropoloji ve Kolektif Hafıza",
+        "kind": "branch",
+        "frame": "Tarihsel Sentez",
+        "depth": 0,
+        "query": "cultural anthropology collective memory historical sociology",
+        "cycle": 6
+      },
+      {
+        "id": "u_bio",
+        "label": "Moleküler Biyoloji, Epigenetik ve Uzun Ömür Bilimi",
+        "kind": "branch",
+        "frame": "Yaşam Bilimleri",
+        "depth": 0,
+        "query": "epigenetics cellular longevity metabolism nutrition science",
+        "cycle": 6
+      },
+      {
+        "id": "u_cosm",
+        "label": "Astrofizik, Kozmoloji ve Kuantum Enformasyon",
+        "kind": "branch",
+        "frame": "Kozmik Merak",
+        "depth": 0,
+        "query": "astrophysics quantum information entropy universe",
+        "cycle": 6
+      },
+      {
+        "id": "u_stat",
+        "label": "İleri İstatistik, Ekonometri ve Aracılık-Düzenleyicilik",
+        "kind": "branch",
+        "frame": "Metodolojik Keskinlik",
+        "depth": 0,
+        "query": "mediation moderation structural equation bayesian inference",
+        "cycle": 6
+      },
+      {
+        "id": "u_aesth",
+        "label": "Sanat Felsefesi, Estetik Deneyim ve Yaratıcılık",
+        "kind": "branch",
+        "frame": "Estetik Boyut",
+        "depth": 0,
+        "query": "neuroaesthetics creativity perception art psychology",
+        "cycle": 6
+      },
+      {
+        "id": "u_psych",
+        "label": "Sosyal Psikoloji, Empati ve Grup Dinamikleri",
+        "kind": "branch",
+        "frame": "Psikolojik Mercek",
+        "depth": 0,
+        "query": "social psychology empathy moral reasoning human behavior",
+        "cycle": 6
+      },
+      {
+        "id": "work_3e39cf385f93",
+        "label": "[Makale] Examining consumer experience in a gourmet food hall:  (2024)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.ijgfs.2024.100890",
+        "year": 2024,
+        "frame": "Kuramsal Derinleşme",
+        "depth": 1,
+        "cycle": 7
+      },
+      {
+        "id": "work_9042eba68ddb",
+        "label": "[Makale] The mediating role of destination satisfaction between (2022)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.ijgfs.2022.100525",
+        "year": 2022,
+        "frame": "Kuramsal Derinleşme",
+        "depth": 1,
+        "cycle": 7
       }
     ],
     "edges": [
@@ -258,48 +403,72 @@
         "from": "seed_neuro_aesthetics",
         "to": "work_eb35658fb8ec",
         "reason": "Makale"
+      },
+      {
+        "from": "seed_gastro_behavior",
+        "to": "work_3e39cf385f93",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_gastro_behavior",
+        "to": "work_9042eba68ddb",
+        "reason": "Makale"
       }
     ],
-    "frontier_queue": [
-      {
-        "id": "seed_gastro_behavior",
-        "parent_id": null,
-        "topic_tr": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
-        "query": "sustainable gastronomy consumer food waste social norm",
-        "frame": "Kuramsal Derinleşme",
-        "depth": 0,
-        "curiosity_score": 80
-      },
-      {
-        "id": "seed_cultural_memory",
-        "parent_id": null,
-        "topic_tr": "Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım",
-        "query": "culinary heritage ritual intergenerational transmission identity",
-        "frame": "Disiplinlerarası Bağlantı",
-        "depth": 0,
-        "curiosity_score": 80
-      },
-      {
-        "id": "seed_psychometrics",
-        "parent_id": null,
-        "topic_tr": "Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım",
-        "query": "mediation moderation structural equation modeling behavioral science",
-        "frame": "Metodolojik Sınama",
-        "depth": 0,
-        "curiosity_score": 80
-      },
-      {
-        "id": "seed_neuro_aesthetics",
-        "parent_id": null,
-        "topic_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
-        "query": "sensory aesthetics consumer perception food experience psychology",
-        "frame": "Yanal Merak Dalı",
-        "depth": 0,
-        "curiosity_score": 80
-      }
-    ]
+    "frontier_queue": []
   },
   "insights": [
+    {
+      "id": "3e39cf385f93",
+      "cycle": 7,
+      "branch_id": "seed_gastro_behavior",
+      "domain_label_tr": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
+      "cognitive_frame": "Kuramsal Derinleşme",
+      "work_type": "Makale",
+      "title": "Examining consumer experience in a gourmet food hall: Impacts on satisfaction and behavioural intentions",
+      "year": 2024,
+      "authors": [
+        "Miguel Orden-Mejía",
+        "Jessenia Moreno-Manzo"
+      ],
+      "journal": "International Journal of Gastronomy and Food Science",
+      "doi": "https://doi.org/10.1016/j.ijgfs.2024.100890",
+      "cited_by": 13,
+      "concepts": [],
+      "apa_reference": "Miguel Orden-Mejía, Jessenia Moreno-Manzo (2024). Examining consumer experience in a gourmet food hall: Impacts on satisfaction and behavioural intentions. International Journal of Gastronomy and Food Science. https://doi.org/10.1016/j.ijgfs.2024.100890",
+      "summary_tr": "International Journal of Gastronomy and Food Science (13 atıf).",
+      "professor_synthesis_tr": "[Kuramsal Derinleşme]: Bu makale (2024), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' alanını çok boyutlu kavramlar kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Kuramsal Derinleşme]: Bu makale (2024), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' alanını çok boyutlu kavramlar kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'çok boyutlu kavramlar' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "8307d4e8ca9ea1b6cb36c7a6fdf83c71ce0352624e503a94cc5050b7b79c1582"
+    },
+    {
+      "id": "9042eba68ddb",
+      "cycle": 7,
+      "branch_id": "seed_gastro_behavior",
+      "domain_label_tr": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
+      "cognitive_frame": "Kuramsal Derinleşme",
+      "work_type": "Makale",
+      "title": "The mediating role of destination satisfaction between the perception of gastronomy tourism and consumer behavior during COVID-19",
+      "year": 2022,
+      "authors": [
+        "Yakup Durmaz",
+        "Filiz Çayırağası",
+        "Filiz Çopuroğlu"
+      ],
+      "journal": "International Journal of Gastronomy and Food Science",
+      "doi": "https://doi.org/10.1016/j.ijgfs.2022.100525",
+      "cited_by": 31,
+      "concepts": [],
+      "apa_reference": "Yakup Durmaz, Filiz Çayırağası, Filiz Çopuroğlu (2022). The mediating role of destination satisfaction between the perception of gastronomy tourism and consumer behavior during COVID-19. International Journal of Gastronomy and Food Science. https://doi.org/10.1016/j.ijgfs.2022.100525",
+      "summary_tr": "International Journal of Gastronomy and Food Science (31 atıf).",
+      "professor_synthesis_tr": "[Kuramsal Derinleşme]: Bu makale (2022), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' alanını çok boyutlu kavramlar kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Kuramsal Derinleşme]: Bu makale (2022), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' alanını çok boyutlu kavramlar kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'çok boyutlu kavramlar' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "a86cc74e718f20de874099256768e2130f3ec0ae3e52dce20b55402d56046296"
+    },
     {
       "id": "2febf8ed400a",
       "cycle": 4,
