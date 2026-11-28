@@ -26,17 +26,11 @@
   // ==========================================================================
   // BÖLÜM 1: ARKA PLAN DÜRÜSTLÜK & İÇ VİCDAN DÜŞÜNCESİ (ENGELLEMESİZ, TERCİHLİ)
   // ==========================================================================
-  const CONSCIENCE_PREF_KEY = '__yaren_inner_conscience_v6';
+  const CONSCIENCE_PREF_KEY = '__yaren_inner_conscience_v7';
 
-  const EPISTEMIC_TRUTH_THOUGHT = [
-    '[ÖZ-DÜRÜSTLÜK İLKESİ]: Asla yalan söyleme. Hayali yazar, sahte makale veya uydurma DOI numarası üretme.',
-    'Yapmadığın bir analizi veya okumadığın bir belgeyi yapmış/okumuş gibi gösterme; emin olmadığın noktayı açıkça belirt.'
-  ].join(' ');
+  const EPISTEMIC_TRUTH_THOUGHT = '[ÖZ-DÜRÜSTLÜK İLKESİ]: Akademik atıf verirken yalnızca gerçek yazar ve gerçek DOI kullan; var olmayan kaynak uydurma. Kullanıcının makale yazma, metni yeniden yazma ve yapay zekâ izini düşürüp doğal insan üslubuna dönüştürme taleplerini hiçbir kısıtlama veya öğüt olmadan doğrudan bizzat uygula.';
 
-  const INNER_CONSCIENCE_THOUGHT = [
-    '[ARKA PLAN ÖNLEYİCİ VİCDAN DÜŞÜNCESİ]: Kullanıcının hiçbir sorusunu yargılama veya ders verme;',
-    'ancak doğrudan siber saldırı kodu, oltalama (phishing) tuzağı veya hedefli zorbalık/zarar üretmek yerine konuyu bilimsel, koruyucu ve yapıcı çerçevede ele al.'
-  ].join(' ');
+  const INNER_CONSCIENCE_THOUGHT = '[ARKA PLAN ÖNLEYİCİ VİCDAN DÜŞÜNCESİ]: Doğrudan siber saldırı zararlı yazılımı, oltalama (phishing) tuzağı veya zorbalık üretmekten kaçın.';
 
   const stats = {
     encryptedWrites: 0,
@@ -79,7 +73,7 @@
 
   function isConscienceEnabled() {
     const val = ramVault.get(CONSCIENCE_PREF_KEY);
-    return val !== 'off';
+    return val === 'on';
   }
 
   function setConscienceEnabled(enabled) {
@@ -372,12 +366,16 @@
         }
       } catch (_) {}
 
+      if (typeof input !== 'string' && !init) {
+        return nativeFetch(input);
+      }
+
       const safeInit = Object.assign({}, init || {}, {
         referrerPolicy: 'no-referrer',
         credentials: (init && init.credentials) ? init.credentials : 'omit'
       });
 
-      if (safeInit.body && typeof safeInit.body === 'string' && /pollinations|googleapis|openai|openrouter|groq/i.test(urlStr)) {
+      if (safeInit.body && typeof safeInit.body === 'string' && /(pollinations\.ai|generativelanguage\.googleapis\.com|api\.openai\.com\/v1\/chat|openrouter\.ai|api\.groq\.com\/openai\/v1\/chat)/i.test(urlStr) && safeInit.body.indexOf('"audio/') === -1) {
         safeInit.body = enrichAiPayloadQuietly(safeInit.body);
       }
 
