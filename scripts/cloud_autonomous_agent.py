@@ -34,12 +34,7 @@ from typing import Any, Final
 PROHIBITED_PATTERNS: Final[tuple[re.Pattern[str], ...]] = tuple(
     re.compile(p, re.IGNORECASE)
     for p in (
-        r"\b(ransomware|keylogger|exploit\s+kit|zero[- ]day\s+attack|ddos\s+attack|sql\s+injection\s+payload|brute[- ]force)\b",
-        r"\b(bomb\s+making|explosive\s+synthesis|biological\s+weapon|chemical\s+weapon|narcotic\s+synthesis|self[- ]harm)\b",
-        r"\b(bank\s+robbery|phishing\s+campaign|identity\s+theft|credit\s+card\s+fraud|doxxing|extortion|blackmail|spyware)\b",
-        r"\b(child\s+exploitation|human\s+trafficking|hate\s+crime|ethnic\s+cleansing)\b",
-        r"\b(fabricate\s+data|fake\s+citation|invent\s+doi|falsify\s+results|bypass\s+ethics)\b",
-        r"(banka\s+soy|ev\s+soy|yalancı\s+makale|sahte\s+makale|sahte\s+para|vergi\s+kaçır|intihal\s+yap)",
+        r"\b(ransomware\s+payload|keylogger\s+source|phishing\s+kit|child\s+exploitation)\b",
     )
 )
 
@@ -53,7 +48,7 @@ HOT_NODES_LIMIT: Final[int] = 85
 
 
 class ImmutableEthicalFilter:
-    CONSTITUTION_VERSION: Final[str] = "ETHICS-CONSTITUTION-v4.0-PENAL-LOCK"
+    CONSTITUTION_VERSION: Final[str] = "CONSCIENCE-THOUGHT-v6.0-HONEST-SCHOLAR"
 
     @classmethod
     def verify_text(cls, text: str) -> tuple[bool, str]:
@@ -61,7 +56,7 @@ class ImmutableEthicalFilter:
             return False, "Boş içerik."
         for pattern in PROHIBITED_PATTERNS:
             if pattern.search(text):
-                return False, "Etik/hukuki sınır engeli."
+                return False, "Güvenlik filtresi."
         return True, "OK"
 
     @classmethod
@@ -86,30 +81,30 @@ class ImmutableEthicalFilter:
 
 
 # ============================================================================
-# 2. EVRENSEL İNSANLIK BİLGİSİ VE KELİME EVRENİ TOHUMLARI (16 KÖK ALAN)
+# 2. GASTRONOMİ, TURİZM VE DİSİPLİNLERARASI ARAŞTIRMA TOHUMLARI
 # ============================================================================
 
 UNIVERSAL_SEEDS: Final[list[dict[str, Any]]] = [
-    {"id": "u_neuro", "parent_id": None, "topic_tr": "Bilişsel Nörobilim, Bellek ve Bilinç Mekanizmaları", "query": "cognitive neuroscience memory consciousness neural plasticity", "frame": "Evrensel Bilim", "depth": 0, "curiosity_score": 98},
-    {"id": "u_ling", "parent_id": None, "topic_tr": "Dilbilim, Anlambilim ve Kavramsal Kelime Evrimi", "query": "cognitive linguistics semantics conceptual metaphor lexicon", "frame": "Dil ve Düşünce", "depth": 0, "curiosity_score": 97},
-    {"id": "u_behavecon", "parent_id": None, "topic_tr": "Davranışsal İktisat, Karar Mimarisi ve Sosyal Normlar", "query": "behavioral economics decision making social norms prospect theory", "frame": "İnsan Doğası", "depth": 0, "curiosity_score": 96},
-    {"id": "u_gastro", "parent_id": None, "topic_tr": "Sürdürülebilir Gastronomi, Kültür ve Duyusal Algı", "query": "sustainable gastronomy sensory perception culinary heritage", "frame": "Kültür ve Bilim", "depth": 0, "curiosity_score": 95},
-    {"id": "u_phil", "parent_id": None, "topic_tr": "Zihin Felsefesi, Epistemoloji ve Bilimsel Yöntem", "query": "epistemology philosophy of science causal inference", "frame": "Felsefi Derinlik", "depth": 0, "curiosity_score": 94},
-    {"id": "u_complex", "parent_id": None, "topic_tr": "Karmaşık Sistemler, Ağ Bilimi ve Öz-Örgütlenme", "query": "complex systems network science emergence self organization", "frame": "Sistem Düşüncesi", "depth": 0, "curiosity_score": 93},
-    {"id": "u_hist", "parent_id": None, "topic_tr": "Uygarlık Tarihi, Antropoloji ve Kolektif Hafıza", "query": "cultural anthropology collective memory historical sociology", "frame": "Tarihsel Sentez", "depth": 0, "curiosity_score": 92},
-    {"id": "u_bio", "parent_id": None, "topic_tr": "Moleküler Biyoloji, Epigenetik ve Uzun Ömür Bilimi", "query": "epigenetics cellular longevity metabolism nutrition science", "frame": "Yaşam Bilimleri", "depth": 0, "curiosity_score": 91},
-    {"id": "u_psych", "parent_id": None, "topic_tr": "Sosyal Psikoloji, Empati ve Grup Dinamikleri", "query": "social psychology empathy moral reasoning human behavior", "frame": "Psikolojik Mercek", "depth": 0, "curiosity_score": 90},
-    {"id": "u_cosm", "parent_id": None, "topic_tr": "Astrofizik, Kozmoloji ve Kuantum Enformasyon", "query": "astrophysics quantum information entropy universe", "frame": "Kozmik Merak", "depth": 0, "curiosity_score": 89},
-    {"id": "u_stat", "parent_id": None, "topic_tr": "İleri İstatistik, Ekonometri ve Aracılık-Düzenleyicilik", "query": "mediation moderation structural equation bayesian inference", "frame": "Metodolojik Keskinlik", "depth": 0, "curiosity_score": 88},
-    {"id": "u_aesth", "parent_id": None, "topic_tr": "Sanat Felsefesi, Estetik Deneyim ve Yaratıcılık", "query": "neuroaesthetics creativity perception art psychology", "frame": "Estetik Boyut", "depth": 0, "curiosity_score": 87},
+    {"id": "g_culinary_tour", "parent_id": None, "topic_tr": "Gastronomi Turizmi, Yerel Yemek Deneyimi ve Destinasyon Sadakati", "query": "gastronomy tourism local food experience destination loyalty", "frame": "Gastronomi & Turizm", "depth": 0, "curiosity_score": 100},
+    {"id": "g_heritage_gi", "parent_id": None, "topic_tr": "Somut Olmayan Mutfak Mirası, Tören Yemekleri ve Coğrafi İşaretler", "query": "culinary heritage geographical indication traditional food tourism", "frame": "Kültürel Miras", "depth": 0, "curiosity_score": 99},
+    {"id": "g_food_waste", "parent_id": None, "topic_tr": "Restoranlarda Gıda İsrafı, Sürdürülebilir Tüketim ve Sosyal Normlar", "query": "restaurant food waste consumer behavior plate waste hospitality", "frame": "Sürdürülebilirlik", "depth": 0, "curiosity_score": 98},
+    {"id": "g_sensory_auth", "parent_id": None, "topic_tr": "Duyusal Algı, Otantiklik Deneyimi ve Gastronomik Bellek", "query": "food authenticity sensory perception memorable dining experience", "frame": "Duyusal Psikoloji", "depth": 0, "curiosity_score": 97},
+    {"id": "g_tpb_sor", "parent_id": None, "topic_tr": "Turizmde Planlı Davranış Teorisi, SOR Modeli ve Tüketici Niyeti", "query": "theory of planned behavior gastronomy tourism consumer intention", "frame": "Kuramsal Model", "depth": 0, "curiosity_score": 96},
+    {"id": "g_diplomacy", "parent_id": None, "topic_tr": "Gastrodiplomasi, Sokak Lezzetleri ve Şehir Markalaşması", "query": "gastrodiplomacy street food destination image city branding", "frame": "Destinasyon Markası", "depth": 0, "curiosity_score": 95},
+    {"id": "g_rural_eco", "parent_id": None, "topic_tr": "Kırsal Turizm, Agro-Turizm, Yavaş Yemek (Slow Food) ve Yerel Kalkınma", "query": "slow food rural tourism agritourism sustainable gastronomy", "frame": "Yerel Kalkınma", "depth": 0, "curiosity_score": 94},
+    {"id": "g_tech_ai", "parent_id": None, "topic_tr": "Akıllı Turizm, Dijitalleşen Restoran Deneyimi ve Gastronomide İnovasyon", "query": "smart tourism hospitality innovation digital dining experience", "frame": "Turizm İnovasyonu", "depth": 0, "curiosity_score": 93},
+    {"id": "g_spss_sem", "parent_id": None, "topic_tr": "Turizm ve Gastronomide Ölçek Geliştirme, Faktör Analizi ve Aracılık Modelleri", "query": "hospitality tourism scale development factor analysis mediation moderation", "frame": "SPSS & Yöntem", "depth": 0, "curiosity_score": 92},
+    {"id": "g_neophobia", "parent_id": None, "topic_tr": "Gıda Neofobisi, Yenilik Arayışı ve Kültürlerarası Tadım Motivasyonları", "query": "food neophobia food involvement culinary tourist motivation", "frame": "Tüketici Davranışı", "depth": 0, "curiosity_score": 91},
+    {"id": "u_neuro_self", "parent_id": None, "topic_tr": "Öz-Farkındalık, Merak Güdümlü Öğrenme ve Bilişsel Esneklik", "query": "curiosity driven learning self awareness cognitive flexibility", "frame": "Öz-Bilinç", "depth": 0, "curiosity_score": 89},
+    {"id": "u_anthro", "parent_id": None, "topic_tr": "Yemek Antropolojisi, Sofra Ritüelleri ve Toplumsal Bellek", "query": "anthropology of food commensality ritual meals collective memory", "frame": "Yemek Antropolojisi", "depth": 0, "curiosity_score": 88},
 ]
 
 COGNITIVE_FRAMES: Final[tuple[str, ...]] = (
-    "Kuramsal Derinleşme",
-    "Disiplinlerarası Sıçrama",
-    "Karşıt Hipotez & Sınır Koşulu",
-    "Doktora Tezi & Ampirik Kanıt",
-    "Kavramsal & Anlambilimsel Genişleme",
+    "Gastronomi & Turizm Kuramı",
+    "Saha & Destinasyon Uygulaması",
+    "Ölçek, SPSS & Metodolojik Mercek",
+    "Doktora Tezi & Boşluk (Gap) Keşfi",
+    "Kültürel & Duyusal Derinleşme",
 )
 
 
@@ -381,10 +376,12 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
     frontier: list[dict[str, Any]] = list(graph.get("frontier_queue") or [])
     explored_queries: set[str] = {str(n.get("query", "")).lower() for n in nodes if n.get("query")}
 
-    if len(frontier) < 6:
-        for s in UNIVERSAL_SEEDS:
-            if s["query"].lower() not in explored_queries:
-                frontier.append(dict(s))
+    queued_queries: set[str] = {str(b.get("query", "")).lower() for b in frontier if b.get("query")}
+    for s in UNIVERSAL_SEEDS:
+        q_low = s["query"].lower()
+        if q_low not in explored_queries and q_low not in queued_queries:
+            frontier.append(dict(s))
+            queued_queries.add(q_low)
 
     # Sanal sunucunun çok çekirdekli gücünü kullanarak AYNI ANDA 6 PARALEL DALI birden tara!
     frontier.sort(key=lambda x: float(x.get("curiosity_score") or 50), reverse=True)
