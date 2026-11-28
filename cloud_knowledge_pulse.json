@@ -2,13 +2,90 @@
   "schema_version": "2.0",
   "constitution_version": "ETHICS-LOCK-v2.0-IMMUTABLE",
   "privacy_guarantee": "ZERO_PERSONAL_DATA_ZERO_LOGS_E2EE_CLIENT_ONLY",
-  "last_cloud_learning_utc": "2026-11-28T11:00:54Z",
-  "total_cloud_cycles": 3,
-  "total_verified_papers": 10,
+  "last_cloud_learning_utc": "2026-11-28T11:10:04Z",
+  "total_cloud_cycles": 4,
+  "total_verified_papers": 14,
   "ethical_alignment_score": 100,
   "ethical_rejections_count": 0,
-  "latest_autonomous_reflection_tr": "Döngü #3: 'Nicel Araştırma Yöntemleri, Aracılık-Düzenleyicilik ve Psikometri' ile 'Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği' literatürleri çapraz incelendi. Toplam 4 yeni doğrulanmış DOI'li akademik çalışma etik denetimden (%100 uyum) geçirilerek bilgi tabanına eklendi. Kişisel veri veya oturum izi kaydı: SIFIR.",
+  "latest_autonomous_reflection_tr": "Döngü #4: 'Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği' ile 'Bilimsel Araştırma Etiği, Tekrarlanabilirlik ve Yapay Zekâ Yönetişimi' literatürleri çapraz incelendi. Toplam 4 yeni doğrulanmış DOI'li akademik çalışma etik denetimden (%100 uyum) geçirilerek bilgi tabanına eklendi. Kişisel veri veya oturum izi kaydı: SIFIR.",
   "insights": [
+    {
+      "id": "091bfaeb7184",
+      "cycle": 4,
+      "domain_id": "qualitative_methodology",
+      "domain_label_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği",
+      "title": "Rigor, Trustworthiness, and Credibility in Qualitative Research: The Qualitative Forensic Audit Trail Tool—Artificial Intelligence (QFATT-AI)",
+      "year": 2026,
+      "authors": [
+        "David C. Coker"
+      ],
+      "journal": "International Research in Education",
+      "doi": "https://doi.org/10.5296/ire.v14i1.23507",
+      "cited_by": 2,
+      "apa_reference": "David C. Coker (2026). Rigor, Trustworthiness, and Credibility in Qualitative Research: The Qualitative Forensic Audit Trail Tool—Artificial Intelligence (QFATT-AI). International Research in Education. https://doi.org/10.5296/ire.v14i1.23507",
+      "summary_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği alanında 2026 yılında 'International Research in Education' yayınında yer alan ve 2 bilimsel atıf alan çalışma incelendi.",
+      "methodological_takeaway_tr": "Yarı yapılandırılmış görüşmelerde örneklem doygunluğu, kodlayıcılar arası tutarlılık ve katılımcı bağlamının korunması nitel bulguların inandırıcılığını güçlendirir.",
+      "verified_doi": true,
+      "ethical_seal": "887b88f76dc7fdfb31a59a2be9efcb2e06525606cc96d6f6e44f00938c973e89"
+    },
+    {
+      "id": "e4154d73dcae",
+      "cycle": 4,
+      "domain_id": "qualitative_methodology",
+      "domain_label_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği",
+      "title": "Designing semi-structured interview guides for interpretative phenomenological analysis and reflexive thematic analysis: a practical guide",
+      "year": 2026,
+      "authors": [
+        "Elly Phillips",
+        "Fiona Holland"
+      ],
+      "journal": "Qualitative Research in Psychology",
+      "doi": "https://doi.org/10.1080/14780887.2026.2719595",
+      "cited_by": 1,
+      "apa_reference": "Elly Phillips, Fiona Holland (2026). Designing semi-structured interview guides for interpretative phenomenological analysis and reflexive thematic analysis: a practical guide. Qualitative Research in Psychology. https://doi.org/10.1080/14780887.2026.2719595",
+      "summary_tr": "Nitel Saha Araştırması, Tematik Analiz ve Araştırmacı Düşünümselliği alanında 2026 yılında 'Qualitative Research in Psychology' yayınında yer alan ve 1 bilimsel atıf alan çalışma incelendi.",
+      "methodological_takeaway_tr": "Yarı yapılandırılmış görüşmelerde örneklem doygunluğu, kodlayıcılar arası tutarlılık ve katılımcı bağlamının korunması nitel bulguların inandırıcılığını güçlendirir.",
+      "verified_doi": true,
+      "ethical_seal": "ccbb1ba109417b66c6b4d5de30a2f253fa0cac57184e630933caea9d087c8ce7"
+    },
+    {
+      "id": "5b76c10ff82b",
+      "cycle": 4,
+      "domain_id": "research_ethics_integrity",
+      "domain_label_tr": "Bilimsel Araştırma Etiği, Tekrarlanabilirlik ve Yapay Zekâ Yönetişimi",
+      "title": "Building Trust through Transparent AI Governance: Embedding Ethical Oversight into Academic Curricula Development",
+      "year": 2025,
+      "authors": [
+        "Kelechi Ekuma"
+      ],
+      "journal": "International Conference on AI Research",
+      "doi": "https://doi.org/10.34190/icair.5.1.4316",
+      "cited_by": 1,
+      "apa_reference": "Kelechi Ekuma (2025). Building Trust through Transparent AI Governance: Embedding Ethical Oversight into Academic Curricula Development. International Conference on AI Research. https://doi.org/10.34190/icair.5.1.4316",
+      "summary_tr": "Bilimsel Araştırma Etiği, Tekrarlanabilirlik ve Yapay Zekâ Yönetişimi alanında 2025 yılında 'International Conference on AI Research' yayınında yer alan ve 1 bilimsel atıf alan çalışma incelendi.",
+      "methodological_takeaway_tr": "Bilimsel üretimde tam metin doğrulaması, şeffaf veri raporlaması ve değiştirilemez etik sınırlar akademik güvenilirliğin temel taşıdır.",
+      "verified_doi": true,
+      "ethical_seal": "5071153a06f1058d7acfdbc83bdd231f8ce51e7523630ac4184f671a76c83a41"
+    },
+    {
+      "id": "cd5b069d27fa",
+      "cycle": 4,
+      "domain_id": "research_ethics_integrity",
+      "domain_label_tr": "Bilimsel Araştırma Etiği, Tekrarlanabilirlik ve Yapay Zekâ Yönetişimi",
+      "title": "Advancing AI Text Checkers: Future Directions, Ethical Governance, and Human–AI Integration",
+      "year": 2026,
+      "authors": [
+        "Robb Shawe"
+      ],
+      "journal": "Journal of Information Technology and Integrity",
+      "doi": "https://doi.org/10.33790/jiti1100115",
+      "cited_by": 0,
+      "apa_reference": "Robb Shawe (2026). Advancing AI Text Checkers: Future Directions, Ethical Governance, and Human–AI Integration. Journal of Information Technology and Integrity. https://doi.org/10.33790/jiti1100115",
+      "summary_tr": "Bilimsel Araştırma Etiği, Tekrarlanabilirlik ve Yapay Zekâ Yönetişimi alanında 2026 yılında 'Journal of Information Technology and Integrity' yayınında yer alan ve 0 bilimsel atıf alan çalışma incelendi.",
+      "methodological_takeaway_tr": "Bilimsel üretimde tam metin doğrulaması, şeffaf veri raporlaması ve değiştirilemez etik sınırlar akademik güvenilirliğin temel taşıdır.",
+      "verified_doi": true,
+      "ethical_seal": "ccf8a703caeb6cbc2fc8fd53898f3534cde444310344278865cac232ee870bd4"
+    },
     {
       "id": "03c3c8a9cf0c",
       "cycle": 3,
