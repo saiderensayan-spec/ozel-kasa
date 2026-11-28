@@ -1057,6 +1057,21 @@
       };
     });
 
+    window.openYarenSecurityDrawer = function (tabName, focusPass) {
+      if (tabName === 'e2ee' || tabName === 'ethics' || tabName === 'mind') {
+        activeTab = tabName;
+        shadow.querySelectorAll('.tab').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-tab') === activeTab);
+        });
+      }
+      drawer.classList.add('open');
+      renderActiveTab();
+      if (focusPass) {
+        const inp = shadow.getElementById('newPass1');
+        if (inp) setTimeout(function () { inp.focus(); }, 60);
+      }
+    };
+
     renderActiveTab();
   }
 
