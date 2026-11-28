@@ -2,79 +2,32 @@
   "schema_version": "4.0-sharded-infinite-cortex",
   "constitution_version": "CONSCIENCE-THOUGHT-v6.0-HONEST-SCHOLAR",
   "privacy_guarantee": "ZERO_PERSONAL_DATA_ZERO_LOGS_E2EE_CLIENT_ONLY",
-  "last_cloud_learning_utc": "2026-11-28T16:08:02Z",
-  "total_cloud_cycles": 11,
-  "total_verified_papers": 38,
-  "total_cumulative_archived_works": 24,
-  "total_cumulative_lexicon_terms": 93,
+  "last_cloud_learning_utc": "2026-11-28T16:59:55Z",
+  "total_cloud_cycles": 12,
+  "total_verified_papers": 45,
+  "total_cumulative_archived_works": 36,
+  "total_cumulative_lexicon_terms": 105,
   "total_cortex_shards": 1,
-  "active_parallel_branches": 6,
+  "active_parallel_branches": 12,
   "sample_lexicon_discoveries": [
+    "research",
+    "management",
     "tourism",
-    "gastronomy",
-    "geography",
-    "humanities",
-    "plant",
-    "business",
-    "concept",
-    "culture",
-    "travel",
-    "plants",
-    "roots",
-    "above"
+    "generative",
+    "reality",
+    "language",
+    "models",
+    "artificial",
+    "intelligence",
+    "innovation",
+    "future",
+    "academic"
   ],
   "ethical_alignment_score": 100,
   "ethical_rejections_count": 0,
-  "latest_autonomous_reflection_tr": "Sonsuz Bulut Korteksi Döngü #11: 8 çekirdekli paralel taramayla 6 farklı evrensel bilgi kolu incelendi; 6 yeni makale/tez ve 18 yeni kavramsal terim parçalı arşive (1. bellek parçası) eklendi. Toplam birikim: 24 doğrulanmış eser, 93 kavramsal kelime kalıbı.",
+  "latest_autonomous_reflection_tr": "Sonsuz Bulut Korteksi Döngü #12: 8 çekirdekli paralel taramayla 6 farklı evrensel bilgi kolu incelendi; 12 yeni makale/tez ve 18 yeni kavramsal terim parçalı arşive (1. bellek parçası) eklendi. Toplam birikim: 36 doğrulanmış eser, 105 kavramsal kelime kalıbı.",
   "mind_graph": {
     "nodes": [
-      {
-        "id": "seed_cultural_memory",
-        "label": "Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım",
-        "kind": "branch",
-        "frame": "Disiplinlerarası Bağlantı",
-        "depth": 0,
-        "query": "culinary heritage ritual intergenerational transmission identity",
-        "cycle": 1
-      },
-      {
-        "id": "seed_psychometrics",
-        "label": "Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım",
-        "kind": "branch",
-        "frame": "Metodolojik Sınama",
-        "depth": 0,
-        "query": "mediation moderation structural equation modeling behavioral science",
-        "cycle": 1
-      },
-      {
-        "id": "work_54f60a180029",
-        "label": "[Makale] Mediation and Moderation (2021)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.1201/9780203701133-12",
-        "year": 2021,
-        "frame": "Metodolojik Sınama",
-        "depth": 1,
-        "cycle": 1
-      },
-      {
-        "id": "work_b2bff96b1465",
-        "label": "[Makale] Mediation, Moderation, and Common Cause (2019)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.4324/9781315162348-9",
-        "year": 2019,
-        "frame": "Metodolojik Sınama",
-        "depth": 1,
-        "cycle": 1
-      },
-      {
-        "id": "seed_gastro_behavior",
-        "label": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
-        "kind": "branch",
-        "frame": "Kuramsal Derinleşme",
-        "depth": 0,
-        "query": "sustainable gastronomy consumer food waste social norm",
-        "cycle": 1
-      },
       {
         "id": "work_bbc7460e95a2",
         "label": "[Makale] Towards sustainable food waste management in Restaurants:  (2025)",
@@ -713,39 +666,183 @@
         "frame": "Gastronomi & Turizm Kuramı",
         "depth": 2,
         "cycle": 11
+      },
+      {
+        "id": "br_cb1e90c6f3",
+        "label": "Risk analysis (engineering) × Öz-Farkındalık",
+        "kind": "branch",
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 1,
+        "query": "Risk analysis (engineering) curiosity",
+        "cycle": 12
+      },
+      {
+        "id": "work_c0bcf7ae5984",
+        "label": "[Makale] Algorithms as work designers: How algorithmic manageme (2021)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.hrmr.2021.100838",
+        "year": 2021,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "work_8aa76e077c20",
+        "label": "[Makale] A Survey on Multimodal Large Language Models for Auton (2024)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1109/wacvw60836.2024.00106",
+        "year": 2024,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "br_ea4e147913",
+        "label": "Food sector × Turizm ve Gastronomide Ölçek Geliştirme",
+        "kind": "branch",
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 1,
+        "query": "Food sector hospitality",
+        "cycle": 12
+      },
+      {
+        "id": "work_eadfbd6ef2c0",
+        "label": "[Makale] Generative artificial intelligence in innovation manag (2024)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.jbusres.2024.114542",
+        "year": 2024,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "work_ff51359a014c",
+        "label": "[Makale] Food waste management in hospitality operations: A cri (2018)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.tourman.2018.10.009",
+        "year": 2018,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "br_cf50a14ce1",
+        "label": "Ethnology × Yemek Antropolojisi",
+        "kind": "branch",
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 1,
+        "query": "Ethnology anthropology",
+        "cycle": 12
+      },
+      {
+        "id": "work_7bbcdae92e86",
+        "label": "[Makale] Research methods and techniques in new management tren (2019)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.34021/ve.2019.02.01(2)",
+        "year": 2019,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "work_499a0db391f8",
+        "label": "[Makale] The Austronesian Homeland and Dispersal (2019)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1146/annurev-linguistics-011718-012440",
+        "year": 2019,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "br_b63dc388b8",
+        "label": "Presentation (obstetrics) × Akıllı Turizm",
+        "kind": "branch",
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 1,
+        "query": "Presentation (obstetrics) smart",
+        "cycle": 12
+      },
+      {
+        "id": "work_bada3e33f56c",
+        "label": "[Makale] ChatGPT and the Generation of Digitally Born “Knowledg (2023)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.3390/knowledge3030032",
+        "year": 2023,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "work_94ca488cbbfc",
+        "label": "[Makale] Mechanisms and Barriers in Nanomedicine: Progress in t (2024)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1021/acsnano.4c00182",
+        "year": 2024,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "br_9fe08f7901",
+        "label": "Tourism × Gıda Neofobisi",
+        "kind": "branch",
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 1,
+        "query": "Tourism food",
+        "cycle": 12
+      },
+      {
+        "id": "work_ac7be418580d",
+        "label": "[Makale] EXIOBASE 3: Developing a Time Series of Detailed Envir (2018)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1111/jiec.12715",
+        "year": 2018,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "work_3df24202dec0",
+        "label": "[Makale] New realities: a systematic literature review on virtu (2017)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1080/13683500.2017.1417359",
+        "year": 2017,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "br_d113df3153",
+        "label": "Sustainable tourism × Kırsal Turizm",
+        "kind": "branch",
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 1,
+        "query": "Sustainable tourism slow",
+        "cycle": 12
+      },
+      {
+        "id": "work_b8fc3a071f92",
+        "label": "[Makale] A Global Deal For Nature: Guiding principles, mileston (2019)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1126/sciadv.aaw2869",
+        "year": 2019,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
+      },
+      {
+        "id": "work_c171100fbe6e",
+        "label": "[Makale] Digital transformation challenges: strategies emerging (2020)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1108/tqm-12-2019-0309",
+        "year": 2020,
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "cycle": 12
       }
     ],
     "edges": [
-      {
-        "from": "seed_psychometrics",
-        "to": "work_54f60a180029",
-        "reason": "Makale"
-      },
-      {
-        "from": "seed_psychometrics",
-        "to": "work_b2bff96b1465",
-        "reason": "Makale"
-      },
-      {
-        "from": "seed_gastro_behavior",
-        "to": "work_bbc7460e95a2",
-        "reason": "Makale"
-      },
-      {
-        "from": "seed_gastro_behavior",
-        "to": "work_e6b332053ab6",
-        "reason": "Makale"
-      },
-      {
-        "from": "seed_cultural_memory",
-        "to": "work_c8163a3d5b9a",
-        "reason": "Makale"
-      },
-      {
-        "from": "seed_cultural_memory",
-        "to": "work_af84811e85d4",
-        "reason": "Makale"
-      },
       {
         "from": "seed_neuro_aesthetics",
         "to": "work_9b7cf6f36780",
@@ -754,16 +851,6 @@
       {
         "from": "seed_neuro_aesthetics",
         "to": "work_221541ca9e00",
-        "reason": "Makale"
-      },
-      {
-        "from": "seed_gastro_behavior",
-        "to": "work_41f11d71dd50",
-        "reason": "Makale"
-      },
-      {
-        "from": "seed_gastro_behavior",
-        "to": "work_bd5635f2b6ef",
         "reason": "Makale"
       },
       {
@@ -784,16 +871,6 @@
       {
         "from": "seed_neuro_aesthetics",
         "to": "work_eb35658fb8ec",
-        "reason": "Makale"
-      },
-      {
-        "from": "seed_gastro_behavior",
-        "to": "work_3e39cf385f93",
-        "reason": "Makale"
-      },
-      {
-        "from": "seed_gastro_behavior",
-        "to": "work_9042eba68ddb",
         "reason": "Makale"
       },
       {
@@ -935,66 +1012,586 @@
         "from": "br_45f2ba45cb",
         "to": "work_aeb09a75dd74",
         "reason": "Makale"
+      },
+      {
+        "from": "u_neuro_self",
+        "to": "br_cb1e90c6f3",
+        "reason": "Saha & Destinasyon Uygulaması"
+      },
+      {
+        "from": "br_cb1e90c6f3",
+        "to": "work_c0bcf7ae5984",
+        "reason": "Makale"
+      },
+      {
+        "from": "br_cb1e90c6f3",
+        "to": "work_8aa76e077c20",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_spss_sem",
+        "to": "br_ea4e147913",
+        "reason": "Saha & Destinasyon Uygulaması"
+      },
+      {
+        "from": "br_ea4e147913",
+        "to": "work_eadfbd6ef2c0",
+        "reason": "Makale"
+      },
+      {
+        "from": "br_ea4e147913",
+        "to": "work_ff51359a014c",
+        "reason": "Makale"
+      },
+      {
+        "from": "u_anthro",
+        "to": "br_cf50a14ce1",
+        "reason": "Saha & Destinasyon Uygulaması"
+      },
+      {
+        "from": "br_cf50a14ce1",
+        "to": "work_7bbcdae92e86",
+        "reason": "Makale"
+      },
+      {
+        "from": "br_cf50a14ce1",
+        "to": "work_499a0db391f8",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_tech_ai",
+        "to": "br_b63dc388b8",
+        "reason": "Saha & Destinasyon Uygulaması"
+      },
+      {
+        "from": "br_b63dc388b8",
+        "to": "work_bada3e33f56c",
+        "reason": "Makale"
+      },
+      {
+        "from": "br_b63dc388b8",
+        "to": "work_94ca488cbbfc",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_neophobia",
+        "to": "br_9fe08f7901",
+        "reason": "Saha & Destinasyon Uygulaması"
+      },
+      {
+        "from": "br_9fe08f7901",
+        "to": "work_ac7be418580d",
+        "reason": "Makale"
+      },
+      {
+        "from": "br_9fe08f7901",
+        "to": "work_3df24202dec0",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_rural_eco",
+        "to": "br_d113df3153",
+        "reason": "Saha & Destinasyon Uygulaması"
+      },
+      {
+        "from": "br_d113df3153",
+        "to": "work_b8fc3a071f92",
+        "reason": "Makale"
+      },
+      {
+        "from": "br_d113df3153",
+        "to": "work_c171100fbe6e",
+        "reason": "Makale"
       }
     ],
     "frontier_queue": [
       {
-        "id": "br_ea4e147913",
-        "parent_id": "g_spss_sem",
-        "topic_tr": "Food sector × Turizm ve Gastronomide Ölçek Geliştirme",
-        "query": "Food sector hospitality",
-        "frame": "Saha & Destinasyon Uygulaması",
-        "depth": 1,
-        "curiosity_score": 95
+        "id": "br_f2c34ff161",
+        "parent_id": "br_cb1e90c6f3",
+        "topic_tr": "Job design × Risk analysis (engineering) × Öz-Farkındalık",
+        "query": "Job design Risk",
+        "frame": "Ölçek, SPSS & Metodolojik Mercek",
+        "depth": 2,
+        "curiosity_score": 93
       },
       {
-        "id": "br_9fe08f7901",
-        "parent_id": "g_neophobia",
-        "topic_tr": "Tourism × Gıda Neofobisi",
-        "query": "Tourism food",
-        "frame": "Saha & Destinasyon Uygulaması",
-        "depth": 1,
-        "curiosity_score": 95
+        "id": "br_2f5e711962",
+        "parent_id": "br_cb1e90c6f3",
+        "topic_tr": "Sociotechnical system × Risk analysis (engineering) × Öz-Farkındalık",
+        "query": "Sociotechnical system Risk",
+        "frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
+        "depth": 2,
+        "curiosity_score": 91
       },
       {
-        "id": "br_d113df3153",
-        "parent_id": "g_rural_eco",
-        "topic_tr": "Sustainable tourism × Kırsal Turizm",
-        "query": "Sustainable tourism slow",
-        "frame": "Saha & Destinasyon Uygulaması",
-        "depth": 1,
-        "curiosity_score": 95
+        "id": "br_e00bfe367b",
+        "parent_id": "br_ea4e147913",
+        "topic_tr": "Generative grammar × Food sector × Turizm ve Gastronomide Ölçek Geliştirme",
+        "query": "Generative grammar Food",
+        "frame": "Ölçek, SPSS & Metodolojik Mercek",
+        "depth": 2,
+        "curiosity_score": 93
       },
       {
-        "id": "br_cb1e90c6f3",
-        "parent_id": "u_neuro_self",
-        "topic_tr": "Risk analysis (engineering) × Öz-Farkındalık",
-        "query": "Risk analysis (engineering) curiosity",
-        "frame": "Saha & Destinasyon Uygulaması",
-        "depth": 1,
-        "curiosity_score": 95
+        "id": "br_2b30b33a48",
+        "parent_id": "br_ea4e147913",
+        "topic_tr": "Knowledge management × Food sector × Turizm ve Gastronomide Ölçek Geliştirme",
+        "query": "Knowledge management Food",
+        "frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
+        "depth": 2,
+        "curiosity_score": 91
       },
       {
-        "id": "br_b63dc388b8",
-        "parent_id": "g_tech_ai",
-        "topic_tr": "Presentation (obstetrics) × Akıllı Turizm",
-        "query": "Presentation (obstetrics) smart",
-        "frame": "Saha & Destinasyon Uygulaması",
-        "depth": 1,
-        "curiosity_score": 95
+        "id": "br_da2df9ad33",
+        "parent_id": "br_cf50a14ce1",
+        "topic_tr": "Process (computing) × Ethnology × Yemek Antropolojisi",
+        "query": "Process (computing) Ethnology",
+        "frame": "Ölçek, SPSS & Metodolojik Mercek",
+        "depth": 2,
+        "curiosity_score": 93
       },
       {
-        "id": "br_cf50a14ce1",
-        "parent_id": "u_anthro",
-        "topic_tr": "Ethnology × Yemek Antropolojisi",
-        "query": "Ethnology anthropology",
-        "frame": "Saha & Destinasyon Uygulaması",
-        "depth": 1,
-        "curiosity_score": 95
+        "id": "br_77f4408940",
+        "parent_id": "br_cf50a14ce1",
+        "topic_tr": "Management science × Ethnology × Yemek Antropolojisi",
+        "query": "Management science Ethnology",
+        "frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
+        "depth": 2,
+        "curiosity_score": 91
+      },
+      {
+        "id": "br_b4041af1f5",
+        "parent_id": "br_b63dc388b8",
+        "topic_tr": "Generative grammar × Presentation (obstetrics) × Akıllı Turizm",
+        "query": "Generative grammar Presentation",
+        "frame": "Ölçek, SPSS & Metodolojik Mercek",
+        "depth": 2,
+        "curiosity_score": 93
+      },
+      {
+        "id": "br_0578d7b41a",
+        "parent_id": "br_b63dc388b8",
+        "topic_tr": "Aside × Presentation (obstetrics) × Akıllı Turizm",
+        "query": "Aside Presentation",
+        "frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
+        "depth": 2,
+        "curiosity_score": 91
+      },
+      {
+        "id": "br_9fe40631d0",
+        "parent_id": "br_9fe08f7901",
+        "topic_tr": "Industrial ecology × Tourism × Gıda Neofobisi",
+        "query": "Industrial ecology Tourism",
+        "frame": "Ölçek, SPSS & Metodolojik Mercek",
+        "depth": 2,
+        "curiosity_score": 93
+      },
+      {
+        "id": "br_9387b6450b",
+        "parent_id": "br_9fe08f7901",
+        "topic_tr": "European union × Tourism × Gıda Neofobisi",
+        "query": "European union Tourism",
+        "frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
+        "depth": 2,
+        "curiosity_score": 91
+      },
+      {
+        "id": "br_c44f2c226f",
+        "parent_id": "br_d113df3153",
+        "topic_tr": "Cognitive science × Sustainable tourism × Kırsal Turizm",
+        "query": "Cognitive science Sustainable",
+        "frame": "Ölçek, SPSS & Metodolojik Mercek",
+        "depth": 2,
+        "curiosity_score": 93
+      },
+      {
+        "id": "br_f04de1ee4d",
+        "parent_id": "br_d113df3153",
+        "topic_tr": "Data science × Sustainable tourism × Kırsal Turizm",
+        "query": "Data science Sustainable",
+        "frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
+        "depth": 2,
+        "curiosity_score": 91
       }
     ]
   },
   "insights": [
+    {
+      "id": "c0bcf7ae5984",
+      "cycle": 12,
+      "branch_id": "br_cb1e90c6f3",
+      "domain_label_tr": "Risk analysis (engineering) × Öz-Farkındalık",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "Algorithms as work designers: How algorithmic management influences the design of jobs",
+      "year": 2021,
+      "authors": [
+        "Xavier Parent‐Rocheleau",
+        "Sharon Kaye Parker"
+      ],
+      "journal": "Human Resource Management Review",
+      "doi": "https://doi.org/10.1016/j.hrmr.2021.100838",
+      "cited_by": 808,
+      "concepts": [
+        "Job design",
+        "Sociotechnical system",
+        "Workload",
+        "Bridge (graph theory)",
+        "Key (lock)",
+        "Autonomy"
+      ],
+      "apa_reference": "Xavier Parent‐Rocheleau, Sharon Kaye Parker (2021). Algorithms as work designers: How algorithmic management influences the design of jobs. Human Resource Management Review. https://doi.org/10.1016/j.hrmr.2021.100838",
+      "summary_tr": "Human Resource Management Review (808 atıf).",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2021), 'Risk analysis (engineering) × Öz-Farkındalık' alanını Job design, Sociotechnical system, Workload kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2021), 'Risk analysis (engineering) × Öz-Farkındalık' alanını Job design, Sociotechnical system, Workload kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Job design, Sociotechnical system, Workload' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "d5a7c192f4096ceba64a3440e07d570894b0671d29098adc136fbe64198d9250"
+    },
+    {
+      "id": "8aa76e077c20",
+      "cycle": 12,
+      "branch_id": "br_cb1e90c6f3",
+      "domain_label_tr": "Risk analysis (engineering) × Öz-Farkındalık",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "A Survey on Multimodal Large Language Models for Autonomous Driving",
+      "year": 2024,
+      "authors": [
+        "Can Cui",
+        "Yunsheng Ma",
+        "Xu Cao",
+        "Wenqian Ye"
+      ],
+      "journal": "IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)",
+      "doi": "https://doi.org/10.1109/wacvw60836.2024.00106",
+      "cited_by": 797,
+      "concepts": [
+        "Human–computer interaction"
+      ],
+      "apa_reference": "Can Cui, Yunsheng Ma, Xu Cao vd. (2024). A Survey on Multimodal Large Language Models for Autonomous Driving. IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW). https://doi.org/10.1109/wacvw60836.2024.00106",
+      "summary_tr": "IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW) (797 atıf). Özet: With the emergence of Large Language Models (LLMs) and Vision Foundation Models (VFMs), multimodal AI systems benefiting from large models have the potential to equally perceive the real world, make decisions, and control tools as humans. In recent months, LLMs have shown widespread attention in autonomous driving and map systems. Despite its immense potential, there is still a...",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2024), 'Risk analysis (engineering) × Öz-Farkındalık' alanını Human–computer interaction kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2024), 'Risk analysis (engineering) × Öz-Farkındalık' alanını Human–computer interaction kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Human–computer interaction' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "a325675b276e12ff7089e262086bb8d5ff45a2089bc48992a275590d8a563364"
+    },
+    {
+      "id": "eadfbd6ef2c0",
+      "cycle": 12,
+      "branch_id": "br_ea4e147913",
+      "domain_label_tr": "Food sector × Turizm ve Gastronomide Ölçek Geliştirme",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "Generative artificial intelligence in innovation management: A preview of future research developments",
+      "year": 2024,
+      "authors": [
+        "Marcello M. Mariani",
+        "Yogesh Kumar Dwivedi"
+      ],
+      "journal": "Journal of Business Research",
+      "doi": "https://doi.org/10.1016/j.jbusres.2024.114542",
+      "cited_by": 647,
+      "concepts": [
+        "Generative grammar",
+        "Knowledge management",
+        "Artificial intelligence"
+      ],
+      "apa_reference": "Marcello M. Mariani, Yogesh Kumar Dwivedi (2024). Generative artificial intelligence in innovation management: A preview of future research developments. Journal of Business Research. https://doi.org/10.1016/j.jbusres.2024.114542",
+      "summary_tr": "Journal of Business Research (647 atıf). Özet: This study outlines the future research opportunities related to Generative Artificial Intelligence (GenAI) in innovation management. To this end, it combines a review of the academic literature with the results of a Delphi study involving leading innovation management scholars. Ten major research themes emerged that can guide future research developments at the intersection of...",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2024), 'Food sector × Turizm ve Gastronomide Ölçek Geliştirme' alanını Generative grammar, Knowledge management, Artificial intelligence kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2024), 'Food sector × Turizm ve Gastronomide Ölçek Geliştirme' alanını Generative grammar, Knowledge management, Artificial intelligence kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Generative grammar, Knowledge management, Artificial intelligence' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "72014b92b3bdfdcec691fffa29b66004164c5f157daf7a2f2b03ff11b7cfa772"
+    },
+    {
+      "id": "ff51359a014c",
+      "cycle": 12,
+      "branch_id": "br_ea4e147913",
+      "domain_label_tr": "Food sector × Turizm ve Gastronomide Ölçek Geliştirme",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "Food waste management in hospitality operations: A critical review",
+      "year": 2018,
+      "authors": [
+        "Viachaslau Filimonau",
+        "Delysia de Coteau"
+      ],
+      "journal": "Tourism Management",
+      "doi": "https://doi.org/10.1016/j.tourman.2018.10.009",
+      "cited_by": 647,
+      "concepts": [
+        "Hospitality",
+        "Food waste",
+        "Hospitality management studies",
+        "Hospitality industry",
+        "Marketing",
+        "Tourism"
+      ],
+      "apa_reference": "Viachaslau Filimonau, Delysia de Coteau (2018). Food waste management in hospitality operations: A critical review. Tourism Management. https://doi.org/10.1016/j.tourman.2018.10.009",
+      "summary_tr": "Tourism Management (647 atıf).",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2018), 'Food sector × Turizm ve Gastronomide Ölçek Geliştirme' alanını Hospitality, Food waste, Hospitality management studies kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2018), 'Food sector × Turizm ve Gastronomide Ölçek Geliştirme' alanını Hospitality, Food waste, Hospitality management studies kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Hospitality, Food waste, Hospitality management studies' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "138e2150d525362d624929781546af48aed1daa1439595e9f706eae3eb3d7e0b"
+    },
+    {
+      "id": "7bbcdae92e86",
+      "cycle": 12,
+      "branch_id": "br_cf50a14ce1",
+      "domain_label_tr": "Ethnology × Yemek Antropolojisi",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "Research methods and techniques in new management trends: research results",
+      "year": 2019,
+      "authors": [
+        "Henryk Dźwigoł"
+      ],
+      "journal": "Virtual Economics",
+      "doi": "https://doi.org/10.34021/ve.2019.02.01(2)",
+      "cited_by": 163,
+      "concepts": [
+        "Process (computing)",
+        "Management science",
+        "Context (archaeology)",
+        "Quality (philosophy)",
+        "Reliability (semiconductor)",
+        "Subject (documents)"
+      ],
+      "apa_reference": "Henryk Dźwigoł (2019). Research methods and techniques in new management trends: research results. Virtual Economics. https://doi.org/10.34021/ve.2019.02.01(2)",
+      "summary_tr": "Virtual Economics (163 atıf). Özet: Findings from domestic and foreign literature analyses on the research methods and techniques applied in the management sciences confirmed the necessity to elaborate a certain procedure of selecting proper research methods, with consideration given to new management trends. With reference to the foregoing, the article presented qualitative studies (interviews, experts’ opinions...",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2019), 'Ethnology × Yemek Antropolojisi' alanını Process (computing), Management science, Context (archaeology) kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2019), 'Ethnology × Yemek Antropolojisi' alanını Process (computing), Management science, Context (archaeology) kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Process (computing), Management science, Context (archaeology)' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "b00b0401ba923c9f594b15b1905a013b52bd33a2b3cf23fd1bf3417e9b1699af"
+    },
+    {
+      "id": "499a0db391f8",
+      "cycle": 12,
+      "branch_id": "br_cf50a14ce1",
+      "domain_label_tr": "Ethnology × Yemek Antropolojisi",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "The Austronesian Homeland and Dispersal",
+      "year": 2019,
+      "authors": [
+        "Robert A. Blust"
+      ],
+      "journal": "Annual Review of Linguistics",
+      "doi": "https://doi.org/10.1146/annurev-linguistics-011718-012440",
+      "cited_by": 162,
+      "concepts": [
+        "Homeland",
+        "Austronesian languages",
+        "Obstacle",
+        "Settlement (finance)",
+        "Biological dispersal",
+        "China"
+      ],
+      "apa_reference": "Robert A. Blust (2019). The Austronesian Homeland and Dispersal. Annual Review of Linguistics. https://doi.org/10.1146/annurev-linguistics-011718-012440",
+      "summary_tr": "Annual Review of Linguistics (162 atıf). Özet: The Austronesian language family is the second largest on Earth in number of languages, and was the largest in geographical extent before the European colonial expansions of the past five centuries. This alone makes the determination of its homeland a research question of the first order. There is now near-universal agreement among both linguists and archaeologists that the Aus...",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2019), 'Ethnology × Yemek Antropolojisi' alanını Homeland, Austronesian languages, Obstacle kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2019), 'Ethnology × Yemek Antropolojisi' alanını Homeland, Austronesian languages, Obstacle kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Homeland, Austronesian languages, Obstacle' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "63acb6fced304b2048a23b63a3e3c1c5eb7dc3297b4eff0cf2155eb3c3e517f7"
+    },
+    {
+      "id": "bada3e33f56c",
+      "cycle": 12,
+      "branch_id": "br_b63dc388b8",
+      "domain_label_tr": "Presentation (obstetrics) × Akıllı Turizm",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "ChatGPT and the Generation of Digitally Born “Knowledge”: How Does a Generative AI Language Model Interpret Cultural Heritage Values?",
+      "year": 2023,
+      "authors": [
+        "Dirk H. R. Spennemann"
+      ],
+      "journal": "Knowledge",
+      "doi": "https://doi.org/10.3390/knowledge3030032",
+      "cited_by": 131,
+      "concepts": [
+        "Generative grammar",
+        "Aside",
+        "Argument (complex analysis)",
+        "Value (mathematics)",
+        "Word (group theory)",
+        "Linguistics"
+      ],
+      "apa_reference": "Dirk H. R. Spennemann (2023). ChatGPT and the Generation of Digitally Born “Knowledge”: How Does a Generative AI Language Model Interpret Cultural Heritage Values?. Knowledge. https://doi.org/10.3390/knowledge3030032",
+      "summary_tr": "Knowledge (131 atıf). Özet: The public release of ChatGPT, a generative artificial intelligence language model, caused wide-spread public interest in its abilities but also concern about the implications of the application on academia, depending on whether it was deemed benevolent (e.g., supporting analysis and simplification of tasks) or malevolent (e.g., assignment writing and academic misconduct). Whil...",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2023), 'Presentation (obstetrics) × Akıllı Turizm' alanını Generative grammar, Aside, Argument (complex analysis) kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2023), 'Presentation (obstetrics) × Akıllı Turizm' alanını Generative grammar, Aside, Argument (complex analysis) kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Generative grammar, Aside, Argument (complex analysis)' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "174c9255040e0bd898e478dc5c866081e89efec903905f4f45c46c0e4f9473a8"
+    },
+    {
+      "id": "94ca488cbbfc",
+      "cycle": 12,
+      "branch_id": "br_b63dc388b8",
+      "domain_label_tr": "Presentation (obstetrics) × Akıllı Turizm",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "Mechanisms and Barriers in Nanomedicine: Progress in the Field and Future Directions",
+      "year": 2024,
+      "authors": [
+        "Thomas J. Anchordoquy",
+        "Natalie Artzi",
+        "Irina V. Balyasnikova",
+        "Yechezkel Barenholz"
+      ],
+      "journal": "ACS Nano",
+      "doi": "https://doi.org/10.1021/acsnano.4c00182",
+      "cited_by": 130,
+      "concepts": [
+        "Nanomedicine",
+        "Context (archaeology)",
+        "Food and drug administration",
+        "Nanotechnology",
+        "Engineering ethics",
+        "Agency (philosophy)"
+      ],
+      "apa_reference": "Thomas J. Anchordoquy, Natalie Artzi, Irina V. Balyasnikova vd. (2024). Mechanisms and Barriers in Nanomedicine: Progress in the Field and Future Directions. ACS Nano. https://doi.org/10.1021/acsnano.4c00182",
+      "summary_tr": "ACS Nano (130 atıf). Özet: In recent years, steady progress has been made in synthesizing and characterizing engineered nanoparticles, resulting in several approved drugs and multiple promising candidates in clinical trials. Regulatory agencies such as the Food and Drug Administration and the European Medicines Agency released important guidance documents facilitating nanoparticle-based drug product deve...",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2024), 'Presentation (obstetrics) × Akıllı Turizm' alanını Nanomedicine, Context (archaeology), Food and drug administration kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2024), 'Presentation (obstetrics) × Akıllı Turizm' alanını Nanomedicine, Context (archaeology), Food and drug administration kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Nanomedicine, Context (archaeology), Food and drug administration' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "9c5239c2337d3138f1c0c8794fac3dbb01a28a0c3728c54e94ea609a10bb9819"
+    },
+    {
+      "id": "ac7be418580d",
+      "cycle": 12,
+      "branch_id": "br_9fe08f7901",
+      "domain_label_tr": "Tourism × Gıda Neofobisi",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "EXIOBASE 3: Developing a Time Series of Detailed Environmentally Extended Multi‐Regional Input‐Output Tables",
+      "year": 2018,
+      "authors": [
+        "Konstantin Stadler",
+        "Richard A. Wood",
+        "Tatyana Bulavskaya",
+        "Carl‐Johan Södersten"
+      ],
+      "journal": "Journal of Industrial Ecology",
+      "doi": "https://doi.org/10.1111/jiec.12715",
+      "cited_by": 1302,
+      "concepts": [
+        "Industrial ecology",
+        "European union",
+        "Resource (disambiguation)",
+        "National accounts",
+        "Environmental economics"
+      ],
+      "apa_reference": "Konstantin Stadler, Richard A. Wood, Tatyana Bulavskaya vd. (2018). EXIOBASE 3: Developing a Time Series of Detailed Environmentally Extended Multi‐Regional Input‐Output Tables. Journal of Industrial Ecology. https://doi.org/10.1111/jiec.12715",
+      "summary_tr": "Journal of Industrial Ecology (1302 atıf). Özet: Summary Environmentally extended multiregional input‐output (EE MRIO) tables have emerged as a key framework to provide a comprehensive description of the global economy and analyze its effects on the environment. Of the available EE MRIO databases, EXIOBASE stands out as a database compatible with the System of Environmental‐Economic Accounting (SEEA) with a high sectorial det...",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2018), 'Tourism × Gıda Neofobisi' alanını Industrial ecology, European union, Resource (disambiguation) kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2018), 'Tourism × Gıda Neofobisi' alanını Industrial ecology, European union, Resource (disambiguation) kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Industrial ecology, European union, Resource (disambiguation)' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "76f0f5a4c80b041436b3843050a643a3fc2b86dd954f767493465b71a9648ff3"
+    },
+    {
+      "id": "3df24202dec0",
+      "cycle": 12,
+      "branch_id": "br_9fe08f7901",
+      "domain_label_tr": "Tourism × Gıda Neofobisi",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "New realities: a systematic literature review on virtual reality and augmented reality in tourism research",
+      "year": 2017,
+      "authors": [
+        "Ryan Yung",
+        "Catheryn S.C. Khoo-Lattimore"
+      ],
+      "journal": "Current Issues in Tourism",
+      "doi": "https://doi.org/10.1080/13683500.2017.1417359",
+      "cited_by": 1298,
+      "concepts": [
+        "Tourism",
+        "Terminology",
+        "Augmented reality",
+        "Virtual reality",
+        "Usability"
+      ],
+      "apa_reference": "Ryan Yung, Catheryn S.C. Khoo-Lattimore (2017). New realities: a systematic literature review on virtual reality and augmented reality in tourism research. Current Issues in Tourism. https://doi.org/10.1080/13683500.2017.1417359",
+      "summary_tr": "Current Issues in Tourism (1298 atıf). Özet: Despite the growing interest and discussions on Virtual Reality (VR) and Augmented Reality (AR) in tourism, we do not yet know systematically the knowledge that has been built from academic papers on VR and AR in tourism; if and how VR and AR research intersect, the methodologies used to research VR and AR in tourism, and the emerging contexts in which VR and AR have surfaced i...",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2017), 'Tourism × Gıda Neofobisi' alanını Tourism, Terminology, Augmented reality kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2017), 'Tourism × Gıda Neofobisi' alanını Tourism, Terminology, Augmented reality kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Tourism, Terminology, Augmented reality' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "7ac76529c52d68d71743db08bc922b8e64062eeacebb8575222257f3b812f7e8"
+    },
+    {
+      "id": "b8fc3a071f92",
+      "cycle": 12,
+      "branch_id": "br_d113df3153",
+      "domain_label_tr": "Sustainable tourism × Kırsal Turizm",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "A Global Deal For Nature: Guiding principles, milestones, and targets",
+      "year": 2019,
+      "authors": [
+        "Eric Dinerstein",
+        "Carly Vynne",
+        "Enric Sala",
+        "Anup R. Joshi"
+      ],
+      "journal": "Science Advances",
+      "doi": "https://doi.org/10.1126/sciadv.aaw2869",
+      "cited_by": 944,
+      "concepts": [
+        "Cognitive science",
+        "Data science",
+        "Engineering ethics"
+      ],
+      "apa_reference": "Eric Dinerstein, Carly Vynne, Enric Sala vd. (2019). A Global Deal For Nature: Guiding principles, milestones, and targets. Science Advances. https://doi.org/10.1126/sciadv.aaw2869",
+      "summary_tr": "Science Advances (944 atıf). Özet: The Global Deal for Nature (GDN) is a time-bound, science-driven plan to save the diversity and abundance of life on Earth. Pairing the GDN and the Paris Climate Agreement would avoid catastrophic climate change, conserve species, and secure essential ecosystem services. New findings give urgency to this union: Less than half of the terrestrial realm is intact, yet conserving a...",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2019), 'Sustainable tourism × Kırsal Turizm' alanını Cognitive science, Data science, Engineering ethics kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2019), 'Sustainable tourism × Kırsal Turizm' alanını Cognitive science, Data science, Engineering ethics kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Cognitive science, Data science, Engineering ethics' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "e374340d9191130059461f29211b017a4146128eccdaf8dc85e462c551974a41"
+    },
+    {
+      "id": "c171100fbe6e",
+      "cycle": 12,
+      "branch_id": "br_d113df3153",
+      "domain_label_tr": "Sustainable tourism × Kırsal Turizm",
+      "cognitive_frame": "Saha & Destinasyon Uygulaması",
+      "work_type": "Makale",
+      "title": "Digital transformation challenges: strategies emerging from a multi-stakeholder approach",
+      "year": 2020,
+      "authors": [
+        "Federico Brunetti",
+        "Dominik Tobias Matt",
+        "Angelo Bonfanti",
+        "Alberto De Longhi"
+      ],
+      "journal": "The TQM Journal",
+      "doi": "https://doi.org/10.1108/tqm-12-2019-0309",
+      "cited_by": 941,
+      "concepts": [
+        "Stakeholder",
+        "Digital transformation",
+        "Knowledge management",
+        "Pillar"
+      ],
+      "apa_reference": "Federico Brunetti, Dominik Tobias Matt, Angelo Bonfanti vd. (2020). Digital transformation challenges: strategies emerging from a multi-stakeholder approach. The TQM Journal. https://doi.org/10.1108/tqm-12-2019-0309",
+      "summary_tr": "The TQM Journal (941 atıf). Özet: Purpose This paper proposes adequate strategies that companies, public administrators and organisations in the education industry can undertake to successfully face the challenges of digital transformation in a regional innovation system. This research considers stakeholders that operate in the Tyrol–Veneto macroregion (the Tyrol, South Tyrol and Veneto areas), a significant ca...",
+      "professor_synthesis_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2020), 'Sustainable tourism × Kırsal Turizm' alanını Stakeholder, Digital transformation, Knowledge management kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Saha & Destinasyon Uygulaması]: Bu makale (2020), 'Sustainable tourism × Kırsal Turizm' alanını Stakeholder, Digital transformation, Knowledge management kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Stakeholder, Digital transformation, Knowledge management' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "27405b9f7a4d832b0a35b95d6f9d9142a8cfd582f9bd84ca4c2aee745f3b8aa9"
+    },
     {
       "id": "21bf92ffb22c",
       "cycle": 11,
@@ -1888,132 +2485,6 @@
       "curiosity_question_tr": "'Consumer Perception and Acceptance of Healthy and Sustainable Food: Tr' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
       "verified_doi": true,
       "ethical_seal": "b2a20ae499cb8802e451234c997410d460a37c8f505260de7259cb6050947a4a"
-    },
-    {
-      "id": "221541ca9e00",
-      "cycle": 2,
-      "branch_id": "seed_neuro_aesthetics",
-      "domain_label_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
-      "cognitive_frame": "Yanal Merak Dalı",
-      "work_type": "Makale",
-      "title": "Nasal, Oral, and Gut Microbiome Influences on Perception of Sensory Qualities of Food",
-      "year": 2026,
-      "authors": [
-        "Leonardo Menghi",
-        "Camilla Cattaneo"
-      ],
-      "journal": "Food and Consumer Behavior: A Comprehensive Reference",
-      "doi": "https://doi.org/10.1016/b978-0-443-29139-5.00039-2",
-      "cited_by": 0,
-      "concepts": [],
-      "apa_reference": "Leonardo Menghi, Camilla Cattaneo (2026). Nasal, Oral, and Gut Microbiome Influences on Perception of Sensory Qualities of Food. Food and Consumer Behavior: A Comprehensive Reference. https://doi.org/10.1016/b978-0-443-29139-5.00039-2",
-      "summary_tr": "[Araştırma Görevlisi Notu]: Food and Consumer Behavior: A Comprehensive Reference kaynağında yayımlanan makale (0 atıf) incelendi.",
-      "professor_synthesis_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2026), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
-      "methodological_takeaway_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2026), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
-      "curiosity_question_tr": "'Nasal, Oral, and Gut Microbiome Influences on Perception of Sensory Qu' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
-      "verified_doi": true,
-      "ethical_seal": "727e65e385b35da91b8711e01c8de7b682fe91e61de51c29c9a37b08882f4e84"
-    },
-    {
-      "id": "54f60a180029",
-      "cycle": 1,
-      "branch_id": "seed_psychometrics",
-      "domain_label_tr": "Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım",
-      "cognitive_frame": "Metodolojik Sınama",
-      "work_type": "Makale",
-      "title": "Mediation and Moderation",
-      "year": 2021,
-      "authors": [
-        "Douglas D. Gunzler",
-        "Adam T. Perzynski",
-        "Adam C. Carle"
-      ],
-      "journal": "Structural Equation Modeling for Health and Medicine",
-      "doi": "https://doi.org/10.1201/9780203701133-12",
-      "cited_by": 0,
-      "concepts": [],
-      "apa_reference": "Douglas D. Gunzler, Adam T. Perzynski, Adam C. Carle (2021). Mediation and Moderation. Structural Equation Modeling for Health and Medicine. https://doi.org/10.1201/9780203701133-12",
-      "summary_tr": "[Araştırma Görevlisi Notu]: Structural Equation Modeling for Health and Medicine kaynağında yayımlanan makale (0 atıf) incelendi.",
-      "professor_synthesis_tr": "[Profesör Sentezi — Metodolojik Sınama]: Bu makale (2021), 'Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
-      "methodological_takeaway_tr": "[Profesör Sentezi — Metodolojik Sınama]: Bu makale (2021), 'Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
-      "curiosity_question_tr": "'Mediation and Moderation' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
-      "verified_doi": true,
-      "ethical_seal": "18cc4d3efabdd83621d3a86e0a8d0e925c603cb96daef56858666903343bbdf1"
-    },
-    {
-      "id": "b2bff96b1465",
-      "cycle": 1,
-      "branch_id": "seed_psychometrics",
-      "domain_label_tr": "Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım",
-      "cognitive_frame": "Metodolojik Sınama",
-      "work_type": "Makale",
-      "title": "Mediation, Moderation, and Common Cause",
-      "year": 2019,
-      "authors": [
-        "Timothy Z. Keith"
-      ],
-      "journal": "Multiple Regression and Beyond",
-      "doi": "https://doi.org/10.4324/9781315162348-9",
-      "cited_by": 0,
-      "concepts": [],
-      "apa_reference": "Timothy Z. Keith (2019). Mediation, Moderation, and Common Cause. Multiple Regression and Beyond. https://doi.org/10.4324/9781315162348-9",
-      "summary_tr": "[Araştırma Görevlisi Notu]: Multiple Regression and Beyond kaynağında yayımlanan makale (0 atıf) incelendi.",
-      "professor_synthesis_tr": "[Profesör Sentezi — Metodolojik Sınama]: Bu makale (2019), 'Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
-      "methodological_takeaway_tr": "[Profesör Sentezi — Metodolojik Sınama]: Bu makale (2019), 'Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
-      "curiosity_question_tr": "'Mediation, Moderation, and Common Cause' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
-      "verified_doi": true,
-      "ethical_seal": "36d19346897d46c727a062d147452800265e900f94a18b2e1f53fb683d773543"
-    },
-    {
-      "id": "bbc7460e95a2",
-      "cycle": 1,
-      "branch_id": "seed_gastro_behavior",
-      "domain_label_tr": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
-      "cognitive_frame": "Kuramsal Derinleşme",
-      "work_type": "Makale",
-      "title": "Towards sustainable food waste management in Restaurants: A case study by applying social practice theory",
-      "year": 2025,
-      "authors": [
-        "Komal Munir"
-      ],
-      "journal": "International Journal of Gastronomy and Food Science",
-      "doi": "https://doi.org/10.1016/j.ijgfs.2025.101293",
-      "cited_by": 7,
-      "concepts": [],
-      "apa_reference": "Komal Munir (2025). Towards sustainable food waste management in Restaurants: A case study by applying social practice theory. International Journal of Gastronomy and Food Science. https://doi.org/10.1016/j.ijgfs.2025.101293",
-      "summary_tr": "[Araştırma Görevlisi Notu]: International Journal of Gastronomy and Food Science kaynağında yayımlanan makale (7 atıf) incelendi.",
-      "professor_synthesis_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2025), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
-      "methodological_takeaway_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2025), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
-      "curiosity_question_tr": "'Towards sustainable food waste management in Restaurants: A case study' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
-      "verified_doi": true,
-      "ethical_seal": "7801bd19aac41c8125b9fd05a66f7091c87c5ee362d5d163e2e82b93813d3290"
-    },
-    {
-      "id": "e6b332053ab6",
-      "cycle": 1,
-      "branch_id": "seed_gastro_behavior",
-      "domain_label_tr": "Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları",
-      "cognitive_frame": "Kuramsal Derinleşme",
-      "work_type": "Makale",
-      "title": "Main factors influencing consumer willingness to pay for sustainable wine",
-      "year": 2025,
-      "authors": [
-        "Federico Modica",
-        "Filippo Sgroi",
-        "Amparo Baviera-Puig",
-        "Caterina Sciortino"
-      ],
-      "journal": "International Journal of Gastronomy and Food Science",
-      "doi": "https://doi.org/10.1016/j.ijgfs.2025.101131",
-      "cited_by": 15,
-      "concepts": [],
-      "apa_reference": "Federico Modica, Filippo Sgroi, Amparo Baviera-Puig vd. (2025). Main factors influencing consumer willingness to pay for sustainable wine. International Journal of Gastronomy and Food Science. https://doi.org/10.1016/j.ijgfs.2025.101131",
-      "summary_tr": "[Araştırma Görevlisi Notu]: International Journal of Gastronomy and Food Science kaynağında yayımlanan makale (15 atıf) incelendi.",
-      "professor_synthesis_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2025), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
-      "methodological_takeaway_tr": "[Profesör Sentezi — Kuramsal Derinleşme]: Bu makale (2025), 'Sürdürülebilir Gastronomi ve Tüketici Karar Mekanizmaları' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
-      "curiosity_question_tr": "'Main factors influencing consumer willingness to pay for sustainable w' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
-      "verified_doi": true,
-      "ethical_seal": "885839bd1e9705d63a49e3d8d0f7e503e1e1d952c19736ec3991b1bbcd9ac366"
     }
   ]
 }
