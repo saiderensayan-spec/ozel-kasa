@@ -174,6 +174,9 @@
   const safetyNumber = bootContext && bootContext.safetyNumber
     ? bootContext.safetyNumber
     : '••••• ••••• ••••• ••••• ••••• ••••• ••••• ••••• ••••• ••••• ••••• •••••';
+  const reEncryptVaultFn = bootContext && typeof bootContext.reEncryptVaultFn === 'function'
+    ? bootContext.reEncryptVaultFn
+    : null;
 
   // Bağlantı süresi, IP, konum veya oturum izi tutabilecek anahtar adlarını kara deliğe gönder
   const METADATA_KEY_DENYLIST = /^(ip_?addr|client_?ip|geo_?loc|location|session_?duration|connect(ion)?_?time|login_?timestamp|last_?seen|device_?fingerprint|user_?agent_?log|telemetry|analytics)/i;
@@ -908,10 +911,54 @@
           '  <div class="stat-row"><span>Engellenen İzleyici / Metadata</span><span class="ok">' + (stats.trackersBlocked + stats.metadataScrubbed) + ' engellendi</span></div>',
           '  <div class="stat-row"><span>Otomatik RAM Silme Kilidi</span><span class="ok">30 dk hareketsizlikte</span></div>',
           '</div>',
+          '<div class="card">',
+          '  <div class="card-title"><span>🔑 Özel Erişim Şifresini Değiştir</span><span class="ok">Sıfır-Bilgi</span></div>',
+          '  <div style="font-size:11px;color:#9ca3af;margin-bottom:6px;">Yeni şifreniz yalnızca tarayıcınızda 200.000 turlu PBKDF2 + AES-256 ile şifrelenir; kimse göremez.</div>',
+          '  <input type="password" class="test-inp" style="width:100%;margin-bottom:6px;" id="newPass1" placeholder="Yeni Şifreniz (en az 6 karakter)" />',
+          '  <input type="password" class="test-inp" style="width:100%;margin-bottom:6px;" id="newPass2" placeholder="Yeni Şifreniz (Tekrar)" />',
+          '  <button class="btn btn-primary" id="changePassBtn">🔄 Yeni Şifreyle Kasayı Yeniden Kilitli İndir</button>',
+          '  <div id="changePassMsg" style="font-size:11px;margin-top:6px;color:#9ca3af;"></div>',
+          '</div>',
           '<button class="btn btn-danger" id="lockNowBtn">🔒 Kasayı Şimdi Kilitle ve Belleği (RAM) Temizle</button>'
         ].join('');
         const lockBtn = shadow.getElementById('lockNowBtn');
         if (lockBtn) lockBtn.onclick = secureLockNow;
+        const cpBtn = shadow.getElementById('changePassBtn');
+        if (cpBtn) {
+          cpBtn.onclick = async function () {
+            const p1 = (shadow.getElementById('newPass1').value || '').trim();
+            const p2 = (shadow.getElementById('newPass2').value || '').trim();
+            const msgEl = shadow.getElementById('changePassMsg');
+            if (p1.length < 6) {
+              msgEl.style.color = '#f87171';
+              msgEl.textContent = 'Lütfen en az 6 karakterli güçlü bir şifre girin.';
+              return;
+            }
+            if (p1 !== p2) {
+              msgEl.style.color = '#f87171';
+              msgEl.textContent = 'Girilen iki şifre birbiriyle eşleşmiyor.';
+              return;
+            }
+            if (!reEncryptVaultFn) {
+              msgEl.style.color = '#f87171';
+              msgEl.textContent = 'Şifre yenileme modülü bu oturumda hazır değil.';
+              return;
+            }
+            cpBtn.disabled = true;
+            msgEl.style.color = '#fde68a';
+            msgEl.textContent = 'AES-256 ile yeniden şifreleniyor, lütfen bekleyin...';
+            try {
+              await reEncryptVaultFn(p1);
+              msgEl.style.color = '#34d399';
+              msgEl.textContent = '✓ Yeni şifreli kasa dosyanız indirildi ve bu cihazdaki anahtarınız güncellendi! İndirilen .html dosyasını sohbete yükleyerek bulutu da güncelletebilirsiniz (şifrenizi kimse görmez).';
+            } catch (err) {
+              msgEl.style.color = '#f87171';
+              msgEl.textContent = 'Hata oluştu: ' + (err && err.message ? err.message : String(err));
+            } finally {
+              cpBtn.disabled = false;
+            }
+          };
+        }
       } else if (activeTab === 'ethics') {
         tabBody.innerHTML = [
           '<div class="card">',
