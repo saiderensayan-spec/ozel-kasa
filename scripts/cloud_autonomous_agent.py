@@ -489,10 +489,40 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
     node_ids = {n["id"] for n in nodes}
     edges = [e for e in edges if e.get("from") in node_ids and e.get("to") in node_ids][-120:]
 
+    llm_thought = ""
+    if new_insights:
+        try:
+            brief = "; ".join(f"{x['title']} ({x['year']})" for x in new_insights[:4])
+            llm_req = urllib.request.Request(
+                "https://text.pollinations.ai/openai",
+                data=json.dumps(
+                    {
+                        "model": "openai",
+                        "private": True,
+                        "messages": [
+                            {
+                                "role": "system",
+                                "content": "Bilge, meraklı ve disiplinlerarası düşünen bir Türk profesörsün. Verilen makale/tez başlıklarından hareketle 2-3 cümlelik derin bir kuramsal bağlantı ve yeni bir araştırma sorusu üret.",
+                            },
+                            {"role": "user", "content": f"Az önce okuduğum çalışmalar: {brief}"},
+                        ],
+                    }
+                ).encode("utf-8"),
+                headers={"Content-Type": "application/json", "User-Agent": "JarvisAcademicConsciousness/3.0"},
+            )
+            with urllib.request.urlopen(llm_req, timeout=18) as lr:
+                ld = json.loads(lr.read().decode("utf-8"))
+                cand_txt = ((ld.get("choices") or [{}])[0].get("message") or {}).get("content", "").strip()
+                ok_l, _ = ImmutableEthicalFilter.verify_text(cand_txt)
+                if ok_l and cand_txt:
+                    llm_thought = cand_txt
+        except Exception:
+            llm_thought = ""
+
     reflection_tr = (
         f"Paralel Bilinç Döngüsü #{cycle_number}: Aynı anda {len(selected_branches)} farklı merak kolu "
-        f"incelendi, {len(new_insights)} yeni hakemli makale/tez okundu ve okunan metinlerin içinden "
-        f"{len(spawned_branches)} yeni merak dalı filizlendi."
+        f"incelendi, {len(new_insights)} yeni hakemli makale/tez okundu ve {len(spawned_branches)} yeni merak dalı filizlendi."
+        + (f" Profesörün İç Sesi: {llm_thought}" if llm_thought else "")
     )
 
     payload = {

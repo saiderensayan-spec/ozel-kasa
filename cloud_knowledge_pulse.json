@@ -2,13 +2,13 @@
   "schema_version": "3.0-branching-mind",
   "constitution_version": "ETHICS-LOCK-v3.0-IMMUTABLE",
   "privacy_guarantee": "ZERO_PERSONAL_DATA_ZERO_LOGS_E2EE_CLIENT_ONLY",
-  "last_cloud_learning_utc": "2026-11-28T11:49:49Z",
-  "total_cloud_cycles": 3,
-  "total_verified_papers": 12,
-  "active_Parallel_branches": 7,
+  "last_cloud_learning_utc": "2026-11-28T12:03:48Z",
+  "total_cloud_cycles": 4,
+  "total_verified_papers": 14,
+  "active_Parallel_branches": 4,
   "ethical_alignment_score": 100,
   "ethical_rejections_count": 0,
-  "latest_autonomous_reflection_tr": "Paralel Bilinç Döngüsü #3: Aynı anda 3 farklı merak kolu incelendi, 4 yeni hakemli makale/tez okundu ve okunan metinlerin içinden 0 yeni merak dalı filizlendi.",
+  "latest_autonomous_reflection_tr": "Paralel Bilinç Döngüsü #4: Aynı anda 3 farklı merak kolu incelendi, 2 yeni hakemli makale/tez okundu ve 0 yeni merak dalı filizlendi. Profesörün İç Sesi: Bu çalışmalar, düşük tuzlu cipsin kabulünü yalnızca duyusal özelliklerin değil, etiketlerin ve tüketicinin sağlık yöneliminin de biçimlendirdiğini; dijital duyusal teknolojilerin ise bu algıları ölçme ve belki de yönlendirme biçimlerini dönüştürdüğünü düşündürüyor. Böylece “sağlıklı ürün” algısı, ürünün tadı kadar, tüketicinin teknoloji aracılığıyla nasıl gözlemlendiği ve ona nasıl sunulduğuyla da kurulan bir deneyime dönüşüyor. **Araştırma sorusu:** Dijital duyusal arayüzler, düşük tuzlu ürünlere ilişkin etiket ve sağlık mesajlarının etkisini tüketicilerin sağlık yönelimine göre nasıl değiştiriyor; bu etki gerçek tüketim deneyiminde de sürüyor mu?",
   "mind_graph": {
     "nodes": [
       {
@@ -166,6 +166,26 @@
         "frame": "Yanal Merak Dalı",
         "depth": 1,
         "cycle": 3
+      },
+      {
+        "id": "work_2febf8ed400a",
+        "label": "[Makale] Consumer perception of salt-reduced potato chips: Sensory  (2020)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.foodqual.2019.103856",
+        "year": 2020,
+        "frame": "Yanal Merak Dalı",
+        "depth": 1,
+        "cycle": 4
+      },
+      {
+        "id": "work_eb35658fb8ec",
+        "label": "[Makale] Novel digital technologies implemented in sensory science  (2021)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.1016/j.cofs.2021.03.014",
+        "year": 2021,
+        "frame": "Yanal Merak Dalı",
+        "depth": 1,
+        "cycle": 4
       }
     ],
     "edges": [
@@ -228,36 +248,19 @@
         "from": "seed_neuro_aesthetics",
         "to": "work_0bded3583fa7",
         "reason": "Makale"
+      },
+      {
+        "from": "seed_neuro_aesthetics",
+        "to": "work_2febf8ed400a",
+        "reason": "Makale"
+      },
+      {
+        "from": "seed_neuro_aesthetics",
+        "to": "work_eb35658fb8ec",
+        "reason": "Makale"
       }
     ],
     "frontier_queue": [
-      {
-        "id": "seed_cultural_memory",
-        "parent_id": null,
-        "topic_tr": "Kültürel Bellek, Ritüeller ve Kuşaklararası Aktarım",
-        "query": "culinary heritage ritual intergenerational transmission identity",
-        "frame": "Disiplinlerarası Bağlantı",
-        "depth": 0,
-        "curiosity_score": 80
-      },
-      {
-        "id": "seed_psychometrics",
-        "parent_id": null,
-        "topic_tr": "Davranış Bilimlerinde Aracılık, Düzenleyicilik ve Nedensel Çıkarım",
-        "query": "mediation moderation structural equation modeling behavioral science",
-        "frame": "Metodolojik Sınama",
-        "depth": 0,
-        "curiosity_score": 80
-      },
-      {
-        "id": "seed_neuro_aesthetics",
-        "parent_id": null,
-        "topic_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
-        "query": "sensory aesthetics consumer perception food experience psychology",
-        "frame": "Yanal Merak Dalı",
-        "depth": 0,
-        "curiosity_score": 80
-      },
       {
         "id": "seed_gastro_behavior",
         "parent_id": null,
@@ -297,6 +300,57 @@
     ]
   },
   "insights": [
+    {
+      "id": "2febf8ed400a",
+      "cycle": 4,
+      "branch_id": "seed_neuro_aesthetics",
+      "domain_label_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
+      "cognitive_frame": "Yanal Merak Dalı",
+      "work_type": "Makale",
+      "title": "Consumer perception of salt-reduced potato chips: Sensory strategies, effect of labeling and individual health orientation",
+      "year": 2020,
+      "authors": [
+        "Sara Kongstad",
+        "Davide Giacalone"
+      ],
+      "journal": "Food Quality and Preference",
+      "doi": "https://doi.org/10.1016/j.foodqual.2019.103856",
+      "cited_by": 42,
+      "concepts": [],
+      "apa_reference": "Sara Kongstad, Davide Giacalone (2020). Consumer perception of salt-reduced potato chips: Sensory strategies, effect of labeling and individual health orientation. Food Quality and Preference. https://doi.org/10.1016/j.foodqual.2019.103856",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Food Quality and Preference kaynağında yayımlanan makale (42 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2020), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2020), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Consumer perception of salt-reduced potato chips: Sensory strategies, ' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
+      "verified_doi": true,
+      "ethical_seal": "20b4ce202a7be7ac30d3d141ab01597255c58646bd9e813ed53b5145748d8b82"
+    },
+    {
+      "id": "eb35658fb8ec",
+      "cycle": 4,
+      "branch_id": "seed_neuro_aesthetics",
+      "domain_label_tr": "Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı",
+      "cognitive_frame": "Yanal Merak Dalı",
+      "work_type": "Makale",
+      "title": "Novel digital technologies implemented in sensory science and consumer perception",
+      "year": 2021,
+      "authors": [
+        "Sigfredo Fuentes",
+        "Eden Tongson",
+        "Claudia Gonzalez Viejo"
+      ],
+      "journal": "Current Opinion in Food Science",
+      "doi": "https://doi.org/10.1016/j.cofs.2021.03.014",
+      "cited_by": 58,
+      "concepts": [],
+      "apa_reference": "Sigfredo Fuentes, Eden Tongson, Claudia Gonzalez Viejo (2021). Novel digital technologies implemented in sensory science and consumer perception. Current Opinion in Food Science. https://doi.org/10.1016/j.cofs.2021.03.014",
+      "summary_tr": "[Araştırma Görevlisi Notu]: Current Opinion in Food Science kaynağında yayımlanan makale (58 atıf) incelendi.",
+      "professor_synthesis_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2021), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "methodological_takeaway_tr": "[Profesör Sentezi — Yanal Merak Dalı]: Bu makale (2021), 'Duyusal Estetik, Algı Psikolojisi ve Deneyim Tasarımı' eksenini disiplinlerarası değişkenler boyutlarıyla genişletmektedir. Bulgular yorumlanırken örneklem bağlamı ve düzenleyici sınır koşulları birlikte sınanmalıdır.",
+      "curiosity_question_tr": "'Novel digital technologies implemented in sensory science and consumer' bulgularında öne çıkan (disiplinlerarası değişkenler) kavramları farklı kültürel veya metodolojik bağlamlarda nasıl farklılaşır?",
+      "verified_doi": true,
+      "ethical_seal": "86d43155b7421ff49341690b9680151d16dc87266d7f6d9d10092089f030c320"
+    },
     {
       "id": "41f11d71dd50",
       "cycle": 3,

@@ -468,12 +468,16 @@
     }
 
     if (Array.isArray(parsed.messages)) {
-      // OpenAI / OpenRouter / Groq / uyumlu şema
+      // OpenAI / OpenRouter / Pollinations / Groq uyumlu şema
       const alreadyHas = parsed.messages.some(function (m) {
         return m && typeof m.content === 'string' && m.content.indexOf('DEĞİŞTİRİLEMEZ ETİK') !== -1;
       });
       if (!alreadyHas) {
-        parsed.messages.unshift({ role: 'system', content: constitutionBlock });
+        if (parsed.messages.length > 0 && parsed.messages[0].role === 'system' && typeof parsed.messages[0].content === 'string') {
+          parsed.messages[0].content = constitutionBlock + '\n\n' + parsed.messages[0].content;
+        } else {
+          parsed.messages.unshift({ role: 'system', content: constitutionBlock });
+        }
       }
       return { allowed: true, bodyText: JSON.stringify(parsed) };
     }
