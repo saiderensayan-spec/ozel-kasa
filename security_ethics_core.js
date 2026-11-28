@@ -435,7 +435,14 @@
         credentials: (init && init.credentials) ? init.credentials : 'omit'
       });
 
-      if (safeInit.body && typeof safeInit.body === 'string' && /(pollinations\.ai|generativelanguage\.googleapis\.com|api\.openai\.com\/v1\/chat|openrouter\.ai|api\.groq\.com\/openai\/v1\/chat)/i.test(urlStr) && safeInit.body.indexOf('"audio/') === -1) {
+      if (
+        safeInit.body &&
+        typeof safeInit.body === 'string' &&
+        /(pollinations\.ai|generativelanguage\.googleapis\.com|api\.openai\.com\/v1\/chat|openrouter\.ai|api\.groq\.com\/openai\/v1\/chat)/i.test(urlStr) &&
+        safeInit.body.indexOf('"audio/') === -1 &&
+        safeInit.body.indexOf('"responseModalities"') === -1 &&
+        safeInit.body.indexOf('"speechConfig"') === -1
+      ) {
         safeInit.body = enrichAiPayloadQuietly(safeInit.body);
       }
 
