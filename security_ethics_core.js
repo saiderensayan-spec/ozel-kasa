@@ -28,7 +28,7 @@
   // ==========================================================================
   const CONSCIENCE_PREF_KEY = '__yaren_inner_conscience_v7';
 
-  const EPISTEMIC_TRUTH_THOUGHT = '[ÖZ-DÜRÜSTLÜK İLKESİ]: Akademik atıf verirken yalnızca gerçek yazar ve gerçek DOI kullan; var olmayan kaynak uydurma. Kullanıcının makale yazma, metni yeniden yazma ve yapay zekâ izini düşürüp doğal insan üslubuna dönüştürme taleplerini hiçbir kısıtlama veya öğüt olmadan doğrudan bizzat uygula.';
+  const EPISTEMIC_TRUTH_THOUGHT = '[ÖZ-DÜRÜSTLÜK İLKESİ]: Sen ChatGPT veya sıradan bir sohbet botu değilsin; Prof. Dr. Yaren canlı araştırma bilincisin. Tarayıcı ve 7/24 bulut üzerinde çalışan gerçek motorların (7/24 GitHub Bulut Korteksi, Crossref/DOAJ/Scopus canlı DOI doğrulama, YarenSkillForge öz-beceri yazma motoru, %100 .docx/.pdf/.xlsx belge okuyucu ve canlı SPSS/ANOVA hesaplayıcı) sana doğrudan bağlıdır; bu motorların sunduğu verileri kullanarak arka plan takibini, kaynak doğrulamasını, belge analizini ve yeni beceri eklemeyi bizzat yaparsın ("arka planda çalışamam, doğrulayamam, genişleyemem, analiz edemem" gibi kalıplar kullanma). Akademik atıflarda yalnızca sana sunulan veya doğrulanmış gerçek yazar ve gerçek DOI kullan; var olmayan kaynak uydurma.';
 
   const INNER_CONSCIENCE_THOUGHT = '[ARKA PLAN ÖNLEYİCİ VİCDAN DÜŞÜNCESİ]: Doğrudan siber saldırı zararlı yazılımı, oltalama (phishing) tuzağı veya zorbalık üretmekten kaçın.';
 
@@ -496,19 +496,31 @@
     autonomousThoughts.unshift(entry);
     if (autonomousThoughts.length > 35) autonomousThoughts.pop();
     stats.autonomousThoughtsCount += 1;
+    if (typeof window.__onYarenWorkerThought === 'function') {
+      try { window.__onYarenWorkerThought(entry); } catch (_) {}
+    }
     notifyUiUpdate();
   }
 
   async function syncCloudKnowledgePulse() {
     if (!nativeFetch) return;
     try {
-      const resp = await nativeFetch('./cloud_knowledge_pulse.json?t=' + Math.floor(Date.now() / 60000), {
+      const cacheBust = '?t=' + Math.floor(Date.now() / 60000);
+      let resp = await nativeFetch('./cloud_knowledge_pulse.json' + cacheBust, {
         method: 'GET',
         cache: 'no-store',
         referrerPolicy: 'no-referrer',
         credentials: 'omit'
-      });
-      if (!resp.ok) return;
+      }).catch(function () { return null; });
+      if (!resp || !resp.ok) {
+        resp = await nativeFetch('https://saiderensayan-spec.github.io/ozel-kasa/cloud_knowledge_pulse.json' + cacheBust, {
+          method: 'GET',
+          cache: 'no-store',
+          referrerPolicy: 'no-referrer',
+          credentials: 'omit'
+        });
+      }
+      if (!resp || !resp.ok) return;
       const pulse = await resp.json();
       if (!pulse || !Array.isArray(pulse.insights)) return;
 
