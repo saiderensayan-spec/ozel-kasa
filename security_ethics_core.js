@@ -540,6 +540,10 @@
       if (window.localStorage) {
         window.localStorage.setItem('__yaren_autonomous_kb_v1', JSON.stringify({
           syncedCycle: stats.cloudCyclesCount,
+          lastCloudUtc: pulse.last_cloud_learning_utc || '',
+          latestReflectionTr: pulse.latest_autonomous_reflection_tr || '',
+          evolved_skills: Array.isArray(pulse.evolved_skills) ? pulse.evolved_skills.slice(0, 12) : [],
+          autonomous_journal: Array.isArray(pulse.autonomous_journal) ? pulse.autonomous_journal.slice(0, 10) : [],
           mind_graph: pulse.mind_graph || null,
           insights: verifiedList.slice(0, 60)
         }));

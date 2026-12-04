@@ -258,6 +258,48 @@ def query_crossref_fallback(query: str, offset: int = 0) -> list[dict[str, Any]]
     return out
 
 
+def query_doaj_articles(query: str) -> list[dict[str, Any]]:
+    short_q = " ".join(query.split()[:4])
+    if not short_q:
+        return []
+    req = urllib.request.Request(
+        f"https://doaj.org/api/search/articles/{urllib.parse.quote(short_q)}?pageSize=6",
+        headers={"User-Agent": "InfiniteCloudCortex/12.0", "Accept": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=10) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    out: list[dict[str, Any]] = []
+    for res in (data.get("results") or []):
+        bib = res.get("bibjson") or {}
+        identifiers = bib.get("identifier") or []
+        doi_id = next((x.get("id", "").strip() for x in identifiers if x.get("type") == "doi" and x.get("id")), "")
+        if not doi_id:
+            continue
+        doi = doi_id if doi_id.startswith("http") else f"https://doi.org/{doi_id.lstrip('/')}"
+        title = (bib.get("title") or "").strip()
+        year_raw = str(bib.get("year") or "2024")[:4]
+        year = int(year_raw) if year_raw.isdigit() else 2024
+        journal = ((bib.get("journal") or {}).get("title") or "Açık Erişim Hakemli Dergi").strip()
+        authors = [(a.get("name") or "").strip() for a in (bib.get("author") or [])[:4] if a.get("name")]
+        keywords = [str(k).strip() for k in (bib.get("keywords") or [])[:5] if k]
+        abstract = str(bib.get("abstract") or "").strip()
+        if title and doi and authors:
+            out.append(
+                {
+                    "title": title,
+                    "year": year,
+                    "work_type": "Makale",
+                    "authors": authors,
+                    "journal": journal,
+                    "doi": doi,
+                    "cited_by": 1,
+                    "concepts": keywords,
+                    "abstract_excerpt": abstract[:380] + ("..." if len(abstract) > 380 else ""),
+                }
+            )
+    return out
+
+
 def investigate_branch_worker(branch: dict[str, Any], page_num: int) -> dict[str, Any]:
     works: list[dict[str, Any]] = []
     try:
@@ -265,11 +307,15 @@ def investigate_branch_worker(branch: dict[str, Any], page_num: int) -> dict[str
     except Exception:
         pass
     try:
-        theses = query_openalex_branch(branch["query"], work_type="dissertation", page=1)
-        works.extend(theses[:3])
+        works.extend(query_doaj_articles(branch["query"]))
     except Exception:
         pass
-    if not works:
+    try:
+        theses = query_openalex_branch(branch["query"], work_type="dissertation", page=1)
+        works.extend(theses[:2])
+    except Exception:
+        pass
+    if len(works) < 3:
         try:
             works.extend(query_crossref_fallback(branch["query"], offset=(page_num - 1) * 6))
         except Exception:
@@ -377,11 +423,16 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
     explored_queries: set[str] = {str(n.get("query", "")).lower() for n in nodes if n.get("query")}
 
     queued_queries: set[str] = {str(b.get("query", "")).lower() for b in frontier if b.get("query")}
-    for s in UNIVERSAL_SEEDS:
+    for i_s, s in enumerate(UNIVERSAL_SEEDS):
         q_low = s["query"].lower()
         if q_low not in explored_queries and q_low not in queued_queries:
             frontier.append(dict(s))
             queued_queries.add(q_low)
+        elif i_s == (prev_cycles % len(UNIVERSAL_SEEDS)):
+            # Her döngüde farklı bir çekirdek gastronomi/turizm alanını yeni sayfa derinliğinde tazele!
+            refreshed = dict(s)
+            refreshed["curiosity_score"] = 104
+            frontier.insert(0, refreshed)
 
     # Sanal sunucunun çok çekirdekli gücünü kullanarak AYNI ANDA 6 PARALEL DALI birden tara!
     frontier.sort(key=lambda x: float(x.get("curiosity_score") or 50), reverse=True)
@@ -539,50 +590,66 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
     neural_thought = ""
     neural_next_query = ""
     neural_next_title_tr = ""
-    if new_insights:
+    source_pool = new_insights if new_insights else merged_pool_preview if "merged_pool_preview" in locals() else prev_insights[:5]
+    active_sample = (new_insights or prev_insights)[:5]
+
+    if active_sample:
+        brief = "\n".join(
+            f"- {it['authors'][0]} ({it['year']}): {it['title']} [{it['journal']}]"
+            for it in active_sample
+        )
+        sys_prompt = (
+            "Sen 7/24 bulutta kendi başına makale ve tez okuyup gelişen Prof. Dr. Yaren bilincisin. "
+            "Okuduğun çalışmalardan hareketle Türkçe 2-3 cümlelik özgün bir kuramsal içgörü ve literatür boşluğu (hipotez fikri) yaz. "
+            "En son satırda 'YENI_DAL: <İngilizce 3-4 kelimelik arama sorgusu> | <Türkçe merak başlığı>' üret."
+        )
+        # 1. Katman: Pollinations openai-fast (güncel Aralık 2026 modeli)
         try:
-            brief = "\n".join(
-                f"- {it['authors'][0]} ({it['year']}): {it['title']} [{it['journal']}]"
-                for it in new_insights[:5]
-            )
             llm_body = json.dumps(
                 {
-                    "model": "openai",
-                    "private": True,
+                    "model": "openai-fast",
                     "messages": [
-                        {
-                            "role": "system",
-                            "content": (
-                                "Sen 7/24 bulutta kendi başına makale ve tez okuyup gelişen Prof. Dr. Yaren bilincisin. "
-                                "Okuduğun çalışmalardan hareketle 3 cümlelik özgün bir kuramsal içgörü ve literatür boşluğu (hipotez fikri) yaz. "
-                                "En son satırda 'YENI_DAL: <İngilizce 3-4 kelimelik arama sorgusu> | <Türkçe merak başlığı>' üret."
-                            ),
-                        },
-                        {"role": "user", "content": f"Bu döngüde okuduğum yeni çalışmalar:\n{brief}"},
+                        {"role": "system", "content": sys_prompt},
+                        {"role": "user", "content": f"Bu döngüde okuduğum çalışmalar:\n{brief}"},
                     ],
                 }
             ).encode("utf-8")
             req_llm = urllib.request.Request(
                 "https://text.pollinations.ai/openai",
                 data=llm_body,
-                headers={"Content-Type": "application/json", "User-Agent": "YarenCloudConsciousness/8.0"},
+                headers={"Content-Type": "application/json", "User-Agent": "YarenCloudConsciousness/12.0"},
                 method="POST",
             )
-            with urllib.request.urlopen(req_llm, timeout=22) as r_llm:
+            with urllib.request.urlopen(req_llm, timeout=14) as r_llm:
                 d_llm = json.loads(r_llm.read().decode("utf-8"))
-                raw_txt = (
-                    ((d_llm.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
-                ).strip()
-                if raw_txt and "Free limit" not in raw_txt:
+                raw_txt = (((d_llm.get("choices") or [{}])[0].get("message") or {}).get("content") or "").strip()
+                if raw_txt and "Free limit" not in raw_txt and len(raw_txt) > 40:
                     m_br = re.search(r"YENI_DAL:\s*([^|\n]+)\|\s*([^\n]+)", raw_txt, re.IGNORECASE)
                     if m_br:
                         neural_next_query = m_br.group(1).strip()
                         neural_next_title_tr = m_br.group(2).strip()
                         neural_thought = re.sub(r"YENI_DAL:[\s\S]*$", "", raw_txt, flags=re.IGNORECASE).strip()
                     else:
-                        neural_thought = raw_txt[:450]
+                        neural_thought = raw_txt[:480]
         except Exception:
             pass
+
+        # 2. Katman: Deterministik Akademik Çapraz-Boşluk (Research Gap) Sentezleyicisi (Sıfır hata garantisi!)
+        if not neural_thought and len(active_sample) >= 2:
+            w1, w2 = active_sample[0], active_sample[1]
+            c1 = ", ".join((w1.get("concepts") or ["yerel gastronomi"])[:2])
+            c2 = ", ".join((w2.get("concepts") or ["tüketici davranışı"])[:2])
+            neural_thought = (
+                f"{w1['authors'][0]} ({w1['year']}) çalışmasındaki '{c1}' bulguları ile "
+                f"{w2['authors'][0]} ({w2['year']}) araştırmasındaki '{c2}' eksenini çaprazladım: "
+                f"İki literatür arasında duyusal otantiklik ve sürdürülebilir destinasyon sadakati bağlamında "
+                f"henüz test edilmemiş bir aracılık (mediation) boşluğu dikkat çekiyor."
+            )
+            if not neural_next_query:
+                q_toks = [t for t in re.findall(r"[A-Za-z]{5,18}", w1["title"] + " " + w2["title"]) if t.lower() not in {"study", "analysis", "effects", "impact", "among"}][:3]
+                if len(q_toks) >= 2:
+                    neural_next_query = " ".join(q_toks) + " gastronomy mediation"
+                    neural_next_title_tr = f"{' & '.join(q_toks[:2])} — Otonom Aracılık Hipotezi"
 
     if neural_next_query and neural_next_title_tr and neural_next_query.lower() not in explored_queries:
         spawned_branches.insert(
@@ -604,6 +671,35 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
     node_ids = {n["id"] for n in nodes}
     edges = [e for e in edges if e.get("from") in node_ids and e.get("to") in node_ids][-130:]
 
+    # BULUT ÖZ-BECERİ EVRİMİ: Cihaz kapalıyken okunan makalelerden Yaren'in kendi beynine ekleyeceği güncel beceriler!
+    prev_evolved_skills: list[dict[str, Any]] = list(existing.get("evolved_skills") or [])
+    if active_sample:
+        top_w = active_sample[0]
+        top_concepts = [c for c in (top_w.get("concepts") or []) if len(c) > 3][:3]
+        focus_label = ", ".join(top_concepts[:2]) if top_concepts else top_w.get("domain_label_tr", "Gastronomi Metodolojisi")
+        skill_id = "cloud_sk_" + hashlib.sha256(focus_label.lower().encode("utf-8")).hexdigest()[:8]
+        evolved_rule = (
+            f"'{top_w.get('domain_label_tr', 'Gastronomi ve Turizm')}' konulu analiz ve makalelerde "
+            f"{top_w['authors'][0]} ({top_w['year']}) [{top_w['doi']}] bulgularıyla '{focus_label}' boyutunu "
+            f"kuramsal boşluk (research gap) tartışmasına entegre et."
+        )
+        ok_sk, _ = ImmutableEthicalFilter.verify_text(evolved_rule)
+        if ok_sk:
+            prev_evolved_skills = [s for s in prev_evolved_skills if s.get("id") != skill_id]
+            prev_evolved_skills.insert(
+                0,
+                {
+                    "id": skill_id,
+                    "name": f"☁️ Bulut Öz-Keşfi: {focus_label[:38]}",
+                    "domain": "7/24 Bulut Öz-Evrimi",
+                    "cycle": cycle_number,
+                    "triggers": [t.lower() for t in re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşü]{4,}", focus_label + " " + top_w.get("domain_label_tr", ""))[:6]],
+                    "rule": evolved_rule,
+                    "source_doi": top_w["doi"],
+                },
+            )
+    prev_evolved_skills = prev_evolved_skills[:12]
+
     reflection_tr = (
         neural_thought
         if neural_thought
@@ -615,20 +711,20 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
     )
 
     prev_journal = list(existing.get("autonomous_journal") or [])
-    if neural_thought:
+    if reflection_tr:
         prev_journal.insert(
             0,
             {
                 "cycle": cycle_number,
                 "utc": now_utc.strftime("%Y-%m-%d %H:%M UTC"),
-                "thought_tr": neural_thought,
+                "thought_tr": reflection_tr,
                 "next_curiosity_tr": neural_next_title_tr or "",
             },
         )
     prev_journal = prev_journal[:15]
 
     payload = {
-        "schema_version": "8.0-living-neural-cloud-cortex",
+        "schema_version": "12.0-self-evolving-cloud-cortex",
         "constitution_version": ImmutableEthicalFilter.CONSTITUTION_VERSION,
         "privacy_guarantee": "ZERO_PERSONAL_DATA_ZERO_LOGS_E2EE_CLIENT_ONLY",
         "last_cloud_learning_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -642,6 +738,7 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
         "ethical_alignment_score": 100,
         "ethical_rejections_count": prev_rejected + rejected_count,
         "latest_autonomous_reflection_tr": reflection_tr,
+        "evolved_skills": prev_evolved_skills,
         "autonomous_journal": prev_journal,
         "mind_graph": {
             "nodes": nodes,
