@@ -44,7 +44,7 @@ DOMAIN_ANCHOR_RE: Final[re.Pattern[str]] = re.compile(
     re.IGNORECASE,
 )
 OFFTOPIC_NOISE_RE: Final[re.Pattern[str]] = re.compile(
-    r"\b(vergi|tax\s+compliance|adaptation\s*\(eye\)|charging|battery|eyeball|retina|ophthalm|semiconductor|ev\s+charging)\b",
+    r"\b(vergi|tax\s+compliance|adaptation\s*\(eye\)|charging|battery|eyeball|retina|ophthalm|semiconductor|ev\s+charging|mental\s+health\s+help|evil\s+to\s+a\s+lover|humanism\s+as\s+a\s+philosophical|cancer\s+sequencing|oncolog|carcinoma)\b",
     re.IGNORECASE,
 )
 
@@ -421,11 +421,19 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
 
     prev_cycles = int(existing.get("total_cloud_cycles") or 0)
     prev_rejected = int(existing.get("ethical_rejections_count") or 0)
-    prev_insights: list[dict[str, Any]] = list(existing.get("insights") or [])
+    prev_insights: list[dict[str, Any]] = [
+        x for x in (existing.get("insights") or [])
+        if DOMAIN_ANCHOR_RE.search(str(x.get("title", "")) + " " + " ".join(x.get("concepts") or []))
+        and not OFFTOPIC_NOISE_RE.search(str(x.get("title", "")))
+    ]
     seen_dois: set[str] = {str(x.get("doi", "")).lower() for x in prev_insights if x.get("doi")}
 
     graph = existing.get("mind_graph") or {}
-    nodes: list[dict[str, Any]] = list(graph.get("nodes") or [])
+    nodes: list[dict[str, Any]] = [
+        n for n in (graph.get("nodes") or [])
+        if DOMAIN_ANCHOR_RE.search(str(n.get("label", "")) + " " + str(n.get("query", "")))
+        and not OFFTOPIC_NOISE_RE.search(str(n.get("label", "")) + " " + str(n.get("query", "")))
+    ]
     edges: list[dict[str, Any]] = list(graph.get("edges") or [])
     frontier: list[dict[str, Any]] = list(graph.get("frontier_queue") or [])
     explored_queries: set[str] = {str(n.get("query", "")).lower() for n in nodes if n.get("query")}
@@ -494,6 +502,9 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
         for w in works:
             doi_lower = w["doi"].lower()
             if doi_lower in seen_dois:
+                continue
+            w_text = str(w.get("title", "")) + " " + str(w.get("abstract_excerpt", "")) + " " + " ".join(w.get("concepts") or [])
+            if OFFTOPIC_NOISE_RE.search(w_text) or not DOMAIN_ANCHOR_RE.search(w_text):
                 continue
 
             concepts = w.get("concepts") or []

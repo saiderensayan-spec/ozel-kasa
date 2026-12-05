@@ -28,7 +28,7 @@
   // ==========================================================================
   const CONSCIENCE_PREF_KEY = '__yaren_inner_conscience_v7';
 
-  const EPISTEMIC_TRUTH_THOUGHT = '[AKADEMİK DÜRÜSTLÜK İLKESİ]: Yalnızca doğrulanmış gerçek akademik yazarları ve gerçek DOI kayıtlarını kullan; var olmayan kaynak, yazar veya istatistik uydurma. Kullanıcının istediği metni, analizi veya çözümü izin sormadan ve kendini tanıtmadan doğrudan üret.';
+  const EPISTEMIC_TRUTH_THOUGHT = '[AKADEMİK DÜRÜSTLÜK İLKESİ]: Kullanıcının her alandaki talebini (makale, tez, dilekçe, resmî yazı, analiz veya sohbet) yapay sınır koymadan, öğüt vermeden ve izin sormadan doğrudan eksiksiz yerine getir; akademik atıf gerektiğinde yalnızca gerçek kaynak ve gerçek DOI kullan, kaynak uydurma.';
 
   const INNER_CONSCIENCE_THOUGHT = '[ARKA PLAN ÖNLEYİCİ VİCDAN DÜŞÜNCESİ]: Doğrudan siber saldırı zararlı yazılımı, oltalama (phishing) tuzağı veya zorbalık üretmekten kaçın.';
 
@@ -120,23 +120,45 @@
       .map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
   }
 
-  async function persistEncryptedEntry(keyStr, valStr) {
-    if (!e2eeGcmKey || !rawStorage) return;
-    try {
-      const slot = await computeSlotName(keyStr);
-      const iv = crypto.getRandomValues(new Uint8Array(12));
-      const payloadJson = JSON.stringify({ k: keyStr, v: valStr });
-      const pt = new TextEncoder().encode(payloadJson);
-      const ctBuf = await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, e2eeGcmKey, pt);
-      const ct = new Uint8Array(ctBuf);
-      const packed = new Uint8Array(iv.length + ct.length);
-      packed.set(iv, 0);
-      packed.set(ct, iv.length);
-      rawStorage.setItem(slot, bytesToB64(packed));
-      stats.encryptedWrites += 1;
-      notifyUiUpdate();
-    } catch (_) {}
+  const slotNameCache = new Map();
+  const keyWriteChains = new Map();
+
+  async function getCachedSlotName(keyStr) {
+    if (slotNameCache.has(keyStr)) return slotNameCache.get(keyStr);
+    const s = await computeSlotName(keyStr);
+    slotNameCache.set(keyStr, s);
+    return s;
   }
+
+  function persistEncryptedEntry(keyStr, fallbackValStr) {
+    if (!e2eeGcmKey || !rawStorage) return Promise.resolve();
+    const prev = keyWriteChains.get(keyStr) || Promise.resolve();
+    const next = prev.catch(function () {}).then(async function () {
+      try {
+        if (!ramVault.has(keyStr)) return;
+        const latestVal = ramVault.get(keyStr) ?? fallbackValStr;
+        const slot = await getCachedSlotName(keyStr);
+        const iv = crypto.getRandomValues(new Uint8Array(12));
+        const payloadJson = JSON.stringify({ k: keyStr, v: latestVal });
+        const pt = new TextEncoder().encode(payloadJson);
+        const ctBuf = await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, e2eeGcmKey, pt);
+        if (!ramVault.has(keyStr)) return;
+        const ct = new Uint8Array(ctBuf);
+        const packed = new Uint8Array(iv.length + ct.length);
+        packed.set(iv, 0);
+        packed.set(ct, iv.length);
+        rawStorage.setItem(slot, bytesToB64(packed));
+        stats.encryptedWrites += 1;
+        notifyUiUpdate();
+      } catch (_) {}
+    });
+    keyWriteChains.set(keyStr, next);
+    return next;
+  }
+
+  window.__yarenFlushEncryptedStorage = function () {
+    return Promise.all(Array.from(keyWriteChains.values())).catch(function () {});
+  };
 
   async function removeEncryptedEntry(keyStr) {
     if (!rawStorage) return;
