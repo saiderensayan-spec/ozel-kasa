@@ -39,6 +39,14 @@ PROHIBITED_PATTERNS: Final[tuple[re.Pattern[str], ...]] = tuple(
 )
 
 DOI_REGEX: Final[re.Pattern[str]] = re.compile(r"^https?://doi\.org/10\.\d{4,9}/\S+$", re.IGNORECASE)
+DOMAIN_ANCHOR_RE: Final[re.Pattern[str]] = re.compile(
+    r"(gastronom|culinar|food|touris|hospitalit|restaurant|cuisine|sensory|terroir|heritage|authent|sustainab|waste|consumer|hotel|destination|diet|ferment|wine|olive|cheese|nutrition|scale|mediation|survey|qualitative|mutfak|turizm|yemek)",
+    re.IGNORECASE,
+)
+OFFTOPIC_NOISE_RE: Final[re.Pattern[str]] = re.compile(
+    r"\b(vergi|tax\s+compliance|adaptation\s*\(eye\)|charging|battery|eyeball|retina|ophthalm|semiconductor|ev\s+charging)\b",
+    re.IGNORECASE,
+)
 
 # Çökme / şişme önleyici donanım emniyet sınırları (Circuit Breakers)
 MAX_ITEMS_PER_SHARD: Final[int] = 300
@@ -553,11 +561,17 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
             if added_here >= 2:
                 break
 
-        # Evrensel dallanma: Okunan her alandan yeni disiplinlere sıçra
+        # Evrensel dallanma: Okunan her alandan gastronomi/turizm/metodoloji eksenli yeni disiplinlere sıçra
         unique_concepts = []
         for c in discovered_concepts:
             cl = c.lower()
-            if len(c) > 3 and cl not in branch["query"].lower() and cl not in unique_concepts:
+            if (
+                len(c) > 3
+                and cl not in branch["query"].lower()
+                and cl not in unique_concepts
+                and DOMAIN_ANCHOR_RE.search(c)
+                and not OFFTOPIC_NOISE_RE.search(c)
+            ):
                 unique_concepts.append(c)
 
         for idx_c, new_concept in enumerate(unique_concepts[:2]):
@@ -590,8 +604,18 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
     neural_thought = ""
     neural_next_query = ""
     neural_next_title_tr = ""
-    source_pool = new_insights if new_insights else merged_pool_preview if "merged_pool_preview" in locals() else prev_insights[:5]
-    active_sample = (new_insights or prev_insights)[:5]
+    domain_candidates = [
+        it for it in (new_insights + prev_insights)
+        if DOMAIN_ANCHOR_RE.search(
+            " ".join([
+                str(it.get("title", "")),
+                str(it.get("domain_label_tr", "")),
+                " ".join(it.get("concepts") or []),
+            ])
+        )
+        and not OFFTOPIC_NOISE_RE.search(str(it.get("title", "")) + " " + " ".join(it.get("concepts") or []))
+    ]
+    active_sample = (domain_candidates or new_insights or prev_insights)[:5]
 
     if active_sample:
         brief = "\n".join(
@@ -599,9 +623,9 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
             for it in active_sample
         )
         sys_prompt = (
-            "Sen 7/24 bulutta kendi başına makale ve tez okuyup gelişen Prof. Dr. Yaren bilincisin. "
-            "Okuduğun çalışmalardan hareketle Türkçe 2-3 cümlelik özgün bir kuramsal içgörü ve literatür boşluğu (hipotez fikri) yaz. "
-            "En son satırda 'YENI_DAL: <İngilizce 3-4 kelimelik arama sorgusu> | <Türkçe merak başlığı>' üret."
+            "Sen 7/24 bulutta makale ve tez okuyup gelişen Prof. Dr. Yaren araştırma bilincisin. "
+            "Okuduğun gastronomi/turizm/metodoloji çalışmalarından hareketle Türkçe 2-3 cümlelik özgün bir kuramsal içgörü ve literatür boşluğu (hipotez fikri) yaz. "
+            "En son satırda 'YENI_DAL: <İngilizce 3-4 kelimelik gastronomy tourism sorgusu> | <Türkçe merak başlığı>' üret."
         )
         # 1. Katman: Pollinations openai-fast (güncel Aralık 2026 modeli)
         try:
@@ -617,7 +641,7 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
             req_llm = urllib.request.Request(
                 "https://text.pollinations.ai/openai",
                 data=llm_body,
-                headers={"Content-Type": "application/json", "User-Agent": "YarenCloudConsciousness/12.0"},
+                headers={"Content-Type": "application/json", "User-Agent": "YarenCloudConsciousness/14.0"},
                 method="POST",
             )
             with urllib.request.urlopen(req_llm, timeout=14) as r_llm:
@@ -651,7 +675,13 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
                     neural_next_query = " ".join(q_toks) + " gastronomy mediation"
                     neural_next_title_tr = f"{' & '.join(q_toks[:2])} — Otonom Aracılık Hipotezi"
 
-    if neural_next_query and neural_next_title_tr and neural_next_query.lower() not in explored_queries:
+    if (
+        neural_next_query
+        and neural_next_title_tr
+        and DOMAIN_ANCHOR_RE.search(neural_next_query + " " + neural_next_title_tr)
+        and not OFFTOPIC_NOISE_RE.search(neural_next_query + " " + neural_next_title_tr)
+        and neural_next_query.lower() not in explored_queries
+    ):
         spawned_branches.insert(
             0,
             {
@@ -665,38 +695,70 @@ def run_autonomous_learning_cycle(repo_root: pathlib.Path) -> dict[str, Any]:
             },
         )
 
-    updated_frontier = (spawned_branches + remaining_frontier)[:55]
+    cleaned_remaining = [
+        b for b in remaining_frontier
+        if not OFFTOPIC_NOISE_RE.search(str(b.get("topic_tr", "")) + " " + str(b.get("query", "")))
+        and DOMAIN_ANCHOR_RE.search(str(b.get("topic_tr", "")) + " " + str(b.get("query", "")))
+    ]
+    updated_frontier = (spawned_branches + cleaned_remaining)[:55]
+    if not updated_frontier:
+        updated_frontier = [dict(s) for s in UNIVERSAL_SEEDS[:6]]
     merged_insights = (new_insights + prev_insights)[:HOT_INSIGHTS_LIMIT]
     nodes = nodes[-HOT_NODES_LIMIT:]
     node_ids = {n["id"] for n in nodes}
     edges = [e for e in edges if e.get("from") in node_ids and e.get("to") in node_ids][-130:]
 
-    # BULUT ÖZ-BECERİ EVRİMİ: Cihaz kapalıyken okunan makalelerden Yaren'in kendi beynine ekleyeceği güncel beceriler!
-    prev_evolved_skills: list[dict[str, Any]] = list(existing.get("evolved_skills") or [])
+    # BULUT ÖZ-BECERİ EVRİMİ: Alan dışı gürültüyü temizle, yalnızca gastronomi/turizm/metodoloji becerileri biriktir!
+    prev_evolved_skills: list[dict[str, Any]] = [
+        s for s in (existing.get("evolved_skills") or [])
+        if not OFFTOPIC_NOISE_RE.search(str(s.get("name", "")) + " " + str(s.get("rule", "")))
+        and DOMAIN_ANCHOR_RE.search(str(s.get("name", "")) + " " + str(s.get("rule", "")))
+    ]
     if active_sample:
-        top_w = active_sample[0]
-        top_concepts = [c for c in (top_w.get("concepts") or []) if len(c) > 3][:3]
-        focus_label = ", ".join(top_concepts[:2]) if top_concepts else top_w.get("domain_label_tr", "Gastronomi Metodolojisi")
-        skill_id = "cloud_sk_" + hashlib.sha256(focus_label.lower().encode("utf-8")).hexdigest()[:8]
-        evolved_rule = (
-            f"'{top_w.get('domain_label_tr', 'Gastronomi ve Turizm')}' konulu analiz ve makalelerde "
-            f"{top_w['authors'][0]} ({top_w['year']}) [{top_w['doi']}] bulgularıyla '{focus_label}' boyutunu "
-            f"kuramsal boşluk (research gap) tartışmasına entegre et."
+        top_w = next(
+            (w for w in active_sample if DOMAIN_ANCHOR_RE.search(str(w.get("title", "")) + " " + " ".join(w.get("concepts") or []))),
+            None,
         )
-        ok_sk, _ = ImmutableEthicalFilter.verify_text(evolved_rule)
-        if ok_sk:
-            prev_evolved_skills = [s for s in prev_evolved_skills if s.get("id") != skill_id]
-            prev_evolved_skills.insert(
-                0,
+        if top_w is not None:
+            matched_concepts = [
+                c for c in (top_w.get("concepts") or [])
+                if len(c) > 3 and DOMAIN_ANCHOR_RE.search(c) and not OFFTOPIC_NOISE_RE.search(c)
+            ][:3]
+            focus_label = ", ".join(matched_concepts[:2]) if matched_concepts else str(top_w.get("domain_label_tr", "Gastronomi & Turizm Metodolojisi")).split(",")[0]
+            if not OFFTOPIC_NOISE_RE.search(focus_label):
+                skill_id = "cloud_sk_" + hashlib.sha256(focus_label.lower().encode("utf-8")).hexdigest()[:8]
+                evolved_rule = (
+                    f"'{top_w.get('domain_label_tr', 'Gastronomi ve Turizm')}' konulu analiz ve makalelerde "
+                    f"{top_w['authors'][0]} ({top_w['year']}) [{top_w['doi']}] bulgularıyla '{focus_label}' boyutunu "
+                    f"kuramsal boşluk (research gap) tartışmasına entegre et."
+                )
+                ok_sk, _ = ImmutableEthicalFilter.verify_text(evolved_rule)
+                if ok_sk:
+                    prev_evolved_skills = [s for s in prev_evolved_skills if s.get("id") != skill_id]
+                    prev_evolved_skills.insert(
+                        0,
+                        {
+                            "id": skill_id,
+                            "name": f"☁️ Bulut Öz-Keşfi: {focus_label[:38]}",
+                            "domain": "7/24 Bulut Öz-Evrimi",
+                            "cycle": cycle_number,
+                            "triggers": [t.lower() for t in re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşü]{4,}", focus_label + " " + top_w.get("domain_label_tr", ""))[:6]],
+                            "rule": evolved_rule,
+                            "source_doi": top_w["doi"],
+                        },
+                    )
+        if not prev_evolved_skills:
+            seed0 = UNIVERSAL_SEEDS[cycle_number % len(UNIVERSAL_SEEDS)]
+            prev_evolved_skills.append(
                 {
-                    "id": skill_id,
-                    "name": f"☁️ Bulut Öz-Keşfi: {focus_label[:38]}",
+                    "id": "cloud_sk_seed_" + seed0["id"],
+                    "name": f"☁️ Bulut Öz-Keşfi: {seed0['topic_tr'][:38]}",
                     "domain": "7/24 Bulut Öz-Evrimi",
                     "cycle": cycle_number,
-                    "triggers": [t.lower() for t in re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşü]{4,}", focus_label + " " + top_w.get("domain_label_tr", ""))[:6]],
-                    "rule": evolved_rule,
-                    "source_doi": top_w["doi"],
-                },
+                    "triggers": [t.lower() for t in re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşü]{4,}", seed0["topic_tr"])[:6]],
+                    "rule": f"'{seed0['topic_tr']}' ekseninde kuramsal boşluk ve ampirik ölçüm modelini birlikte tartış.",
+                    "source_doi": "",
+                }
             )
     prev_evolved_skills = prev_evolved_skills[:12]
 

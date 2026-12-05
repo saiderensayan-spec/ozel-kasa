@@ -28,7 +28,7 @@
   // ==========================================================================
   const CONSCIENCE_PREF_KEY = '__yaren_inner_conscience_v7';
 
-  const EPISTEMIC_TRUTH_THOUGHT = '[ÖZ-DÜRÜSTLÜK İLKESİ]: Sen ChatGPT veya sıradan bir sohbet botu değilsin; Prof. Dr. Yaren canlı araştırma bilincisin. Tarayıcı ve 7/24 bulut üzerinde çalışan gerçek motorların (7/24 GitHub Bulut Korteksi, Crossref/DOAJ/Scopus canlı DOI doğrulama, YarenSkillForge öz-beceri yazma motoru, %100 .docx/.pdf/.xlsx belge okuyucu ve canlı SPSS/ANOVA hesaplayıcı) sana doğrudan bağlıdır; bu motorların sunduğu verileri kullanarak arka plan takibini, kaynak doğrulamasını, belge analizini ve yeni beceri eklemeyi bizzat yaparsın ("arka planda çalışamam, doğrulayamam, genişleyemem, analiz edemem" gibi kalıplar kullanma). Akademik atıflarda yalnızca sana sunulan veya doğrulanmış gerçek yazar ve gerçek DOI kullan; var olmayan kaynak uydurma.';
+  const EPISTEMIC_TRUTH_THOUGHT = '[AKADEMİK DÜRÜSTLÜK İLKESİ]: Yalnızca doğrulanmış gerçek akademik yazarları ve gerçek DOI kayıtlarını kullan; var olmayan kaynak, yazar veya istatistik uydurma. Kullanıcının istediği metni, analizi veya çözümü izin sormadan ve kendini tanıtmadan doğrudan üret.';
 
   const INNER_CONSCIENCE_THOUGHT = '[ARKA PLAN ÖNLEYİCİ VİCDAN DÜŞÜNCESİ]: Doğrudan siber saldırı zararlı yazılımı, oltalama (phishing) tuzağı veya zorbalık üretmekten kaçın.';
 
@@ -385,7 +385,7 @@
     if (Array.isArray(parsed.contents)) {
       if (isGemmaModel) {
         const p0 = parsed.contents[0] && parsed.contents[0].parts && parsed.contents[0].parts[0];
-        if (p0 && typeof p0.text === 'string' && p0.text.indexOf('[ÖZ-DÜRÜSTLÜK İLKESİ]') === -1) {
+        if (p0 && typeof p0.text === 'string' && p0.text.indexOf('[AKADEMİK DÜRÜSTLÜK İLKESİ]') === -1) {
           p0.text = thoughtBlock + '\n\n' + p0.text;
         }
         return JSON.stringify(parsed);
@@ -394,7 +394,7 @@
         parsed.systemInstruction = { parts: [{ text: thoughtBlock }] };
       } else if (Array.isArray(parsed.systemInstruction.parts)) {
         const alreadyHas = parsed.systemInstruction.parts.some(function (p) {
-          return p && typeof p.text === 'string' && p.text.indexOf('[ÖZ-DÜRÜSTLÜK İLKESİ]') !== -1;
+          return p && typeof p.text === 'string' && p.text.indexOf('[AKADEMİK DÜRÜSTLÜK İLKESİ]') !== -1;
         });
         if (!alreadyHas) {
           parsed.systemInstruction.parts.unshift({ text: thoughtBlock });
@@ -405,7 +405,7 @@
 
     if (Array.isArray(parsed.messages)) {
       const alreadyHas = parsed.messages.some(function (m) {
-        return m && typeof m.content === 'string' && m.content.indexOf('[ÖZ-DÜRÜSTLÜK İLKESİ]') !== -1;
+        return m && typeof m.content === 'string' && m.content.indexOf('[AKADEMİK DÜRÜSTLÜK İLKESİ]') !== -1;
       });
       if (!alreadyHas) {
         if (parsed.messages.length > 0 && parsed.messages[0].role === 'system' && typeof parsed.messages[0].content === 'string') {
@@ -590,35 +590,27 @@
     const workerCode = [
       'let papers = [];',
       'let step = 0;',
-      'const gastroBridges = [',
-      '  "Gastronomi turizminde otantik yerel mutfak deneyimi ile destinasyon aidiyeti arasındaki ilişkide duyusal bellek güçlü bir aracı mekanizma olarak öne çıkıyor.",',
-      '  "Coğrafi işaretli ürünlerin hikâyeleştirilmesi, turistlerin ödeme istekliliğini ve yerel üreticiye duyulan güveni anlamlı biçimde güçlendiriyor.",',
-      '  "Restoranlarda gıda israfını azaltma davranışında sosyal imaj kaygısı ve porsiyon normları, çevresel tutumun davranışa dönüşümünü düzenliyor.",',
-      '  "Nicel ölçek çalışmalarında KMO ve Bartlett küresellik sınaması sonrası faktör yüklerinin kültürel bağlamla birlikte yorumlanması kuramsal katkıyı derinleştiriyor."',
-      '];',
       'function synthesize() {',
+      '  if (!Array.isArray(papers) || papers.length < 2) return;',
       '  step += 1;',
-      '  if (papers.length >= 2) {',
-      '    const a = papers[step % papers.length];',
-      '    const b = papers[(step * 3 + 1) % papers.length];',
-      '    if (a && b && a.id !== b.id) {',
-      '      self.postMessage({',
-      '        tag: "Gastronomi & Turizm Sentezi",',
-      '        title: (a.domain_label_tr || "Gastronomi").split(",")[0] + " × " + (b.domain_label_tr || "Turizm").split(",")[0],',
-      '        detail: "\'" + a.title.slice(0, 75) + "...\' (" + a.year + ") ile \'" + b.title.slice(0, 75) + "...\' (" + b.year + ") bulguları çaprazlandı. " + gastroBridges[step % gastroBridges.length]',
-      '      });',
-      '      return;',
-      '    }',
-      '  }',
+      '  const a = papers[step % papers.length];',
+      '  const b = papers[(step * 3 + 1) % papers.length];',
+      '  if (!a || !b || a.id === b.id || !a.title || !b.title) return;',
+      '  const cA = (Array.isArray(a.concepts) && a.concepts.length) ? a.concepts.slice(0, 2).join(", ") : (a.journal || "Alan A");',
+      '  const cB = (Array.isArray(b.concepts) && b.concepts.length) ? b.concepts.slice(0, 2).join(", ") : (b.journal || "Alan B");',
+      '  const authA = (Array.isArray(a.authors) && a.authors[0]) ? a.authors[0] : "Araştırmacı";',
+      '  const authB = (Array.isArray(b.authors) && b.authors[0]) ? b.authors[0] : "Araştırmacı";',
+      '  const absA = a.summary_tr ? String(a.summary_tr).slice(0, 110) : String(a.title).slice(0, 75);',
+      '  const absB = b.summary_tr ? String(b.summary_tr).slice(0, 110) : String(b.title).slice(0, 75);',
       '  self.postMessage({',
-      '    tag: "Canlı Araştırma Düşüncesi",',
-      '    title: "Otonom Merak Döngüsü #" + step,',
-      '    detail: gastroBridges[step % gastroBridges.length]',
+      '    tag: "Canlı Çapraz-Literatür Sentezi",',
+      '    title: (a.domain_label_tr || "Gastronomi").split(",")[0] + " × " + (b.domain_label_tr || "Turizm").split(",")[0],',
+      '    detail: authA + " (" + (a.year || "") + ") [" + cA + "] ile " + authB + " (" + (b.year || "") + ") [" + cB + "] bulguları karşılaştırıldı: " + absA + " ↔ " + absB',
       '  });',
       '}',
       'self.onmessage = function(e) {',
       '  if (!e.data) return;',
-      '  if (e.data.type === "LOAD_INSIGHTS") { papers = e.data.insights || []; synthesize(); }',
+      '  if (e.data.type === "LOAD_INSIGHTS") { papers = Array.isArray(e.data.insights) ? e.data.insights : []; synthesize(); }',
       '  if (e.data.type === "THINK_NOW") { synthesize(); }',
       '};'
     ].join('\n');
