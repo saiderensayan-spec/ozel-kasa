@@ -2,31 +2,47 @@
   "schema_version": "12.0-self-evolving-cloud-cortex",
   "constitution_version": "CONSCIENCE-THOUGHT-v6.0-HONEST-SCHOLAR",
   "privacy_guarantee": "ZERO_PERSONAL_DATA_ZERO_LOGS_E2EE_CLIENT_ONLY",
-  "last_cloud_learning_utc": "2026-12-05T18:28:35Z",
-  "total_cloud_cycles": 134,
+  "last_cloud_learning_utc": "2026-12-05T19:39:29Z",
+  "total_cloud_cycles": 135,
   "total_verified_papers": 45,
-  "total_cumulative_archived_works": 279,
-  "total_cumulative_lexicon_terms": 315,
+  "total_cumulative_archived_works": 290,
+  "total_cumulative_lexicon_terms": 323,
   "total_cortex_shards": 1,
   "active_parallel_branches": 55,
   "sample_lexicon_discoveries": [
     "tourism",
+    "waste",
+    "rural",
+    "digital",
+    "analysis",
+    "destination",
     "destinations",
-    "gastronomy",
-    "research",
-    "hospitality",
-    "marketing",
-    "heritage",
-    "diplomacy",
-    "public",
-    "identity",
-    "trade",
-    "paper"
+    "tourist",
+    "hazelnut",
+    "starch",
+    "consumer",
+    "supply"
   ],
   "ethical_alignment_score": 100,
   "ethical_rejections_count": 0,
-  "latest_autonomous_reflection_tr": "Bu çalışmalar birlikte düşünüldüğünde, gastronomi diplomasisinin etkisi yalnızca bir mutfağın tanıtılmasına değil, dijital kanallarda nasıl temsil edildiğine ve ziyaretçilerin bu temsili nasıl deneyimlediğine bağlı olabilir. Michelin düzeyindeki gastronomi deneyimlerinin lüks ve otantiklik algısını güçlendirmesi, sosyal medya iletişiminin genç tüketiciler üzerindeki etkisiyle kesişirken; bu algıların ulusal kimlik ve kamu diplomasisine ne ölçüde dönüştüğü yeterince açıklanmamıştır. **Hipotez fikri:** Sosyal medyada karşılaşılan gastrodiplomasi içeriklerinin algılanan otantiklik ve lüks üzerinden destinasyona yönelik ziyaret niyetini artırması; bu ilişkide ulusal kimlik algısının aracılık etmesi beklenebilir.",
+  "latest_autonomous_reflection_tr": "Dijital yemek anlatıları, yerel malzemeyi yalnızca destinasyonun simgesi olarak sunmakla kalmayıp turistin porsiyon, harcama ve gıda israfına ilişkin beklentilerini de şekillendirebilir. Literatürde, gastrodiplomasi içeriklerine maruz kalmanın yerel ürünlerle kurulan deneyim üzerinden sorumlu tüketimi ve yeniden ziyaret niyetini birlikte etkileyip etkilemediği yeterince incelenmemiştir; **yerel malzemeyi öne çıkaran dijital içeriklerin, algılanan kültürel yakınlık aracılığıyla gıda israfını azaltacağı ve yeniden ziyaret niyetini artıracağı** hipotezi sınanabilir.",
   "evolved_skills": [
+    {
+      "id": "cloud_sk_f36b87f6",
+      "name": "☁️ Bulut Öz-Keşfi: food waste, take-out food",
+      "domain": "7/24 Bulut Öz-Evrimi",
+      "cycle": 135,
+      "triggers": [
+        "food",
+        "waste",
+        "take",
+        "food",
+        "restoranlarda",
+        "gıda"
+      ],
+      "rule": "'Restoranlarda Gıda İsrafı, Sürdürülebilir Tüketim ve Sosyal Normlar' konulu analiz ve makalelerde Manli Zheng (2026) [https://doi.org/10.3389/frsus.2026.1870905] bulgularıyla 'food waste, take-out food' boyutunu kuramsal boşluk (research gap) tartışmasına entegre et.",
+      "source_doi": "https://doi.org/10.3389/frsus.2026.1870905"
+    },
     {
       "id": "cloud_sk_45c77658",
       "name": "☁️ Bulut Öz-Keşfi: Tourism, Hospitality",
@@ -199,25 +215,15 @@
       ],
       "rule": "'Sanal influencer uyarıları turist güvenini nasıl etkiler?' konulu analiz ve makalelerde Allard C.R. van Riel (2021) [https://doi.org/10.1016/j.jbusres.2021.07.035] bulgularıyla 'Sustainability, Marketing' boyutunu kuramsal boşluk (research gap) tartışmasına entegre et.",
       "source_doi": "https://doi.org/10.1016/j.jbusres.2021.07.035"
-    },
-    {
-      "id": "cloud_sk_25dcfa06",
-      "name": "☁️ Bulut Öz-Keşfi: Influencer marketing, Social media",
-      "domain": "7/24 Bulut Öz-Evrimi",
-      "cycle": 122,
-      "triggers": [
-        "influencer",
-        "marketing",
-        "social",
-        "media",
-        "metaverse",
-        "gastronomi"
-      ],
-      "rule": "'Metaverse × Gastronomi Turizmi' konulu analiz ve makalelerde Li Xie-Carson (2023) [https://doi.org/10.1177/10963480231180940] bulgularıyla 'Influencer marketing, Social media' boyutunu kuramsal boşluk (research gap) tartışmasına entegre et.",
-      "source_doi": "https://doi.org/10.1177/10963480231180940"
     }
   ],
   "autonomous_journal": [
+    {
+      "cycle": 135,
+      "utc": "2026-12-05 19:39 UTC",
+      "thought_tr": "Dijital yemek anlatıları, yerel malzemeyi yalnızca destinasyonun simgesi olarak sunmakla kalmayıp turistin porsiyon, harcama ve gıda israfına ilişkin beklentilerini de şekillendirebilir. Literatürde, gastrodiplomasi içeriklerine maruz kalmanın yerel ürünlerle kurulan deneyim üzerinden sorumlu tüketimi ve yeniden ziyaret niyetini birlikte etkileyip etkilemediği yeterince incelenmemiştir; **yerel malzemeyi öne çıkaran dijital içeriklerin, algılanan kültürel yakınlık aracılığıyla gıda israfını azaltacağı ve yeniden ziyaret niyetini artıracağı** hipotezi sınanabilir.",
+      "next_curiosity_tr": "Dijital yemek anlatıları sorumlu tüketimi nasıl etkiler?"
+    },
     {
       "cycle": 134,
       "utc": "2026-12-05 18:28 UTC",
@@ -301,180 +307,10 @@
       "utc": "2026-12-05 06:40 UTC",
       "thought_tr": "Hanehalkı gıda israfını azaltma politikaları, ölçüm verilerindeki tutarsızlıklar yüzünden yerel turizm ve kültür programlarının gıda tüketimine etkisini gözden kaçırabilir. Yaratıcı turizm deneyimlerinin yerel gıda değerini ve israfı azaltma davranışını birlikte etkileyip etkilemediği, özellikle sağlık yükü ve bölgesel eşitsizlikler dikkate alınarak sınanabilecek bir literatür boşluğudur.",
       "next_curiosity_tr": "Yaratıcı turizm gıda israfını azaltır mı?"
-    },
-    {
-      "cycle": 120,
-      "utc": "2026-12-05 05:42 UTC",
-      "thought_tr": "Bu çalışmalar birlikte düşünüldüğünde, otomasyona duyulan güven yalnızca açıklamaların niteliğiyle değil, kararların hangi kurumsal ve gündelik pratiklere yerleştiğiyle de şekilleniyor olabilir. Literatürde, yapay zekâ destekli enerji ve sürdürülebilirlik kararlarında aile belleği gibi yerel bilgi kaynaklarının otomasyon yanlılığını nasıl artırdığı ya da dengelediği yeterince incelenmemiş görünüyor; hipotez olarak, bu kaynakların karara dâhil edilmesi kullanıcıların açıklamaları eleştirel değerlendirme olasılığını artırabilir.",
-      "next_curiosity_tr": "Yerel belleğin yapay zekâ kararlarına etkisi"
     }
   ],
   "mind_graph": {
     "nodes": [
-      {
-        "id": "work_e6954a578bb1",
-        "label": "[Makale] Food and tourism synergies: perspectives on consumptio (2017)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.1080/15022250.2016.1275290",
-        "year": 2017,
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 2,
-        "cycle": 130
-      },
-      {
-        "id": "g_tpb_sor",
-        "label": "Turizmde Planlı Davranış Teorisi, SOR Modeli ve Tüketici Niyeti",
-        "kind": "branch",
-        "frame": "Kuramsal Model",
-        "depth": 0,
-        "query": "theory of planned behavior gastronomy tourism consumer intention",
-        "cycle": 130
-      },
-      {
-        "id": "work_5944b659c3cd",
-        "label": "[Makale] The role of traditional restaurants in tourist destina (2021)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.1371/journal.pone.0253088",
-        "year": 2021,
-        "frame": "Kuramsal Model",
-        "depth": 1,
-        "cycle": 130
-      },
-      {
-        "id": "work_7723ee940b85",
-        "label": "[Makale] Exploring the role of service quality, atmosphere and  (2020)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.1108/jhti-04-2020-0048",
-        "year": 2020,
-        "frame": "Kuramsal Model",
-        "depth": 1,
-        "cycle": 130
-      },
-      {
-        "id": "br_a518f3b4fc",
-        "label": "Sustainable tourism × Akıllı Turizm",
-        "kind": "branch",
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 1,
-        "query": "Sustainable tourism smart",
-        "cycle": 130
-      },
-      {
-        "id": "work_dcad6099c961",
-        "label": "[Makale] The economics of COVID-19: initial empirical evidence  (2020)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.1108/ijebr-04-2020-0214",
-        "year": 2020,
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 2,
-        "cycle": 130
-      },
-      {
-        "id": "work_efe5b4ba33b5",
-        "label": "[Makale] GPT (Generative Pre-Trained Transformer)— A Comprehens (2024)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.1109/access.2024.3389497",
-        "year": 2024,
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 2,
-        "cycle": 130
-      },
-      {
-        "id": "g_neophobia",
-        "label": "Gıda Neofobisi, Yenilik Arayışı ve Kültürlerarası Tadım Motivasyonları",
-        "kind": "branch",
-        "frame": "Tüketici Davranışı",
-        "depth": 0,
-        "query": "food neophobia food involvement culinary tourist motivation",
-        "cycle": 130
-      },
-      {
-        "id": "work_57b8dccccc0e",
-        "label": "[Makale] The effects of gastronomic experience and food image t (2023)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.31822/jomat.2023-8-2-129",
-        "year": 2023,
-        "frame": "Tüketici Davranışı",
-        "depth": 1,
-        "cycle": 130
-      },
-      {
-        "id": "work_252841ecbe41",
-        "label": "[Makale] Determining food tourism consumption of wild mushrooms (2023)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.1016/j.heliyon.2023.e14638",
-        "year": 2023,
-        "frame": "Tüketici Davranışı",
-        "depth": 1,
-        "cycle": 130
-      },
-      {
-        "id": "br_29d4672ba4",
-        "label": "Gastronomy × Duyusal Algı",
-        "kind": "branch",
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 1,
-        "query": "Gastronomy food",
-        "cycle": 130
-      },
-      {
-        "id": "work_3df3fa626da7",
-        "label": "[Makale] Employment impact of Covid-19 crisis: from short term  (2020)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.1007/s40812-020-00168-5",
-        "year": 2020,
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 2,
-        "cycle": 130
-      },
-      {
-        "id": "work_6f991a7896e0",
-        "label": "[Makale] GIDA / THE JOURNAL OF FOOD (2017)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.15237/gida.gd26020",
-        "year": 2017,
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 2,
-        "cycle": 130
-      },
-      {
-        "id": "br_ai_37441900",
-        "label": "Sağlık kaygısı otantik yemek deneyimini nasıl şekillendirir?",
-        "kind": "branch",
-        "frame": "Otonom Bulut Hipotezi",
-        "depth": 2,
-        "query": "Health-Aware Culinary Tourism",
-        "cycle": 130
-      },
-      {
-        "id": "work_82a1632eea45",
-        "label": "[Makale] Examining consumers’ intentions to dine at luxury rest (2017)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.1016/j.ijhm.2017.11.009",
-        "year": 2017,
-        "frame": "Otonom Bulut Hipotezi",
-        "depth": 3,
-        "cycle": 130
-      },
-      {
-        "id": "work_176e19a83355",
-        "label": "[Makale] Human impacts and their interactions in the Baltic Sea (2022)",
-        "kind": "paper",
-        "doi": "https://doi.org/10.5194/esd-13-1-2022",
-        "year": 2022,
-        "frame": "Otonom Bulut Hipotezi",
-        "depth": 3,
-        "cycle": 130
-      },
-      {
-        "id": "br_2159a8eaa5",
-        "label": "Sustainability × Somut Olmayan Mutfak Mirası",
-        "kind": "branch",
-        "frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
-        "depth": 1,
-        "query": "Sustainability culinary",
-        "cycle": 131
-      },
       {
         "id": "work_1a7c1c1c2d6e",
         "label": "[Makale] Natural Products/Bioactive Compounds as a Source of An (2022)",
@@ -1134,69 +970,174 @@
         "frame": "Kültürel Miras",
         "depth": 1,
         "cycle": 134
+      },
+      {
+        "id": "work_f1c9162957b2",
+        "label": "[Makale] Determinants of take-out food waste among Chinese yout (2026)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.3389/frsus.2026.1870905",
+        "year": 2026,
+        "frame": "Sürdürülebilirlik",
+        "depth": 1,
+        "cycle": 135
+      },
+      {
+        "id": "work_0834c2440951",
+        "label": "[Makale] Emphasizing Food Expenditure as a Food Waste Mitigatio (2023)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.21776/ub.habitat.2023.034.3.27",
+        "year": 2023,
+        "frame": "Sürdürülebilirlik",
+        "depth": 1,
+        "cycle": 135
+      },
+      {
+        "id": "br_ai_15d60987",
+        "label": "Dijital gastronomi diplomasisi ziyaret niyetini nasıl etkiler?",
+        "kind": "branch",
+        "frame": "Otonom Bulut Hipotezi",
+        "depth": 2,
+        "query": "Digital Gastrodiplomacy Tourism",
+        "cycle": 135
+      },
+      {
+        "id": "work_0928aedadec3",
+        "label": "[Makale] Digital Gastrodiplomacy: A Multimodal Semiotic Analysi (2026)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.3390/tourhosp7050129",
+        "year": 2026,
+        "frame": "Otonom Bulut Hipotezi",
+        "depth": 3,
+        "cycle": 135
+      },
+      {
+        "id": "work_3eef10090b87",
+        "label": "[Makale] Digital Branding of Tourism Promotion: Gastrodiplomacy (2025)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.21831/informasi.v55i2.89630",
+        "year": 2025,
+        "frame": "Otonom Bulut Hipotezi",
+        "depth": 3,
+        "cycle": 135
+      },
+      {
+        "id": "g_sensory_auth",
+        "label": "Duyusal Algı, Otantiklik Deneyimi ve Gastronomik Bellek",
+        "kind": "branch",
+        "frame": "Duyusal Psikoloji",
+        "depth": 0,
+        "query": "food authenticity sensory perception memorable dining experience",
+        "cycle": 135
+      },
+      {
+        "id": "work_e6370a76ba11",
+        "label": "[Makale] The Use of Local Ingredients in Shaping Tourist Experi (2025)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.3390/foods14091527",
+        "year": 2025,
+        "frame": "Duyusal Psikoloji",
+        "depth": 1,
+        "cycle": 135
+      },
+      {
+        "id": "work_be4a0945adaa",
+        "label": "[Makale] Production Systems and Feeding Strategies in the Aroma (2025)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.3390/foods14193400",
+        "year": 2025,
+        "frame": "Duyusal Psikoloji",
+        "depth": 1,
+        "cycle": 135
+      },
+      {
+        "id": "br_eda2d5c386",
+        "label": "Destinations × Kırsal Turizm",
+        "kind": "branch",
+        "frame": "Kültürel & Duyusal Derinleşme",
+        "depth": 1,
+        "query": "Destinations slow",
+        "cycle": 135
+      },
+      {
+        "id": "work_b1659d57699f",
+        "label": "[Makale] SLOW FOOD AND TOURISM DEVELOPMENT: A CASE STUDY OF SLO (2019)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.30892/gtg.26306-394",
+        "year": 2019,
+        "frame": "Kültürel & Duyusal Derinleşme",
+        "depth": 2,
+        "cycle": 135
+      },
+      {
+        "id": "work_97f3d629ed81",
+        "label": "[Makale] Supply Chain Control and Strategies to Reduce Operatio (2023)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.23865/arctic.v14.4052",
+        "year": 2023,
+        "frame": "Kültürel & Duyusal Derinleşme",
+        "depth": 2,
+        "cycle": 135
+      },
+      {
+        "id": "br_304e27d998",
+        "label": "Gastronomy × Somut Olmayan Mutfak Mirası",
+        "kind": "branch",
+        "frame": "Kültürel & Duyusal Derinleşme",
+        "depth": 1,
+        "query": "Gastronomy culinary",
+        "cycle": 135
+      },
+      {
+        "id": "work_f38fa97bfe14",
+        "label": "[Makale] High-Throughput Determination of 210 Pesticide Residue (2026)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.3390/molecules31081248",
+        "year": 2026,
+        "frame": "Kültürel & Duyusal Derinleşme",
+        "depth": 2,
+        "cycle": 135
+      },
+      {
+        "id": "work_d847b9327712",
+        "label": "[Makale] Discrimination of Glutopeak Test and Mixograph Paramet (2023)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.3390/foods12020328",
+        "year": 2023,
+        "frame": "Kültürel & Duyusal Derinleşme",
+        "depth": 2,
+        "cycle": 135
+      },
+      {
+        "id": "br_f641277ef9",
+        "label": "Sports tourism × Gastronomi Turizmi",
+        "kind": "branch",
+        "frame": "Kültürel & Duyusal Derinleşme",
+        "depth": 1,
+        "query": "Sports tourism gastronomy",
+        "cycle": 135
+      },
+      {
+        "id": "work_df7aae262b86",
+        "label": "[Makale] ANALYSIS OF TOURIST TURNOVER IN A RURAL TOURISM DESTIN (2019)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.5937/ekoPolj1903835S",
+        "year": 2019,
+        "frame": "Kültürel & Duyusal Derinleşme",
+        "depth": 2,
+        "cycle": 135
+      },
+      {
+        "id": "work_d79b8ac29171",
+        "label": "[Makale] Building Resilient Destinations: Spatial Mapping and A (2025)",
+        "kind": "paper",
+        "doi": "https://doi.org/10.3390/tourhosp6050226",
+        "year": 2025,
+        "frame": "Kültürel & Duyusal Derinleşme",
+        "depth": 2,
+        "cycle": 135
       }
     ],
     "edges": [
-      {
-        "from": "g_tpb_sor",
-        "to": "work_5944b659c3cd",
-        "reason": "Makale"
-      },
-      {
-        "from": "g_tpb_sor",
-        "to": "work_7723ee940b85",
-        "reason": "Makale"
-      },
-      {
-        "from": "br_a518f3b4fc",
-        "to": "work_dcad6099c961",
-        "reason": "Makale"
-      },
-      {
-        "from": "br_a518f3b4fc",
-        "to": "work_efe5b4ba33b5",
-        "reason": "Makale"
-      },
-      {
-        "from": "g_neophobia",
-        "to": "work_57b8dccccc0e",
-        "reason": "Makale"
-      },
-      {
-        "from": "g_neophobia",
-        "to": "work_252841ecbe41",
-        "reason": "Makale"
-      },
-      {
-        "from": "br_29d4672ba4",
-        "to": "work_3df3fa626da7",
-        "reason": "Makale"
-      },
-      {
-        "from": "br_29d4672ba4",
-        "to": "work_6f991a7896e0",
-        "reason": "Makale"
-      },
-      {
-        "from": "br_ai_37441900",
-        "to": "work_82a1632eea45",
-        "reason": "Makale"
-      },
-      {
-        "from": "br_ai_37441900",
-        "to": "work_176e19a83355",
-        "reason": "Makale"
-      },
-      {
-        "from": "br_2159a8eaa5",
-        "to": "work_1a7c1c1c2d6e",
-        "reason": "Makale"
-      },
-      {
-        "from": "br_2159a8eaa5",
-        "to": "work_f03a53c9890b",
-        "reason": "Makale"
-      },
       {
         "from": "br_d25eb76512",
         "to": "work_30dff6ad81dd",
@@ -1206,11 +1147,6 @@
         "from": "br_d25eb76512",
         "to": "work_79f53c8faaa5",
         "reason": "Makale"
-      },
-      {
-        "from": "g_neophobia",
-        "to": "br_ai_114e6469",
-        "reason": "Otonom Bulut Hipotezi"
       },
       {
         "from": "br_ai_114e6469",
@@ -1231,11 +1167,6 @@
         "from": "br_4193c948d1",
         "to": "work_76f7e01eaaf9",
         "reason": "Makale"
-      },
-      {
-        "from": "br_29d4672ba4",
-        "to": "br_60143ad22c",
-        "reason": "Gastronomi & Turizm Kuramı"
       },
       {
         "from": "br_60143ad22c",
@@ -1456,53 +1387,178 @@
         "from": "g_heritage_gi",
         "to": "work_8ca3b9552ffb",
         "reason": "Makale"
+      },
+      {
+        "from": "g_food_waste",
+        "to": "work_f1c9162957b2",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_food_waste",
+        "to": "work_0834c2440951",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_heritage_gi",
+        "to": "br_ai_15d60987",
+        "reason": "Otonom Bulut Hipotezi"
+      },
+      {
+        "from": "br_ai_15d60987",
+        "to": "work_0928aedadec3",
+        "reason": "Makale"
+      },
+      {
+        "from": "br_ai_15d60987",
+        "to": "work_3eef10090b87",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_sensory_auth",
+        "to": "work_e6370a76ba11",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_sensory_auth",
+        "to": "work_be4a0945adaa",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_rural_eco",
+        "to": "br_eda2d5c386",
+        "reason": "Kültürel & Duyusal Derinleşme"
+      },
+      {
+        "from": "br_eda2d5c386",
+        "to": "work_b1659d57699f",
+        "reason": "Makale"
+      },
+      {
+        "from": "br_eda2d5c386",
+        "to": "work_97f3d629ed81",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_heritage_gi",
+        "to": "br_304e27d998",
+        "reason": "Kültürel & Duyusal Derinleşme"
+      },
+      {
+        "from": "br_304e27d998",
+        "to": "work_f38fa97bfe14",
+        "reason": "Makale"
+      },
+      {
+        "from": "br_304e27d998",
+        "to": "work_d847b9327712",
+        "reason": "Makale"
+      },
+      {
+        "from": "g_culinary_tour",
+        "to": "br_f641277ef9",
+        "reason": "Kültürel & Duyusal Derinleşme"
+      },
+      {
+        "from": "br_f641277ef9",
+        "to": "work_df7aae262b86",
+        "reason": "Makale"
+      },
+      {
+        "from": "br_f641277ef9",
+        "to": "work_d79b8ac29171",
+        "reason": "Makale"
       }
     ],
     "frontier_queue": [
       {
-        "id": "br_ai_15d60987",
-        "parent_id": "g_heritage_gi",
-        "topic_tr": "Dijital gastronomi diplomasisi ziyaret niyetini nasıl etkiler?",
-        "query": "Digital Gastrodiplomacy Tourism",
+        "id": "br_ai_30d17c00",
+        "parent_id": "g_food_waste",
+        "topic_tr": "Dijital yemek anlatıları sorumlu tüketimi nasıl etkiler?",
+        "query": "Digital Food Narratives",
         "frame": "Otonom Bulut Hipotezi",
         "depth": 2,
         "curiosity_score": 100
       },
       {
-        "id": "br_bf63c4f258",
-        "parent_id": "br_25da4cc035",
-        "topic_tr": "Tourism × Destinations × Gastronomi Turizmi",
-        "query": "Tourism Destinations",
-        "frame": "Kültürel & Duyusal Derinleşme",
+        "id": "br_99bb4dbad2",
+        "parent_id": "g_food_waste",
+        "topic_tr": "take-out food × Restoranlarda Gıda İsrafı",
+        "query": "take-out food restaurant",
+        "frame": "Gastronomi & Turizm Kuramı",
+        "depth": 1,
+        "curiosity_score": 97
+      },
+      {
+        "id": "br_532c204a2c",
+        "parent_id": "g_food_waste",
+        "topic_tr": "food expenditure × Restoranlarda Gıda İsrafı",
+        "query": "food expenditure restaurant",
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 1,
+        "curiosity_score": 95
+      },
+      {
+        "id": "br_427411f713",
+        "parent_id": "br_ai_15d60987",
+        "topic_tr": "food tourism × Dijital gastronomi diplomasisi ziyaret niyetini nasıl etkiler?",
+        "query": "food tourism Digital",
+        "frame": "Gastronomi & Turizm Kuramı",
+        "depth": 3,
+        "curiosity_score": 89
+      },
+      {
+        "id": "br_f743625f9e",
+        "parent_id": "g_sensory_auth",
+        "topic_tr": "attachment to food × Duyusal Algı",
+        "query": "attachment to food food",
+        "frame": "Gastronomi & Turizm Kuramı",
+        "depth": 1,
+        "curiosity_score": 97
+      },
+      {
+        "id": "br_fc7a679f43",
+        "parent_id": "br_eda2d5c386",
+        "topic_tr": "slow food × Destinations × Kırsal Turizm",
+        "query": "slow food Destinations",
+        "frame": "Gastronomi & Turizm Kuramı",
         "depth": 2,
         "curiosity_score": 93
       },
       {
-        "id": "br_eda2d5c386",
-        "parent_id": "g_rural_eco",
-        "topic_tr": "Destinations × Kırsal Turizm",
-        "query": "Destinations slow",
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 1,
-        "curiosity_score": 97
+        "id": "br_6ee64d3413",
+        "parent_id": "br_eda2d5c386",
+        "topic_tr": "slow food tourism × Destinations × Kırsal Turizm",
+        "query": "slow food tourism Destinations",
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "curiosity_score": 91
       },
       {
-        "id": "br_f641277ef9",
-        "parent_id": "g_culinary_tour",
-        "topic_tr": "Sports tourism × Gastronomi Turizmi",
-        "query": "Sports tourism gastronomy",
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 1,
-        "curiosity_score": 97
+        "id": "br_965fe5a0b5",
+        "parent_id": "br_304e27d998",
+        "topic_tr": "food contaminants × Gastronomy × Somut Olmayan Mutfak Mirası",
+        "query": "food contaminants Gastronomy",
+        "frame": "Gastronomi & Turizm Kuramı",
+        "depth": 2,
+        "curiosity_score": 93
       },
       {
-        "id": "br_304e27d998",
-        "parent_id": "g_heritage_gi",
-        "topic_tr": "Gastronomy × Somut Olmayan Mutfak Mirası",
-        "query": "Gastronomy culinary",
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 1,
-        "curiosity_score": 97
+        "id": "br_2127b260f9",
+        "parent_id": "br_f641277ef9",
+        "topic_tr": "tourist turnover × Sports tourism × Gastronomi Turizmi",
+        "query": "tourist turnover Sports",
+        "frame": "Gastronomi & Turizm Kuramı",
+        "depth": 2,
+        "curiosity_score": 93
+      },
+      {
+        "id": "br_f999b224ed",
+        "parent_id": "br_f641277ef9",
+        "topic_tr": "rural tourism × Sports tourism × Gastronomi Turizmi",
+        "query": "rural tourism Sports",
+        "frame": "Saha & Destinasyon Uygulaması",
+        "depth": 2,
+        "curiosity_score": 91
       },
       {
         "id": "br_c399d0bf3b",
@@ -1512,6 +1568,15 @@
         "frame": "Gastronomi & Turizm Kuramı",
         "depth": 1,
         "curiosity_score": 95
+      },
+      {
+        "id": "br_bf63c4f258",
+        "parent_id": "br_25da4cc035",
+        "topic_tr": "Tourism × Destinations × Gastronomi Turizmi",
+        "query": "Tourism Destinations",
+        "frame": "Kültürel & Duyusal Derinleşme",
+        "depth": 2,
+        "curiosity_score": 93
       },
       {
         "id": "br_576b10db0d",
@@ -1899,64 +1964,386 @@
         "frame": "Ölçek, SPSS & Metodolojik Mercek",
         "depth": 2,
         "curiosity_score": 91
-      },
-      {
-        "id": "g_neophobia",
-        "parent_id": null,
-        "topic_tr": "Gıda Neofobisi, Yenilik Arayışı ve Kültürlerarası Tadım Motivasyonları",
-        "query": "food neophobia food involvement culinary tourist motivation",
-        "frame": "Tüketici Davranışı",
-        "depth": 0,
-        "curiosity_score": 91
-      },
-      {
-        "id": "br_9211ac06c7",
-        "parent_id": "br_ai_53be37e7",
-        "topic_tr": "Food science × **Sanal deneyim yerel deniz yosununa güveni artırır mı?**",
-        "query": "Food science **Seaweed",
-        "frame": "Ölçek, SPSS & Metodolojik Mercek",
-        "depth": 3,
-        "curiosity_score": 89
-      },
-      {
-        "id": "br_4700878135",
-        "parent_id": "br_ai_114e6469",
-        "topic_tr": "Sustainability × Deniz yosunu",
-        "query": "Sustainability Seaweed",
-        "frame": "Saha & Destinasyon Uygulaması",
-        "depth": 3,
-        "curiosity_score": 89
-      },
-      {
-        "id": "br_9fe08f7901",
-        "parent_id": "br_60143ad22c",
-        "topic_tr": "Tourism × Food science × Gastronomy × Duyusal Algı",
-        "query": "Tourism Food",
-        "frame": "Saha & Destinasyon Uygulaması",
-        "depth": 3,
-        "curiosity_score": 89
-      },
-      {
-        "id": "br_7666d800e6",
-        "parent_id": "br_ai_68a7176d",
-        "topic_tr": "Adaptation (eye) × Miras ziyaretçilerinin çevreye duyarlı davranışını ne şekillendirir?",
-        "query": "Adaptation (eye) Heritage",
-        "frame": "Kültürel & Duyusal Derinleşme",
-        "depth": 3,
-        "curiosity_score": 89
-      },
-      {
-        "id": "u_anthro",
-        "parent_id": null,
-        "topic_tr": "Yemek Antropolojisi, Sofra Ritüelleri ve Toplumsal Bellek",
-        "query": "anthropology of food commensality ritual meals collective memory",
-        "frame": "Yemek Antropolojisi",
-        "depth": 0,
-        "curiosity_score": 88
       }
     ]
   },
   "insights": [
+    {
+      "id": "f1c9162957b2",
+      "cycle": 135,
+      "branch_id": "g_food_waste",
+      "domain_label_tr": "Restoranlarda Gıda İsrafı, Sürdürülebilir Tüketim ve Sosyal Normlar",
+      "cognitive_frame": "Sürdürülebilirlik",
+      "work_type": "Makale",
+      "title": "Determinants of take-out food waste among Chinese youth",
+      "year": 2026,
+      "authors": [
+        "Manli Zheng",
+        "Manli Zheng",
+        "Long Qian",
+        "Liang Song"
+      ],
+      "journal": "Frontiers in Sustainability",
+      "doi": "https://doi.org/10.3389/frsus.2026.1870905",
+      "cited_by": 1,
+      "concepts": [
+        "Anhui province",
+        "food waste",
+        "take-out food",
+        "the theory of planned behavior",
+        "university students"
+      ],
+      "apa_reference": "Manli Zheng, Manli Zheng, Long Qian vd. (2026). Determinants of take-out food waste among Chinese youth. Frontiers in Sustainability. https://doi.org/10.3389/frsus.2026.1870905",
+      "summary_tr": "Frontiers in Sustainability (1 atıf). Özet: IntroductionThis study investigates the determinants of food waste in the context of online food delivery among Chinese youth-a critical consumer segment driving the industry's expansion.MethodsBased on a survey of 1,506 university students in Anhui Province and employing probit and ordered probit models, we analyze the extent and drivers of take-out related waste.ResultsThe re...",
+      "professor_synthesis_tr": "[Sürdürülebilirlik]: Bu makale (2026), 'Restoranlarda Gıda İsrafı, Sürdürülebilir Tüketim ve Sosyal Normlar' alanını Anhui province, food waste, take-out food kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Sürdürülebilirlik]: Bu makale (2026), 'Restoranlarda Gıda İsrafı, Sürdürülebilir Tüketim ve Sosyal Normlar' alanını Anhui province, food waste, take-out food kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'Anhui province, food waste, take-out food' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "0086153e1e74ddaf8958a4eee2f232fde01a6610239763ee58c4c4e3199bd2c6"
+    },
+    {
+      "id": "0834c2440951",
+      "cycle": 135,
+      "branch_id": "g_food_waste",
+      "domain_label_tr": "Restoranlarda Gıda İsrafı, Sürdürülebilir Tüketim ve Sosyal Normlar",
+      "cognitive_frame": "Sürdürülebilirlik",
+      "work_type": "Makale",
+      "title": "Emphasizing Food Expenditure as a Food Waste Mitigation Initiative at Restaurants in Banyumas, Indonesia",
+      "year": 2023,
+      "authors": [
+        "Anggita Khoerutul Ibtiyah",
+        "Fauzan Romadlon",
+        "Isnaini Nurisusilawati"
+      ],
+      "journal": "Habitat",
+      "doi": "https://doi.org/10.21776/ub.habitat.2023.034.3.27",
+      "cited_by": 1,
+      "concepts": [
+        "banyumas",
+        "food expenditure",
+        "food waste",
+        "restaurant"
+      ],
+      "apa_reference": "Anggita Khoerutul Ibtiyah, Fauzan Romadlon, Isnaini Nurisusilawati (2023). Emphasizing Food Expenditure as a Food Waste Mitigation Initiative at Restaurants in Banyumas, Indonesia. Habitat. https://doi.org/10.21776/ub.habitat.2023.034.3.27",
+      "summary_tr": "Habitat (1 atıf). Özet: Food waste can be defined as waste at the final stage of the food supply chain related to retailers and consumer behavior (distribution and market, consumption). The population expected to increase over the years, will also affect food availability and consumption. The problem can be solved by increasing food production, but it does not help much if the quantity of loss and was...",
+      "professor_synthesis_tr": "[Sürdürülebilirlik]: Bu makale (2023), 'Restoranlarda Gıda İsrafı, Sürdürülebilir Tüketim ve Sosyal Normlar' alanını banyumas, food expenditure, food waste kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Sürdürülebilirlik]: Bu makale (2023), 'Restoranlarda Gıda İsrafı, Sürdürülebilir Tüketim ve Sosyal Normlar' alanını banyumas, food expenditure, food waste kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'banyumas, food expenditure, food waste' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "d79df0b23c455fe22b2590c6e6867248701b5f38e00bd2cf1323a0e2cacee231"
+    },
+    {
+      "id": "0928aedadec3",
+      "cycle": 135,
+      "branch_id": "br_ai_15d60987",
+      "domain_label_tr": "Dijital gastronomi diplomasisi ziyaret niyetini nasıl etkiler?",
+      "cognitive_frame": "Otonom Bulut Hipotezi",
+      "work_type": "Makale",
+      "title": "Digital Gastrodiplomacy: A Multimodal Semiotic Analysis of How YouTube Food Travel Vlogs Construct Destination Image in Uzbekistan",
+      "year": 2026,
+      "authors": [
+        "Iroda Mukhammadieva"
+      ],
+      "journal": "Tourism and Hospitality",
+      "doi": "https://doi.org/10.3390/tourhosp7050129",
+      "cited_by": 1,
+      "concepts": [
+        "gastrodiplomacy",
+        "food tourism",
+        "multimodal discourse analysis",
+        "destination image",
+        "YouTube food vlogs"
+      ],
+      "apa_reference": "Iroda Mukhammadieva (2026). Digital Gastrodiplomacy: A Multimodal Semiotic Analysis of How YouTube Food Travel Vlogs Construct Destination Image in Uzbekistan. Tourism and Hospitality. https://doi.org/10.3390/tourhosp7050129",
+      "summary_tr": "Tourism and Hospitality (1 atıf). Özet: This study investigates how YouTube food travel vloggers semiotically construct destination images and potentially function as informal culinary ambassadors through gastrodiplomacy mechanisms, using Uzbekistan as a case study of emerging tourism markets. Although digital content creators are increasingly recognised as shaping tourism flows, a systematic understanding of the mul...",
+      "professor_synthesis_tr": "[Otonom Bulut Hipotezi]: Bu makale (2026), 'Dijital gastronomi diplomasisi ziyaret niyetini nasıl etkiler?' alanını gastrodiplomacy, food tourism, multimodal discourse analysis kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Otonom Bulut Hipotezi]: Bu makale (2026), 'Dijital gastronomi diplomasisi ziyaret niyetini nasıl etkiler?' alanını gastrodiplomacy, food tourism, multimodal discourse analysis kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'gastrodiplomacy, food tourism, multimodal discourse analysis' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "68833b3499bcf1d1df39971bf6e7aae9e41a69e146df76c1c39ac59c90388aed"
+    },
+    {
+      "id": "3eef10090b87",
+      "cycle": 135,
+      "branch_id": "br_ai_15d60987",
+      "domain_label_tr": "Dijital gastronomi diplomasisi ziyaret niyetini nasıl etkiler?",
+      "cognitive_frame": "Otonom Bulut Hipotezi",
+      "work_type": "Makale",
+      "title": "Digital Branding of Tourism Promotion: Gastrodiplomacy In The Digital Age",
+      "year": 2025,
+      "authors": [
+        "Awanis Akalili",
+        "Arselma Trus'tee Audrey",
+        "Yanuar Galih Wiryawan"
+      ],
+      "journal": "Informasi",
+      "doi": "https://doi.org/10.21831/informasi.v55i2.89630",
+      "cited_by": 1,
+      "concepts": [],
+      "apa_reference": "Awanis Akalili, Arselma Trus'tee Audrey, Yanuar Galih Wiryawan (2025). Digital Branding of Tourism Promotion: Gastrodiplomacy In The Digital Age. Informasi. https://doi.org/10.21831/informasi.v55i2.89630",
+      "summary_tr": "Informasi (1 atıf). Özet: The digital landscape is transforming perspectives and approaches within the modern tourism industry. In previous eras, the approach to tourism was centered on exploiting natural beauty. Today, the focus has shifted towards the narrative of tourist experiences. Furthermore, the rising popularity of culinary tourism through social media and mass media channels has played a role ...",
+      "professor_synthesis_tr": "[Otonom Bulut Hipotezi]: Bu makale (2025), 'Dijital gastronomi diplomasisi ziyaret niyetini nasıl etkiler?' alanını çok boyutlu kavramlar kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Otonom Bulut Hipotezi]: Bu makale (2025), 'Dijital gastronomi diplomasisi ziyaret niyetini nasıl etkiler?' alanını çok boyutlu kavramlar kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'çok boyutlu kavramlar' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "af2cb489ed6b1f1ad101779b21777271a84a5cf0f436907002c11762171d7457"
+    },
+    {
+      "id": "e6370a76ba11",
+      "cycle": 135,
+      "branch_id": "g_sensory_auth",
+      "domain_label_tr": "Duyusal Algı, Otantiklik Deneyimi ve Gastronomik Bellek",
+      "cognitive_frame": "Duyusal Psikoloji",
+      "work_type": "Makale",
+      "title": "The Use of Local Ingredients in Shaping Tourist Experience: The Case of <i>Allium ursinum</i> and Revisit Intention in Rural Destinations of Serbia",
+      "year": 2025,
+      "authors": [
+        "Tamara Gajić",
+        "Sonja P. Veljović",
+        "Marko D. Petrović",
+        "Ivana Blešić"
+      ],
+      "journal": "Foods",
+      "doi": "https://doi.org/10.3390/foods14091527",
+      "cited_by": 1,
+      "concepts": [
+        "affective response",
+        "attachment to food",
+        "authenticity",
+        "cognitive response",
+        "emotional involvement"
+      ],
+      "apa_reference": "Tamara Gajić, Sonja P. Veljović, Marko D. Petrović vd. (2025). The Use of Local Ingredients in Shaping Tourist Experience: The Case of <i>Allium ursinum</i> and Revisit Intention in Rural Destinations of Serbia. Foods. https://doi.org/10.3390/foods14091527",
+      "summary_tr": "Foods (1 atıf). Özet: This study explores the role of <i>Allium ursinum</i> L. in shaping authentic gastronomic experiences and its influence on tourists’ perceptions and revisit intentions in rural destinations. <i>Allium ursinum</i> was selected due to its cultural symbolism, seasonal availability, and traditional culinary use, particularly in Serbia. The study applies the SOR (Stimulus–Organism–R...",
+      "professor_synthesis_tr": "[Duyusal Psikoloji]: Bu makale (2025), 'Duyusal Algı, Otantiklik Deneyimi ve Gastronomik Bellek' alanını affective response, attachment to food, authenticity kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Duyusal Psikoloji]: Bu makale (2025), 'Duyusal Algı, Otantiklik Deneyimi ve Gastronomik Bellek' alanını affective response, attachment to food, authenticity kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'affective response, attachment to food, authenticity' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "757ff21d9fd38e5ace2be04baf73ccb953bda496696b688bbb402d9147b61f49"
+    },
+    {
+      "id": "be4a0945adaa",
+      "cycle": 135,
+      "branch_id": "g_sensory_auth",
+      "domain_label_tr": "Duyusal Algı, Otantiklik Deneyimi ve Gastronomik Bellek",
+      "cognitive_frame": "Duyusal Psikoloji",
+      "work_type": "Makale",
+      "title": "Production Systems and Feeding Strategies in the Aromatic Fingerprinting of Animal-Derived Foods: Invited Review",
+      "year": 2025,
+      "authors": [
+        "Eric N. Ponnampalam",
+        "Gauri Jairath",
+        "Ishaya U. Gadzama",
+        "Long Li"
+      ],
+      "journal": "Foods",
+      "doi": "https://doi.org/10.3390/foods14193400",
+      "cited_by": 1,
+      "concepts": [
+        "volatile organic compounds",
+        "animal feeds",
+        "meat and milk production",
+        "farming practices",
+        "consumer trust"
+      ],
+      "apa_reference": "Eric N. Ponnampalam, Gauri Jairath, Ishaya U. Gadzama vd. (2025). Production Systems and Feeding Strategies in the Aromatic Fingerprinting of Animal-Derived Foods: Invited Review. Foods. https://doi.org/10.3390/foods14193400",
+      "summary_tr": "Foods (1 atıf). Özet: Aroma and flavor are central to consumer perception, product acceptance, and market positioning of animal-derived foods such as meat, milk, and eggs. These sensory traits arise from volatile organic compounds (VOCs) formed via lipid oxidation (e.g., hexanal, nonanal), Maillard/Strecker chemistry (e.g., pyrazines, furans), thiamine degradation (e.g., 2-methyl-3-furanthiol, thiaz...",
+      "professor_synthesis_tr": "[Duyusal Psikoloji]: Bu makale (2025), 'Duyusal Algı, Otantiklik Deneyimi ve Gastronomik Bellek' alanını volatile organic compounds, animal feeds, meat and milk production kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Duyusal Psikoloji]: Bu makale (2025), 'Duyusal Algı, Otantiklik Deneyimi ve Gastronomik Bellek' alanını volatile organic compounds, animal feeds, meat and milk production kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'volatile organic compounds, animal feeds, meat and milk production' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "079960425c476b864e89d9464e0eac957d8969c80d68f4e6a0a09b3b63975e1c"
+    },
+    {
+      "id": "b1659d57699f",
+      "cycle": 135,
+      "branch_id": "br_eda2d5c386",
+      "domain_label_tr": "Destinations × Kırsal Turizm",
+      "cognitive_frame": "Kültürel & Duyusal Derinleşme",
+      "work_type": "Makale",
+      "title": "SLOW FOOD AND TOURISM DEVELOPMENT: A CASE STUDY OF SLOW FOOD TOURISM IN UTTARAKHAND, INDIA",
+      "year": 2019,
+      "authors": [
+        "Munish AHLAWAT",
+        "Piyush SHARMA",
+        "Prashant Kumar GAUTAM"
+      ],
+      "journal": "Geo Journal of Tourism and Geosites",
+      "doi": "https://doi.org/10.30892/gtg.26306-394",
+      "cited_by": 1,
+      "concepts": [
+        "slow food",
+        "slow food tourism",
+        "slow food development",
+        "local food",
+        "gastronomy tourism"
+      ],
+      "apa_reference": "Munish AHLAWAT, Piyush SHARMA, Prashant Kumar GAUTAM (2019). SLOW FOOD AND TOURISM DEVELOPMENT: A CASE STUDY OF SLOW FOOD TOURISM IN UTTARAKHAND, INDIA. Geo Journal of Tourism and Geosites. https://doi.org/10.30892/gtg.26306-394",
+      "summary_tr": "Geo Journal of Tourism and Geosites (1 atıf). Özet: Slow food has emerged as an unexplored contributor to promotion of local tourism. The objective of the present study is three-fold; to identify the various slow food being served in Uttarakhand, to recognize scope of development of slow food tourism by perception of major stakeholders, and to discuss recent developments that have enabled its growth in the state. The study emplo...",
+      "professor_synthesis_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2019), 'Destinations × Kırsal Turizm' alanını slow food, slow food tourism, slow food development kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2019), 'Destinations × Kırsal Turizm' alanını slow food, slow food tourism, slow food development kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'slow food, slow food tourism, slow food development' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "adcdecd3f0ab8664e5e19701f7203dc82ebdaca5f075d31fa2db56d1a88961c2"
+    },
+    {
+      "id": "97f3d629ed81",
+      "cycle": 135,
+      "branch_id": "br_eda2d5c386",
+      "domain_label_tr": "Destinations × Kırsal Turizm",
+      "cognitive_frame": "Kültürel & Duyusal Derinleşme",
+      "work_type": "Makale",
+      "title": "Supply Chain Control and Strategies to Reduce Operational Risk in Russian Extractive Industries Along the Northern Sea Route",
+      "year": 2023,
+      "authors": [
+        "Björn Gunnarsson",
+        "Frédéric Lasserre"
+      ],
+      "journal": "Arctic Review on Law and Politics",
+      "doi": "https://doi.org/10.23865/arctic.v14.4052",
+      "cited_by": 1,
+      "concepts": [
+        "extractive industries",
+        "russia",
+        "arctic",
+        "supply chain control",
+        "supply chain strategies"
+      ],
+      "apa_reference": "Björn Gunnarsson, Frédéric Lasserre (2023). Supply Chain Control and Strategies to Reduce Operational Risk in Russian Extractive Industries Along the Northern Sea Route. Arctic Review on Law and Politics. https://doi.org/10.23865/arctic.v14.4052",
+      "summary_tr": "Arctic Review on Law and Politics (1 atıf). Özet: Russian resource developers operating in remote parts of the Arctic have demonstrated over the past several years that it is feasible to extract natural resources throughout the year, and ship large quantities of raw materials with regular intervals from the Arctic to international markets; this despite very difficult operational conditions in the Arctic during both winter and ...",
+      "professor_synthesis_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2023), 'Destinations × Kırsal Turizm' alanını extractive industries, russia, arctic kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2023), 'Destinations × Kırsal Turizm' alanını extractive industries, russia, arctic kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'extractive industries, russia, arctic' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "2d6c78b0efb14daff99b125ea7597a815d412b7562f5b89204ef278fc30439e4"
+    },
+    {
+      "id": "f38fa97bfe14",
+      "cycle": 135,
+      "branch_id": "br_304e27d998",
+      "domain_label_tr": "Gastronomy × Somut Olmayan Mutfak Mirası",
+      "cognitive_frame": "Kültürel & Duyusal Derinleşme",
+      "work_type": "Makale",
+      "title": "High-Throughput Determination of 210 Pesticide Residues in Gherkins by QuEChERS Coupled with LC-MS/MS and GC-MS/MS",
+      "year": 2026,
+      "authors": [
+        "Mehmet Keklik",
+        "Eylem Odabas",
+        "Tuba Buyuksirit-Bedir",
+        "Ozgur Golge"
+      ],
+      "journal": "Molecules",
+      "doi": "https://doi.org/10.3390/molecules31081248",
+      "cited_by": 1,
+      "concepts": [
+        "multi-residue analysis",
+        "multi-class pesticides",
+        "food contaminants",
+        "chromatographic techniques",
+        "trace-level determination"
+      ],
+      "apa_reference": "Mehmet Keklik, Eylem Odabas, Tuba Buyuksirit-Bedir vd. (2026). High-Throughput Determination of 210 Pesticide Residues in Gherkins by QuEChERS Coupled with LC-MS/MS and GC-MS/MS. Molecules. https://doi.org/10.3390/molecules31081248",
+      "summary_tr": "Molecules (1 atıf). Özet: Pesticide residues represent an important group of chemical contaminants in agricultural commodities and require reliable analytical strategies for accurate monitoring. In this study, a high-throughput analytical workflow was applied for the determination of 210 pesticide residues in gherkins. Sample preparation was performed using the quick, easy, cheap, effective, rugged, and...",
+      "professor_synthesis_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2026), 'Gastronomy × Somut Olmayan Mutfak Mirası' alanını multi-residue analysis, multi-class pesticides, food contaminants kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2026), 'Gastronomy × Somut Olmayan Mutfak Mirası' alanını multi-residue analysis, multi-class pesticides, food contaminants kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'multi-residue analysis, multi-class pesticides, food contaminants' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "0b1610cfe0c0c77f6c0397bc97698b59262a8bac6e387bf15b58bb2f77e7e8f7"
+    },
+    {
+      "id": "d847b9327712",
+      "cycle": 135,
+      "branch_id": "br_304e27d998",
+      "domain_label_tr": "Gastronomy × Somut Olmayan Mutfak Mirası",
+      "cognitive_frame": "Kültürel & Duyusal Derinleşme",
+      "work_type": "Makale",
+      "title": "Discrimination of Glutopeak Test and Mixograph Parameters for Evaluation of Wheat Flour Supplemented with Hazelnut Skin, Cross-Linked Starch, and Oxidized Starch",
+      "year": 2023,
+      "authors": [
+        "Yusuf Durmus",
+        "Munir Anil",
+        "Senay Simsek"
+      ],
+      "journal": "Foods",
+      "doi": "https://doi.org/10.3390/foods12020328",
+      "cited_by": 1,
+      "concepts": [
+        "hazelnut skin",
+        "Glutopeak",
+        "modified starch",
+        "dough property"
+      ],
+      "apa_reference": "Yusuf Durmus, Munir Anil, Senay Simsek (2023). Discrimination of Glutopeak Test and Mixograph Parameters for Evaluation of Wheat Flour Supplemented with Hazelnut Skin, Cross-Linked Starch, and Oxidized Starch. Foods. https://doi.org/10.3390/foods12020328",
+      "summary_tr": "Foods (1 atıf). Özet: Hazelnut skin is a by-product produced from hazelnut processing. It can be used as a nutritional supplement due to its high nutrient values. The purpose of this study was to evaluate the dough properties of refined flour (RF) with the addition of hazelnut skin (HS), cross-linked starch (CS), and oxidized starch (OS). Principal component analysis showed a positive correlation be...",
+      "professor_synthesis_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2023), 'Gastronomy × Somut Olmayan Mutfak Mirası' alanını hazelnut skin, Glutopeak, modified starch kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2023), 'Gastronomy × Somut Olmayan Mutfak Mirası' alanını hazelnut skin, Glutopeak, modified starch kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'hazelnut skin, Glutopeak, modified starch' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "9d05724183e72eb450cfd677bc8375516fd78b2bb12265b3e51db2226e77bd62"
+    },
+    {
+      "id": "df7aae262b86",
+      "cycle": 135,
+      "branch_id": "br_f641277ef9",
+      "domain_label_tr": "Sports tourism × Gastronomi Turizmi",
+      "cognitive_frame": "Kültürel & Duyusal Derinleşme",
+      "work_type": "Makale",
+      "title": "ANALYSIS OF TOURIST TURNOVER IN A RURAL TOURISM DESTINATION – CASE STUDY OF IVANJICA",
+      "year": 2019,
+      "authors": [
+        "Zorica Sagić",
+        "Marija Lakićević",
+        "Danijela Durkalić"
+      ],
+      "journal": "Ekonomika Poljoprivrede (1979)",
+      "doi": "https://doi.org/10.5937/ekoPolj1903835S",
+      "cited_by": 1,
+      "concepts": [
+        "tourist turnover",
+        "rural tourism",
+        "Ivanjica",
+        "tourism destination",
+        "rural areas"
+      ],
+      "apa_reference": "Zorica Sagić, Marija Lakićević, Danijela Durkalić (2019). ANALYSIS OF TOURIST TURNOVER IN A RURAL TOURISM DESTINATION – CASE STUDY OF IVANJICA. Ekonomika Poljoprivrede (1979). https://doi.org/10.5937/ekoPolj1903835S",
+      "summary_tr": "Ekonomika Poljoprivrede (1979) (1 atıf). Özet: The purpose of the paper is to present a rural tourism destination and its tourist turnover, in the case study of Ivanjica municipality. Rural tourism is one of the leading tourism products in the global tourism market. Rural tourism destinations have become very prominent in many countries, including Serbia. Within these destinations there are various tourism elements such as ...",
+      "professor_synthesis_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2019), 'Sports tourism × Gastronomi Turizmi' alanını tourist turnover, rural tourism, Ivanjica kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2019), 'Sports tourism × Gastronomi Turizmi' alanını tourist turnover, rural tourism, Ivanjica kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'tourist turnover, rural tourism, Ivanjica' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "e6aaee43f6f5c91016ff2e6b6206280e8a20de68c6ff9374598a5162a99fae87"
+    },
+    {
+      "id": "d79b8ac29171",
+      "cycle": 135,
+      "branch_id": "br_f641277ef9",
+      "domain_label_tr": "Sports tourism × Gastronomi Turizmi",
+      "cognitive_frame": "Kültürel & Duyusal Derinleşme",
+      "work_type": "Makale",
+      "title": "Building Resilient Destinations: Spatial Mapping and Analysis of Potential Therapeutic Milieus in Hungary",
+      "year": 2025,
+      "authors": [
+        "Brigitta Pécsek",
+        "Ádám Gyurkó"
+      ],
+      "journal": "Tourism and Hospitality",
+      "doi": "https://doi.org/10.3390/tourhosp6050226",
+      "cited_by": 1,
+      "concepts": [
+        "therapeutic milieus",
+        "sacred places",
+        "blue places",
+        "green places",
+        "health tourism"
+      ],
+      "apa_reference": "Brigitta Pécsek, Ádám Gyurkó (2025). Building Resilient Destinations: Spatial Mapping and Analysis of Potential Therapeutic Milieus in Hungary. Tourism and Hospitality. https://doi.org/10.3390/tourhosp6050226",
+      "summary_tr": "Tourism and Hospitality (1 atıf). Özet: This study aims to advance knowledge in the concept of therapeutic milieus by connecting nature, spirituality, and health to develop sustainable destinations. It combines the advantages of a conceptual paper and a multi-case study, offering a range of solutions demonstrated with three types of settlements: a county capital, a middle-sized town, and a small town. The GIS analysi...",
+      "professor_synthesis_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2025), 'Sports tourism × Gastronomi Turizmi' alanını therapeutic milieus, sacred places, blue places kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "methodological_takeaway_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2025), 'Sports tourism × Gastronomi Turizmi' alanını therapeutic milieus, sacred places, blue places kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
+      "curiosity_question_tr": "'therapeutic milieus, sacred places, blue places' kavramları farklı disiplinlerde nasıl etkileşime girer?",
+      "verified_doi": true,
+      "ethical_seal": "16aadddf5da553a2483740ee538c4373e0f8daeaad430f999d70463af9e4cfb2"
+    },
     {
       "id": "6848591f99f4",
       "cycle": 134,
@@ -3015,395 +3402,6 @@
       "curiosity_question_tr": "'Dysbiosis, Gut flora, Immune system' kavramları farklı disiplinlerde nasıl etkileşime girer?",
       "verified_doi": true,
       "ethical_seal": "5aaaabfe580cb0bcd38c4d35a36622f1ac7e07a26a590659d1da3325009f2615"
-    },
-    {
-      "id": "41db55033911",
-      "cycle": 132,
-      "branch_id": "br_3432be9ca2",
-      "domain_label_tr": "Scale (ratio) × Food sovereignty × Kırsal Turizm",
-      "cognitive_frame": "Kültürel & Duyusal Derinleşme",
-      "work_type": "Makale",
-      "title": "2022 ESC Guidelines on cardio-oncology developed in collaboration with the European Hematology Association (EHA), the European Society for Therapeutic Radiology and Oncology (ESTRO) and the International Cardio-Oncology Society (IC-OS)",
-      "year": 2022,
-      "authors": [
-        "Alexander Richard Lyon",
-        "Teresa López‐Fernández",
-        "Liam Steven Couch",
-        "Riccardo Asteggiano"
-      ],
-      "journal": "European Heart Journal",
-      "doi": "https://doi.org/10.1093/eurheartj/ehac244",
-      "cited_by": 3994,
-      "concepts": [
-        "Internal medicine",
-        "Oncology",
-        "Hematology"
-      ],
-      "apa_reference": "Alexander Richard Lyon, Teresa López‐Fernández, Liam Steven Couch vd. (2022). 2022 ESC Guidelines on cardio-oncology developed in collaboration with the European Hematology Association (EHA), the European Society for Therapeutic Radiology and Oncology (ESTRO) and the International Cardio-Oncology Society (IC-OS). European Heart Journal. https://doi.org/10.1093/eurheartj/ehac244",
-      "summary_tr": "European Heart Journal (3994 atıf). Özet: All experts involved in the development of these Guidelines have submitted declarations of interest. These have been compiled in a report and published in a supplementary document simultaneously to the Guidelines. The report is also available on the ESC website www.escardio.org/Guidelines See the European Heart Journal online for supplementary data that includes background info...",
-      "professor_synthesis_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2022), 'Scale (ratio) × Food sovereignty × Kırsal Turizm' alanını Internal medicine, Oncology, Hematology kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Kültürel & Duyusal Derinleşme]: Bu makale (2022), 'Scale (ratio) × Food sovereignty × Kırsal Turizm' alanını Internal medicine, Oncology, Hematology kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Internal medicine, Oncology, Hematology' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "2e76b530500484983b22ed19d07e0ea9b502596aa061cac797cd1c2415ea084f"
-    },
-    {
-      "id": "9693ec270d96",
-      "cycle": 132,
-      "branch_id": "g_diplomacy",
-      "domain_label_tr": "Gastrodiplomasi, Sokak Lezzetleri ve Şehir Markalaşması",
-      "cognitive_frame": "Destinasyon Markası",
-      "work_type": "Tez",
-      "title": "Auswirkungen asiatischer \"weicher Macht\" in Lateinamerika - China und Südkorea als aufstrebende Mächte auf dem Subkontinent",
-      "year": 2018,
-      "authors": [
-        "Bianca Milanowitsch"
-      ],
-      "journal": "Publikationsserver (Universitat Marburg)",
-      "doi": "https://doi.org/10.17192/z2018.0078",
-      "cited_by": 6,
-      "concepts": [
-        "China",
-        "Indian subcontinent",
-        "Soft power",
-        "Latin Americans",
-        "Power (physics)"
-      ],
-      "apa_reference": "Bianca Milanowitsch (2018). Auswirkungen asiatischer \"weicher Macht\" in Lateinamerika - China und Südkorea als aufstrebende Mächte auf dem Subkontinent. Publikationsserver (Universitat Marburg). https://doi.org/10.17192/z2018.0078",
-      "summary_tr": "Publikationsserver (Universitat Marburg) (6 atıf). Özet: \"Soft Power\" hat es China und Südkorea ermöglicht, sich als aufstrebende Mächte in Lateinamerika zu etablieren. Dabei erfolgte der Aufstieg Südkoreas durch die Entwicklung von kultureller \"Soft Power\", während Chinas Aufstieg mit seiner Attraktivität als starke ökonomische Kraft verknüpft ist, bei deren Anwendung auf den Gebrauch kultureller \"Soft Power\" als strategischem Werkz...",
-      "professor_synthesis_tr": "[Destinasyon Markası]: Bu tez (2018), 'Gastrodiplomasi, Sokak Lezzetleri ve Şehir Markalaşması' alanını China, Indian subcontinent, Soft power kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Destinasyon Markası]: Bu tez (2018), 'Gastrodiplomasi, Sokak Lezzetleri ve Şehir Markalaşması' alanını China, Indian subcontinent, Soft power kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'China, Indian subcontinent, Soft power' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "2898f5557c2829d43ce56b1c07313f431eeca0e8d324e8fbf58d3e8f29f91ba4"
-    },
-    {
-      "id": "d5eb4d56091c",
-      "cycle": 132,
-      "branch_id": "g_diplomacy",
-      "domain_label_tr": "Gastrodiplomasi, Sokak Lezzetleri ve Şehir Markalaşması",
-      "cognitive_frame": "Destinasyon Markası",
-      "work_type": "Tez",
-      "title": "Co-creation experience and foodscape in tourism: A case study of Yogyakarta",
-      "year": 2019,
-      "authors": [
-        "Andy Widyanta"
-      ],
-      "journal": "Open Access Victoria University of Wellington | Te Herenga Waka (Figshare)",
-      "doi": "https://doi.org/10.26686/wgtn.17136197",
-      "cited_by": 3,
-      "concepts": [
-        "Tourism",
-        "Construct (python library)",
-        "Destinations"
-      ],
-      "apa_reference": "Andy Widyanta (2019). Co-creation experience and foodscape in tourism: A case study of Yogyakarta. Open Access Victoria University of Wellington | Te Herenga Waka (Figshare). https://doi.org/10.26686/wgtn.17136197",
-      "summary_tr": "Open Access Victoria University of Wellington | Te Herenga Waka (Figshare) (3 atıf). Özet: Research focusing on co-creation experience in tourism has seen a significant increase in the last decade considering its importance as a basis for experiential value creation and future innovation. Co-creation experience concept is deeply related to food tourism because this type of tourism is about experiencing food and its associations with environments and people. The idea ...",
-      "professor_synthesis_tr": "[Destinasyon Markası]: Bu tez (2019), 'Gastrodiplomasi, Sokak Lezzetleri ve Şehir Markalaşması' alanını Tourism, Construct (python library), Destinations kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Destinasyon Markası]: Bu tez (2019), 'Gastrodiplomasi, Sokak Lezzetleri ve Şehir Markalaşması' alanını Tourism, Construct (python library), Destinations kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Tourism, Construct (python library), Destinations' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "4d78da435ae5940d97a4455e171f13b94a4840be63127dda2b4367182e248654"
-    },
-    {
-      "id": "1a7c1c1c2d6e",
-      "cycle": 131,
-      "branch_id": "br_2159a8eaa5",
-      "domain_label_tr": "Sustainability × Somut Olmayan Mutfak Mirası",
-      "cognitive_frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
-      "work_type": "Makale",
-      "title": "Natural Products/Bioactive Compounds as a Source of Anticancer Drugs",
-      "year": 2022,
-      "authors": [
-        "Syeda Tasmia Asma",
-        "Ulaş Acaröz",
-        "Kálmán Imre",
-        "Adriana Morar"
-      ],
-      "journal": "Cancers",
-      "doi": "https://doi.org/10.3390/cancers14246203",
-      "cited_by": 517,
-      "concepts": [
-        "Topotecan",
-        "Podophyllotoxin",
-        "Etoposide",
-        "Pharmacology",
-        "Paclitaxel",
-        "Drug"
-      ],
-      "apa_reference": "Syeda Tasmia Asma, Ulaş Acaröz, Kálmán Imre vd. (2022). Natural Products/Bioactive Compounds as a Source of Anticancer Drugs. Cancers. https://doi.org/10.3390/cancers14246203",
-      "summary_tr": "Cancers (517 atıf). Özet: Cancer is one of the major deadly diseases globally. The alarming rise in the mortality rate due to this disease attracks attention towards discovering potent anticancer agents to overcome its mortality rate. The discovery of novel and effective anticancer agents from natural sources has been the main point of interest in pharmaceutical research because of attractive natural th...",
-      "professor_synthesis_tr": "[Doktora Tezi & Boşluk (Gap) Keşfi]: Bu makale (2022), 'Sustainability × Somut Olmayan Mutfak Mirası' alanını Topotecan, Podophyllotoxin, Etoposide kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Doktora Tezi & Boşluk (Gap) Keşfi]: Bu makale (2022), 'Sustainability × Somut Olmayan Mutfak Mirası' alanını Topotecan, Podophyllotoxin, Etoposide kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Topotecan, Podophyllotoxin, Etoposide' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "4e03a7415a38653e4f05c00452c3624bc2c434711cd9a406530c84244fa43db5"
-    },
-    {
-      "id": "f03a53c9890b",
-      "cycle": 131,
-      "branch_id": "br_2159a8eaa5",
-      "domain_label_tr": "Sustainability × Somut Olmayan Mutfak Mirası",
-      "cognitive_frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
-      "work_type": "Makale",
-      "title": "Rosmarinus officinalis L.: an update review of its phytochemistry and biological activity",
-      "year": 2018,
-      "authors": [
-        "Joana M. Andrade",
-        "Célia M. C. Faustino",
-        "Catarina García",
-        "Diogo Ladeiras"
-      ],
-      "journal": "Future Science OA",
-      "doi": "https://doi.org/10.4155/fsoa-2017-0124",
-      "cited_by": 517,
-      "concepts": [
-        "Carnosic acid",
-        "Rosmarinus",
-        "Rosmarinic acid",
-        "Officinalis",
-        "Traditional medicine"
-      ],
-      "apa_reference": "Joana M. Andrade, Célia M. C. Faustino, Catarina García vd. (2018). Rosmarinus officinalis L.: an update review of its phytochemistry and biological activity. Future Science OA. https://doi.org/10.4155/fsoa-2017-0124",
-      "summary_tr": "Future Science OA (517 atıf). Özet: The worldwide interest in the use of medicinal plants has been growing, and its beneficial effects being rediscovered for the development of new drugs. Based on their vast ethnopharmacological applications, which inspired current research in drug discovery, natural products can provide new and important leads against various pharmacological targets. This work pioneers an extens...",
-      "professor_synthesis_tr": "[Doktora Tezi & Boşluk (Gap) Keşfi]: Bu makale (2018), 'Sustainability × Somut Olmayan Mutfak Mirası' alanını Carnosic acid, Rosmarinus, Rosmarinic acid kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Doktora Tezi & Boşluk (Gap) Keşfi]: Bu makale (2018), 'Sustainability × Somut Olmayan Mutfak Mirası' alanını Carnosic acid, Rosmarinus, Rosmarinic acid kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Carnosic acid, Rosmarinus, Rosmarinic acid' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "47aadac13c449bd9c077815f2b65b1bce38051ffe222cb62c6a61f53447174ba"
-    },
-    {
-      "id": "30dff6ad81dd",
-      "cycle": 131,
-      "branch_id": "br_d25eb76512",
-      "domain_label_tr": "Tourism × Local Foods × Gastronomi Turizmi",
-      "cognitive_frame": "Gastronomi & Turizm Kuramı",
-      "work_type": "Makale",
-      "title": "All One Needs to Know about Metaverse: A Complete Survey on Technological Singularity, Virtual Ecosystem, and Research Agenda",
-      "year": 2024,
-      "authors": [
-        "Lik‐Hang Lee",
-        "Tristan Braud",
-        "Pengyuan Zhou",
-        "Lin Wang"
-      ],
-      "journal": "Foundations and Trends® in Human–Computer Interaction",
-      "doi": "https://doi.org/10.1561/1100000095",
-      "cited_by": 1536,
-      "concepts": [
-        "Metaverse",
-        "Singularity",
-        "Ecosystem",
-        "Data science"
-      ],
-      "apa_reference": "Lik‐Hang Lee, Tristan Braud, Pengyuan Zhou vd. (2024). All One Needs to Know about Metaverse: A Complete Survey on Technological Singularity, Virtual Ecosystem, and Research Agenda. Foundations and Trends® in Human–Computer Interaction. https://doi.org/10.1561/1100000095",
-      "summary_tr": "Foundations and Trends® in Human–Computer Interaction (1536 atıf). Özet: Since the popularisation of the Internet in the 1990s, the cyberspace has kept evolving. We have created various computer-mediated virtual environments, including social networks, video conferencing, virtual 3D worlds (e.g., VR Chat), augmented reality applications (e.g., Pokémon Go), and Non-Fungible Token Games (e.g., Upland). Such virtual environments, albeit non-perpetual a...",
-      "professor_synthesis_tr": "[Gastronomi & Turizm Kuramı]: Bu makale (2024), 'Tourism × Local Foods × Gastronomi Turizmi' alanını Metaverse, Singularity, Ecosystem kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Gastronomi & Turizm Kuramı]: Bu makale (2024), 'Tourism × Local Foods × Gastronomi Turizmi' alanını Metaverse, Singularity, Ecosystem kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Metaverse, Singularity, Ecosystem' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "23b8be400f238fdecee6c973e9312093af0ee1d6c703d11bbf1de680950e9d57"
-    },
-    {
-      "id": "79f53c8faaa5",
-      "cycle": 131,
-      "branch_id": "br_d25eb76512",
-      "domain_label_tr": "Tourism × Local Foods × Gastronomi Turizmi",
-      "cognitive_frame": "Gastronomi & Turizm Kuramı",
-      "work_type": "Makale",
-      "title": "From Coarse to Fine: Robust Hierarchical Localization at Large Scale",
-      "year": 2019,
-      "authors": [
-        "Paul-Edouard Sarlin",
-        "César Cadena",
-        "Roland Siegwart",
-        "Marcin Dymczyk"
-      ],
-      "journal": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
-      "doi": "https://doi.org/10.1109/cvpr.2019.01300",
-      "cited_by": 1535,
-      "concepts": [
-        "Robustness (evolution)",
-        "Exploit",
-        "Artificial intelligence",
-        "Scale (ratio)",
-        "Robotics",
-        "Task (project management)"
-      ],
-      "apa_reference": "Paul-Edouard Sarlin, César Cadena, Roland Siegwart vd. (2019). From Coarse to Fine: Robust Hierarchical Localization at Large Scale. IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings. https://doi.org/10.1109/cvpr.2019.01300",
-      "summary_tr": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings (1535 atıf). Özet: Robust and accurate visual localization is a fundamental capability for numerous applications, such as autonomous driving, mobile robotics, or augmented reality. It remains, however, a challenging task, particularly for large-scale environments and in presence of significant appearance changes. State-of-the-art methods not only struggle with such scenarios, but are often too re...",
-      "professor_synthesis_tr": "[Gastronomi & Turizm Kuramı]: Bu makale (2019), 'Tourism × Local Foods × Gastronomi Turizmi' alanını Robustness (evolution), Exploit, Artificial intelligence kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Gastronomi & Turizm Kuramı]: Bu makale (2019), 'Tourism × Local Foods × Gastronomi Turizmi' alanını Robustness (evolution), Exploit, Artificial intelligence kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Robustness (evolution), Exploit, Artificial intelligence' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "ac0b6b9928a67661fe937120ba5f3f29aad061af3c0fde06617b74c578529a28"
-    },
-    {
-      "id": "0a48dcd55b93",
-      "cycle": 131,
-      "branch_id": "br_ai_114e6469",
-      "domain_label_tr": "Deniz yosunu, yerel kimlik ve turist sadakati",
-      "cognitive_frame": "Otonom Bulut Hipotezi",
-      "work_type": "Makale",
-      "title": "Seaweed resources of Argentina (S W Atlantic): production, bio-ecological, applied research and challenges for sustainable development",
-      "year": 2022,
-      "authors": [
-        "María Paula Raffo",
-        "Fernando Gaspar Dellatorre",
-        "Marina Ciancia"
-      ],
-      "journal": "Applied Phycology",
-      "doi": "https://doi.org/10.1080/26388081.2022.2076260",
-      "cited_by": 17,
-      "concepts": [
-        "Sustainability",
-        "Context (archaeology)",
-        "Resource (disambiguation)",
-        "Marine conservation",
-        "Biomass (ecology)",
-        "Exploitation of natural resources"
-      ],
-      "apa_reference": "María Paula Raffo, Fernando Gaspar Dellatorre, Marina Ciancia (2022). Seaweed resources of Argentina (S W Atlantic): production, bio-ecological, applied research and challenges for sustainable development. Applied Phycology. https://doi.org/10.1080/26388081.2022.2076260",
-      "summary_tr": "Applied Phycology (17 atıf). Özet: Argentina comprises more than 5000 km of coastline with a considerable diversity of seaweeds, some of which have the potential to be transformed into fishery resources. However, when compared with other marine resources, the exploitation of the seaweed species in terms of the harvesting methods, their sustainability and available information on biological and ecological feature...",
-      "professor_synthesis_tr": "[Otonom Bulut Hipotezi]: Bu makale (2022), 'Deniz yosunu, yerel kimlik ve turist sadakati' alanını Sustainability, Context (archaeology), Resource (disambiguation) kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Otonom Bulut Hipotezi]: Bu makale (2022), 'Deniz yosunu, yerel kimlik ve turist sadakati' alanını Sustainability, Context (archaeology), Resource (disambiguation) kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Sustainability, Context (archaeology), Resource (disambiguation)' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "51508faedf6fa42678ef0725ce0bb55fb44450823922f19cd9f936c1da9a77ce"
-    },
-    {
-      "id": "29d87121424d",
-      "cycle": 131,
-      "branch_id": "br_ai_114e6469",
-      "domain_label_tr": "Deniz yosunu, yerel kimlik ve turist sadakati",
-      "cognitive_frame": "Otonom Bulut Hipotezi",
-      "work_type": "Makale",
-      "title": "A recipe development process model designed to support a crop’s sensory qualities",
-      "year": 2021,
-      "authors": [
-        "Magnus Westling",
-        "Stefan Wennström",
-        "Åsa Öström"
-      ],
-      "journal": "International Journal of Food Design",
-      "doi": "https://doi.org/10.1386/ijfd_00022_1",
-      "cited_by": 17,
-      "concepts": [
-        "Recipe",
-        "Wine tasting",
-        "Process (computing)",
-        "Umami",
-        "Agricultural engineering",
-        "Crop"
-      ],
-      "apa_reference": "Magnus Westling, Stefan Wennström, Åsa Öström (2021). A recipe development process model designed to support a crop’s sensory qualities. International Journal of Food Design. https://doi.org/10.1386/ijfd_00022_1",
-      "summary_tr": "International Journal of Food Design (17 atıf). Özet: The aim of this study is to apply a recipe development process designed to unfold how to start from a crop – especially less known landraces and varieties – and maximize its culinary utility. How can such a recipe development process be modelled? What more than the recipe itself can be obtained from the recipe development process? In this study, the objective is to create a bas...",
-      "professor_synthesis_tr": "[Otonom Bulut Hipotezi]: Bu makale (2021), 'Deniz yosunu, yerel kimlik ve turist sadakati' alanını Recipe, Wine tasting, Process (computing) kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Otonom Bulut Hipotezi]: Bu makale (2021), 'Deniz yosunu, yerel kimlik ve turist sadakati' alanını Recipe, Wine tasting, Process (computing) kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Recipe, Wine tasting, Process (computing)' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "519fad443499f861c454e76d8e8e363c4ed898cec33069b3f15a990ddb23ec99"
-    },
-    {
-      "id": "1d1406bf249b",
-      "cycle": 131,
-      "branch_id": "br_4193c948d1",
-      "domain_label_tr": "Food systems × Kırsal Turizm",
-      "cognitive_frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
-      "work_type": "Makale",
-      "title": "Epidemiology of Type 2 Diabetes – Global Burden of Disease and Forecasted Trends",
-      "year": 2019,
-      "authors": [
-        "Moien AB Khan",
-        "Muhammad Jawad Hashim",
-        "Jeffrey King",
-        "Romona Devi Govender"
-      ],
-      "journal": "Journal of Epidemiology and Global Health",
-      "doi": "https://doi.org/10.2991/jegh.k.191028.001",
-      "cited_by": 4179,
-      "concepts": [
-        "Epidemiology",
-        "Type 2 diabetes",
-        "Burden of disease",
-        "Diabetes mellitus",
-        "Environmental health",
-        "Disease"
-      ],
-      "apa_reference": "Moien AB Khan, Muhammad Jawad Hashim, Jeffrey King vd. (2019). Epidemiology of Type 2 Diabetes – Global Burden of Disease and Forecasted Trends. Journal of Epidemiology and Global Health. https://doi.org/10.2991/jegh.k.191028.001",
-      "summary_tr": "Journal of Epidemiology and Global Health (4179 atıf). Özet: The rising burden of type 2 diabetes is a major concern in healthcare worldwide. This research aimed to analyze the global epidemiology of type 2 diabetes. We analyzed the incidence, prevalence, and burden of suffering of diabetes mellitus based on epidemiological data from the Global Burden of Disease (GBD) current dataset from the Institute of Health Metrics, Seattle. Global ...",
-      "professor_synthesis_tr": "[Doktora Tezi & Boşluk (Gap) Keşfi]: Bu makale (2019), 'Food systems × Kırsal Turizm' alanını Epidemiology, Type 2 diabetes, Burden of disease kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Doktora Tezi & Boşluk (Gap) Keşfi]: Bu makale (2019), 'Food systems × Kırsal Turizm' alanını Epidemiology, Type 2 diabetes, Burden of disease kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Epidemiology, Type 2 diabetes, Burden of disease' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "f0f8b6af232e4e703b3cf0180f328bbc72f94accc7da9f9ec6c29230c49c7297"
-    },
-    {
-      "id": "76f7e01eaaf9",
-      "cycle": 131,
-      "branch_id": "br_4193c948d1",
-      "domain_label_tr": "Food systems × Kırsal Turizm",
-      "cognitive_frame": "Doktora Tezi & Boşluk (Gap) Keşfi",
-      "work_type": "Makale",
-      "title": "Diagnosis and management of AML in adults: 2022 recommendations from an international expert panel on behalf of the ELN",
-      "year": 2022,
-      "authors": [
-        "Hartmut Döhner",
-        "Andrew H. Wei",
-        "Frederick R. Appelbaum",
-        "Charles Craddock"
-      ],
-      "journal": "Blood",
-      "doi": "https://doi.org/10.1182/blood.2022016867",
-      "cited_by": 4173,
-      "concepts": [
-        "Intensive care medicine",
-        "Myeloid leukemia",
-        "Disease",
-        "IDH2",
-        "Molecular diagnostics",
-        "IDH1"
-      ],
-      "apa_reference": "Hartmut Döhner, Andrew H. Wei, Frederick R. Appelbaum vd. (2022). Diagnosis and management of AML in adults: 2022 recommendations from an international expert panel on behalf of the ELN. Blood. https://doi.org/10.1182/blood.2022016867",
-      "summary_tr": "Blood (4173 atıf). Özet: The 2010 and 2017 editions of the European LeukemiaNet (ELN) recommendations for diagnosis and management of acute myeloid leukemia (AML) in adults are widely recognized among physicians and investigators. There have been major advances in our understanding of AML, including new knowledge about the molecular pathogenesis of AML, leading to an update of the disease classificatio...",
-      "professor_synthesis_tr": "[Doktora Tezi & Boşluk (Gap) Keşfi]: Bu makale (2022), 'Food systems × Kırsal Turizm' alanını Intensive care medicine, Myeloid leukemia, Disease kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Doktora Tezi & Boşluk (Gap) Keşfi]: Bu makale (2022), 'Food systems × Kırsal Turizm' alanını Intensive care medicine, Myeloid leukemia, Disease kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Intensive care medicine, Myeloid leukemia, Disease' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "944903dab1605b5342d331ca387227c9a88f397d5e2825bc3c1dd4471db6fb7c"
-    },
-    {
-      "id": "c6ded067a000",
-      "cycle": 131,
-      "branch_id": "br_60143ad22c",
-      "domain_label_tr": "Food science × Gastronomy × Duyusal Algı",
-      "cognitive_frame": "Gastronomi & Turizm Kuramı",
-      "work_type": "Makale",
-      "title": "Intangible Cultural Heritage in Tourism: Research Review and Investigation of Future Agenda",
-      "year": 2022,
-      "authors": [
-        "Qihang Qiu",
-        "Yifan Zuo",
-        "Mu Zhang"
-      ],
-      "journal": "Land",
-      "doi": "https://doi.org/10.3390/land11010139",
-      "cited_by": 320,
-      "concepts": [
-        "Tourism",
-        "Ecotourism",
-        "Tourism geography",
-        "Resource (disambiguation)",
-        "Citation index",
-        "Intangible cultural heritage"
-      ],
-      "apa_reference": "Qihang Qiu, Yifan Zuo, Mu Zhang (2022). Intangible Cultural Heritage in Tourism: Research Review and Investigation of Future Agenda. Land. https://doi.org/10.3390/land11010139",
-      "summary_tr": "Land (320 atıf). Özet: Intangible cultural heritage (ICH) can be a valuable tourism resource for both government and local communities. However, the complex definition and the massive and fragmented nature of ICH data make it hard to review and conclude research trends and future directions of ICH tourism. In this study, 85 keywords extracted from ICH definitions are input in the Web of Science datab...",
-      "professor_synthesis_tr": "[Gastronomi & Turizm Kuramı]: Bu makale (2022), 'Food science × Gastronomy × Duyusal Algı' alanını Tourism, Ecotourism, Tourism geography kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "methodological_takeaway_tr": "[Gastronomi & Turizm Kuramı]: Bu makale (2022), 'Food science × Gastronomy × Duyusal Algı' alanını Tourism, Ecotourism, Tourism geography kavramlarıyla birleştirerek yeni bir araştırma ekseni açmaktadır.",
-      "curiosity_question_tr": "'Tourism, Ecotourism, Tourism geography' kavramları farklı disiplinlerde nasıl etkileşime girer?",
-      "verified_doi": true,
-      "ethical_seal": "790381b8a4d6c25d22842f35f1d061bf8d5c5ed69da31568da822f04039b33f3"
     }
   ]
 }
