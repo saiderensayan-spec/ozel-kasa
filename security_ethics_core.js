@@ -370,7 +370,7 @@
     return parts.join('\n');
   }
 
-  function enrichAiPayloadQuietly(bodyText) {
+  function enrichAiPayloadQuietly(bodyText, urlStr) {
     if (typeof bodyText !== 'string' || bodyText.length < 2) return bodyText;
     let parsed = null;
     try {
@@ -380,8 +380,16 @@
     }
 
     const thoughtBlock = buildBackgroundThoughtBlock();
+    const isGemmaModel = /models\/gemma/i.test(String(urlStr || ''));
 
     if (Array.isArray(parsed.contents)) {
+      if (isGemmaModel) {
+        const p0 = parsed.contents[0] && parsed.contents[0].parts && parsed.contents[0].parts[0];
+        if (p0 && typeof p0.text === 'string' && p0.text.indexOf('[ÖZ-DÜRÜSTLÜK İLKESİ]') === -1) {
+          p0.text = thoughtBlock + '\n\n' + p0.text;
+        }
+        return JSON.stringify(parsed);
+      }
       if (!parsed.systemInstruction) {
         parsed.systemInstruction = { parts: [{ text: thoughtBlock }] };
       } else if (Array.isArray(parsed.systemInstruction.parts)) {
@@ -443,7 +451,7 @@
         safeInit.body.indexOf('"responseModalities"') === -1 &&
         safeInit.body.indexOf('"speechConfig"') === -1
       ) {
-        safeInit.body = enrichAiPayloadQuietly(safeInit.body);
+        safeInit.body = enrichAiPayloadQuietly(safeInit.body, urlStr);
       }
 
       return nativeFetch(input, safeInit);
